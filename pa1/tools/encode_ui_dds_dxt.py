@@ -6,16 +6,17 @@ matching data.pak headers, FourCC, mipmap counts, and byte lengths:
   - mainmenu.dds    : 1024x1024, DXT1, 11 mips -> exact 699,192 bytes
   - logo_corner.dds : 256x128,   DXT5, 0 mips  -> exact 32,896 bytes
 """
+import pa_paths
 import os
 import struct
 import sys
 import numpy as np
 from PIL import Image
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRV_DIR = os.path.join(ROOT, "work", "ui_preview")
 OUT_DDS = os.path.join(ROOT, "l10n", "ui_dds")
-DATA_PAK = r"d:\steam\steamapps\common\PlanetAlcatraz\data.pak"
+DATA_PAK = os.path.join(str(pa_paths.GAME_DIR), 'data.pak')
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import pak_tool
 

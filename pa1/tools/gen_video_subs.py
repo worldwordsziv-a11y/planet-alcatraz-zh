@@ -3,13 +3,14 @@
 Generate hook_d3d9/pa_zh_subs_gen.h and reference SRT files from l10n/video_subtitles.json.
 Validates timestamps, monotonicity, non-overlap, UTF-8 cleanliness, and C byte escaping.
 """
+import pa_paths
 import json
 import os
 import struct
 import sys
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
-VIDEO_DIR = r"d:\steam\steamapps\common\PlanetAlcatraz\res\video"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+VIDEO_DIR = os.path.join(str(pa_paths.GAME_DIR), 'res', 'video')
 SRC = os.path.join(ROOT, "l10n", "video_subtitles.json")
 OUT_H = os.path.join(ROOT, "hook_d3d9", "pa_zh_subs_gen.h")
 SRT_DIR = os.path.join(ROOT, "work", "video_sub", "srt")

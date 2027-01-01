@@ -1,6 +1,7 @@
+import os
 import json
 
-with open(r"d:\Gemini\PlanetAlcatraz-ZH\l10n\extracted\core_dedup.json", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'l10n', 'extracted', 'core_dedup.json'), encoding="utf-8") as f:
     cd = json.load(f)
 
 # Save readable lists of monsters, locations, humans, items, quests, text so we can curate canonical glossary

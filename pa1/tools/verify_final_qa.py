@@ -5,14 +5,15 @@ Checks every P0/P1/P2 fix from Round 1 & Round 2, all 4 Codex gpt-6.3-astra (hig
 German gibberish zero-residue, Reich-vs-Empire separation, brace balance, Cyrillic zero-leakage,
 and 60+ confirmed drift terms across the full corpus.
 """
+import pa_paths
 import os
 import re
 import sys
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUILT = os.path.join(ROOT, "work", "built_files")
 ORIG = os.path.join(ROOT, "orig_ru", "files")
-GAME_DIR = r"d:\steam\steamapps\common\PlanetAlcatraz"
+GAME_DIR = str(pa_paths.GAME_DIR)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import pa_csv
 

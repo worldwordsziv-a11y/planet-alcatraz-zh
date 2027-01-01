@@ -10,7 +10,7 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path(r"d:\Gemini\PlanetAlcatraz2-ZH")
+ROOT = Path(__file__).resolve().parents[1]
 L10N = ROOT / "l10n"
 WORK = ROOT / "work"
 BDIR = L10N / "astra_recheck_batches"

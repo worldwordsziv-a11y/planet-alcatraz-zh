@@ -5,13 +5,14 @@ Checks ALL 200+ proper-noun NPCs from humans.csv, ALL 86 locations from location
 ALL 76 monsters from monsters.csv, and ALL weapon/armor item names from items.csv
 for true terminology drift in dialogues, cutscenes, barks, and quests!
 """
+import os
 import json, os, re, sys
 from collections import Counter, defaultdict
 
-sys.path.insert(0, r"d:\Gemini\PlanetAlcatraz-ZH\tools")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import deep_drift_audit as dda
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 pairs = dda.collect_all_pairs()
 
 with open(os.path.join(ROOT, "l10n", "core_zh", "all_core_flat.json"), encoding="utf-8") as f:

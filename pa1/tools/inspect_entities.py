@@ -1,7 +1,8 @@
+import os
 import json
 from collections import Counter
 
-with open(r"d:\Gemini\PlanetAlcatraz-ZH\l10n\extracted\core_tables.json", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'l10n', 'extracted', 'core_tables.json'), encoding="utf-8") as f:
     core = json.load(f)
 
 by_file = {}
@@ -21,7 +22,7 @@ for fn in ["skills.csv", "attacks.csv", "players.csv", "locations.csv"]:
     for it in by_file[fn]:
         print(f"  {it['strid']:<28} | {it['en_ref']:<28} | {it['ru']}")
 
-with open(r"d:\Gemini\PlanetAlcatraz-ZH\l10n\extracted\dialogues.json", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'l10n', 'extracted', 'dialogues.json'), encoding="utf-8") as f:
     dlgs = json.load(f)
 
 # Save full unique core tables breakdown to work/unique_core_audit.json for translation
@@ -42,7 +43,7 @@ for fn, items in by_file.items():
     else:
         unique_tables[fn] = items
 
-with open(r"d:\Gemini\PlanetAlcatraz-ZH\l10n\extracted\core_dedup.json", "w", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'l10n', 'extracted', 'core_dedup.json'), "w", encoding="utf-8") as f:
     json.dump(unique_tables, f, ensure_ascii=False, indent=1)
 
 print("\n=== DEDUPED CORE WORKLOAD ===")

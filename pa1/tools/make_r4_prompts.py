@@ -3,7 +3,7 @@
 import json
 import os
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "work", "r4_codex")
 shards = json.load(open(os.path.join(DIR, "shards.json"), encoding="utf-8"))
 

@@ -4,7 +4,7 @@ import os
 import re
 from collections import Counter
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BATCH_DIR = os.path.join(ROOT, "l10n", "batches_prose")
 REM_PATH = os.path.join(ROOT, "l10n", "remaining_dlg_batches.json")
 

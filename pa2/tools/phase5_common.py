@@ -11,10 +11,10 @@ from pathlib import Path
 
 from extract_all_texts import L10N, ROOT, SOURCE, STAGES, read_json
 from pak_tool import ENTRY_SIZE, read_entry_bytes, read_index
+from sp2_paths import GAME_DIR as GAME
 
 DIST = ROOT / "dist"
 WORK = ROOT / "work"
-GAME = Path(r"D:\steam\steamapps\common\PlanetAlcatraz2")
 ARCHIVE = DIST / "media99.bm"
 DDS_NAMES = frozenset(f"{stem}.dds" for stem in (
     "mainmenu", "gui_char", "startsplash", "logo_corner",

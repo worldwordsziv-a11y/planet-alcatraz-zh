@@ -12,7 +12,7 @@ import json
 import os
 import sys
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 with open(os.path.join(ROOT, "work", "r6_codex", "gid_map.json"), encoding="utf-8") as f:
     gid_map = json.load(f)
 

@@ -1,9 +1,10 @@
+import os
 import json, os, re, sys
-sys.path.insert(0, r"d:\Gemini\PlanetAlcatraz-ZH\tools")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pa_csv, deep_drift_audit as dda
 
-ORIG_DIR = r"d:\Gemini\PlanetAlcatraz-ZH\orig_ru\files"
-BUILT_DIR = r"d:\Gemini\PlanetAlcatraz-ZH\work\built_files"
+ORIG_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'orig_ru', 'files')
+BUILT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'work', 'built_files')
 
 # 1. Check ALL non-phrase columns in r_*.csv for ANY Cyrillic!
 print("=== 1. CYRILLIC IN NON-PHRASE COLUMNS OF r_*.csv ===")

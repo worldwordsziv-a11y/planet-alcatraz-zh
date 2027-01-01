@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
+import os
 import glob, json, os
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cz = json.load(open(os.path.join(ROOT, "l10n", "core_zh", "all_core_flat.json"), encoding="utf-8"))
 pz = {}
 for p in sorted(glob.glob(os.path.join(ROOT, "l10n", "batches_prose", "*.json"))):

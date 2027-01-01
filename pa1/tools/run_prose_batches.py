@@ -12,10 +12,10 @@ import sys
 import threading
 import time
 
-sys.path.insert(0, r"d:\Gemini\PlanetAlcatraz-ZH\tools")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import codex_worker
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BATCH_DIR = os.path.join(ROOT, "l10n", "batches_prose")
 os.makedirs(BATCH_DIR, exist_ok=True)
 

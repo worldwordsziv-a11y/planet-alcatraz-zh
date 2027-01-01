@@ -14,7 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from translate_worker import validate_entry
 
-ROOT = Path(r"d:\Gemini\PlanetAlcatraz2-ZH")
+ROOT = Path(__file__).resolve().parents[1]
 L10N = ROOT / "l10n"
 WORK = ROOT / "work"
 SHARD_DIR = L10N / "qa_shards"

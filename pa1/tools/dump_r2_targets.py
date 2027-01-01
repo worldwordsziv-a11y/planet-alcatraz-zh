@@ -11,7 +11,7 @@ import json
 import os
 import re
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, "work", "r2_targets")
 os.makedirs(OUT_DIR, exist_ok=True)
 

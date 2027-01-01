@@ -1,3 +1,4 @@
+import os
 import json, subprocess, tempfile, os
 
 # 1. Verify Codex gpt-6.3-astra low via subprocess (clean stdin EOF + -o output file)
@@ -24,7 +25,7 @@ if res.returncode != 0:
     print("CODEX STDERR:", res.stderr[:800])
 
 # 2. Inspect top 40 dialogue NPCs
-with open(r"d:\Gemini\PlanetAlcatraz-ZH\l10n\extracted\dialogues.json", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'l10n', 'extracted', 'dialogues.json'), encoding="utf-8") as f:
     dlgs = json.load(f)
 dlgs_s = sorted(dlgs, key=lambda d: -d["count"])
 print("\n=== TOP 40 DIALOGUE NPCs ===")

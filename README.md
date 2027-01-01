@@ -82,7 +82,35 @@ planet-alcatraz-zh/
     └── tools/                # 归档打包、字体排版离线单测、UI 贴图合成与全量 QA 脚本
 ```
 
-> 注：为遵守版权规范与保持仓库精简，本仓库不包含原版游戏解包文件、原始二进制贴图或编译工具链（Zig 0.13.0）。如需从源码自行重编 `media99.bm`、UI 贴图或安装器，请在本地配备对应 Steam 俄语正版目录及 Zig 编译器。
+> 注：为遵守版权规范与保持仓库精简，本仓库不包含原版游戏解包文件、原始二进制贴图或编译工具链（Zig 0.13.0）。所有工具脚本均已支持相对路径与 Steam 注册表自动寻路，外人可直接按下方步骤从源码重编。
+
+---
+
+## 从源码构建（面向开发者）
+
+### 环境依赖
+- **Windows** + 对应游戏的 **Steam 俄语正版**（AppID `289420` / `389250`）
+- **Python 3.10+**，安装依赖：`pip install -r requirements.txt`
+- **Zig 0.13.0**（用于交叉编译 32 位 `d3d9.dll` 与安装器 `.exe`，加入系统 `PATH` 或通过 `ZIG` 环境变量指定 `zig.exe` 路径）
+
+### 路径自动检测与环境变量（可选）
+`pa1/tools/pa_paths.py` 与 `pa2/tools/sp2_paths.py` 会自动通过 Windows 注册表与 Steam `libraryfolders.vdf` 定位游戏目录。如需手动指定非默认路径，可设置环境变量：
+- `PA1_GAME_DIR`：一代 Steam 游戏根目录（包含 `Erasers.exe`）
+- `PA2_GAME_DIR`：二代 Steam 游戏根目录（包含 `SP2.exe`）
+- `ZIG`：`zig.exe` 的完整路径（未设置时自动查找 `PATH` 中的 `zig`）
+
+### 编译二代 `d3d9.dll` 与排版单测示例
+```powershell
+cd pa2
+python tools/build_d3d9.py --strip      # 编译 32 位代理 d3d9.dll 至 pa2/dist/d3d9.dll
+python tools/test_d3d9_layout.py        # 运行 32 位离线中文折行与字宽基线回归测试
+```
+
+### 重新生成视频字幕头文件
+```powershell
+python pa1/tools/gen_video_subs.py      # 从 pa1/l10n/video_subtitles.json 生成 pa1/hook_d3d9/pa_zh_subs_gen.h
+python pa2/tools/gen_video_subs.py      # 从 pa2/l10n/video_subtitles.json 生成 pa2/hook_d3d9/sp2_zh_subs_gen.h
+```
 
 ---
 

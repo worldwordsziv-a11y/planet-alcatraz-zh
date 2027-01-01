@@ -9,7 +9,7 @@ import json
 import os
 from collections import defaultdict
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, "work", "r6_codex")
 os.makedirs(OUT_DIR, exist_ok=True)
 

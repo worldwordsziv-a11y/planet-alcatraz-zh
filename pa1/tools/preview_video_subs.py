@@ -8,7 +8,7 @@ import json
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SUBS = json.load(open(os.path.join(ROOT, "l10n", "video_subtitles.json"), encoding="utf-8"))
 OUT_DIR = os.path.join(ROOT, "work", "video_sub", "previews")
 os.makedirs(OUT_DIR, exist_ok=True)

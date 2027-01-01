@@ -4,7 +4,7 @@ import json
 import os
 import re
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IN_DIR = os.path.join(ROOT, "work", "r2_targets")
 
 with open(os.path.join(IN_DIR, "german_rows.json"), encoding="utf-8") as f:

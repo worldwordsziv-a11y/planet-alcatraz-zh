@@ -10,7 +10,7 @@ import os
 import struct
 import sys
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_BIN = os.path.join(ROOT, "work", "erasers_mem.bin")
 
 PROCESS_VM_READ = 0x0010

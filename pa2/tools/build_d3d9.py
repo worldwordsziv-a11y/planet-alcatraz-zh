@@ -12,11 +12,11 @@ from pathlib import Path
 
 import pefile
 
+from sp2_paths import ROOT, ZIG
 
-ROOT = Path(__file__).resolve().parents[1]
+
 SOURCE = ROOT / "hook_d3d9" / "sp2_zh_d3d9.c"
 DEFINITION = SOURCE.with_name("d3d9.def")
-ZIG = Path(r"D:\Gemini\PlanetAlcatraz-ZH\tools\zig\zig.exe")
 WORK = ROOT / "work"
 EXPECTED_EXPORTS = {b"Direct3DCreate9"}
 
@@ -36,7 +36,11 @@ def source_bytes(text: str) -> bytes:
 
 
 def verify_engine_entries() -> None:
-    report = json.loads((WORK / "sp2_re_report.json").read_text(encoding="utf-8"))
+    report_path = WORK / "sp2_re_report.json"
+    if not report_path.is_file():
+        print("[note] work/sp2_re_report.json not found; skipping offline RE fingerprint cross-check")
+        return
+    report = json.loads(report_path.read_text(encoding="utf-8"))
     functions = {
         record["name"]: record
         for section in ("font", "renderer", "video")

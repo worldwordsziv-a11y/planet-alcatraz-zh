@@ -1,8 +1,9 @@
+import pa_paths
 import os, struct, zlib
 from PIL import Image
 
-game_dir = r'd:\steam\steamapps\common\PlanetAlcatraz'
-out_ui = r'd:\Gemini\PlanetAlcatraz-ZH\work\ui_eval'
+game_dir = str(pa_paths.GAME_DIR)
+out_ui = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'work', 'ui_eval')
 os.makedirs(out_ui, exist_ok=True)
 
 # 1. Inspect .rdata around %s_%d_%d.efn (0x0068180c) and Verdana (0x007dd888)
@@ -46,7 +47,7 @@ for fn in sorted(os.listdir(vdir)):
 
 # 3. Extract main UI DDS files from data.pak / media03.bm and convert to PNG for visual inspection
 import sys
-sys.path.insert(0, r'd:\Gemini\PlanetAlcatraz-ZH\tools')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pak_tool
 
 eff = {}

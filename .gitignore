@@ -8,3 +8,9 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+pa1/dist/
+pa1/work/
+pa1/orig_ru/
+pa2/dist/
+pa2/work/
+pa2/orig_ru/

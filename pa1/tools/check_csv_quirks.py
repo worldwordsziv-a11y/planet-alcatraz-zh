@@ -1,6 +1,6 @@
 import os, re, json
 
-root = r"d:\Gemini\PlanetAlcatraz-ZH\orig_ru\files"
+root = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'orig_ru', 'files')
 bs_q = []
 for fn in sorted(os.listdir(root)):
     if not fn.lower().endswith(".csv"):
@@ -25,7 +25,7 @@ for fn in sorted(os.listdir(root)):
 print(f"Files with RFC-4180 double-double-quote (\"\"): {dq_files}")
 
 # Check Кройцвайзбург mentions
-with open(r"d:\Gemini\PlanetAlcatraz-ZH\l10n\extracted\dialogues.json", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'l10n', 'extracted', 'dialogues.json'), encoding="utf-8") as f:
     dlgs = json.load(f)
 hits = []
 for d in dlgs:

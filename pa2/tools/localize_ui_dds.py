@@ -12,14 +12,15 @@ Deep Art Fusion localization for all 7 baked-Russian UI textures of Planet Alcat
 Every output DDS reuses the exact original 128B header, FourCC, and mipmap chain,
 asserting len(out_dds) == len(orig_dds) byte-for-byte.
 """
+import sp2_paths
 import os
 import shutil
 import sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-ROOT = r"d:\Gemini\PlanetAlcatraz2-ZH"
-PA1_UI_DDS = r"d:\Gemini\PlanetAlcatraz-ZH\l10n\ui_dds"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PA1_UI_DDS = os.environ.get("PA1_UI_DDS", str(sp2_paths.PA1_ROOT / "l10n" / "ui_dds"))
 ORIG_DDS_DIR = os.path.join(ROOT, "orig_ru", "gui")
 ORIG_PNG_DIR = os.path.join(ROOT, "work", "ui_orig_full")
 OUT_PRV = os.path.join(ROOT, "work", "ui_preview")

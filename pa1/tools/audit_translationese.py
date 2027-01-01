@@ -7,7 +7,7 @@ from genuine awkward translationese in normal Russian dialogue, quests, items, a
 import os, re, random, sys
 from collections import Counter
 
-sys.path.insert(0, r"d:\Gemini\PlanetAlcatraz-ZH\tools")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import deep_drift_audit as dda
 
 pairs = dda.collect_all_pairs()

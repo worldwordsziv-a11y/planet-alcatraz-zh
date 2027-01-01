@@ -4,6 +4,7 @@ Read-only memory dumper for running SP2.exe (Planet Alcatraz 2 Russian Steam bui
 Dumps the unpacked main module image to work/sp2_mem.bin so all reverse engineering
 (CBMFont, 2D renderer, media*.bm loader, Ogg/Theora video path) happens 100% offline.
 """
+import sp2_paths
 import ctypes
 import ctypes.wintypes as wt
 import os
@@ -11,8 +12,8 @@ import subprocess
 import sys
 import time
 
-ROOT = r"d:\Gemini\PlanetAlcatraz2-ZH"
-GAME_DIR = r"d:\steam\steamapps\common\PlanetAlcatraz2"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GAME_DIR = str(sp2_paths.GAME_DIR)
 EXE_PATH = os.path.join(GAME_DIR, "SP2.exe")
 OUT_BIN = os.path.join(ROOT, "work", "sp2_mem.bin")
 

@@ -8,7 +8,7 @@ import os
 import sys
 from pathlib import Path
 
-ROOT = Path(r"d:\Gemini\PlanetAlcatraz2-ZH")
+ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "l10n" / "video_subtitles.json"
 OUT_H = ROOT / "hook_d3d9" / "sp2_zh_subs_gen.h"
 SRT_DIR = ROOT / "work" / "video_sub" / "srt"

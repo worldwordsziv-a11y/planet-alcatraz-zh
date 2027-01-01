@@ -12,12 +12,12 @@ import struct
 import sys
 from collections import Counter
 
-sys.path.insert(0, r"d:\Gemini\PlanetAlcatraz-ZH\tools")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pa_csv
 import pak_tool
 import codex_worker
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG_DIR = os.path.join(ROOT, "orig_ru", "files")
 BUILD_CSV_DIR = os.path.join(ROOT, "work", "built_files")
 DIST_DIR = os.path.join(ROOT, "dist")

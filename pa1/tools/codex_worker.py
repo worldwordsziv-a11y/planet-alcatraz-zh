@@ -11,7 +11,7 @@ import tempfile
 import time
 from collections import Counter
 
-LOG_DIR = r"d:\Gemini\PlanetAlcatraz-ZH\work\codex_logs"
+LOG_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'work', 'codex_logs')
 os.makedirs(LOG_DIR, exist_ok=True)
 
 RE_ANGLE = re.compile(r"<[A-Za-z0-9_]+>")

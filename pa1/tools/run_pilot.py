@@ -4,14 +4,15 @@ Pilot Batch 1: test Codex gpt-6.3-astra (low) on authentic Goblin Russian dialog
 (abubakar.csv + first 45 lines of blackskin.csv + pimple.csv sample) and save the exact
 assembled prompt + side-by-side RU/ZH output for direct editorial review by Antigravity.
 """
+import os
 import json, os, sys
-sys.path.insert(0, r"d:\Gemini\PlanetAlcatraz-ZH\tools")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import codex_worker
 
-with open(r"d:\Gemini\PlanetAlcatraz-ZH\l10n\glossary_anchors.json", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'l10n', 'glossary_anchors.json'), encoding="utf-8") as f:
     GLOSS = json.load(f)
 
-with open(r"d:\Gemini\PlanetAlcatraz-ZH\l10n\extracted\dialogues.json", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'l10n', 'extracted', 'dialogues.json'), encoding="utf-8") as f:
     DLGS = {d["file"]: d for d in json.load(f)}
 
 # Build pilot items: abubakar (16 lines) + pimple first 25 lines + blackskin first 25 lines
@@ -64,6 +65,6 @@ for it in pilot_items:
         "zh": res.get(it["id"], "<MISSING>"),
         "errs": errs.get(it["id"], []),
     })
-with open(r"d:\Gemini\PlanetAlcatraz-ZH\work\pilot_review.json", "w", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'work', 'pilot_review.json'), "w", encoding="utf-8") as f:
     json.dump(review, f, ensure_ascii=False, indent=2)
 print("Saved pilot_review.json!")

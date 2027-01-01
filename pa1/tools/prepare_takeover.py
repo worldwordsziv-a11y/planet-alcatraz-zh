@@ -3,11 +3,12 @@
 Clean empty Codex-out-of-credits .partial.json files and export the exact remaining
 dialogue batches (with matched canonical entities & context) for Antigravity takeover.
 """
+import os
 import glob, json, os, sys
-sys.path.insert(0, r"d:\Gemini\PlanetAlcatraz-ZH\tools")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import run_prose_batches as rpb
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BATCH_DIR = os.path.join(ROOT, "l10n", "batches_prose")
 
 # Remove .partial.json files (from out-of-credits runs) so directory stays clean

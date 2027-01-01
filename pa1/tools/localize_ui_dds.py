@@ -14,7 +14,7 @@ import struct
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IN_DIR = os.path.join(ROOT, "work", "ui_eval")
 OUT_DDS = os.path.join(ROOT, "l10n", "ui_dds")
 OUT_PRV = os.path.join(ROOT, "work", "ui_preview")

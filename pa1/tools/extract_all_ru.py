@@ -7,11 +7,11 @@ import json
 import os
 import sys
 
-sys.path.insert(0, r"d:\Gemini\PlanetAlcatraz-ZH\tools")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pa_csv
 
-ORIG_DIR = r"d:\Gemini\PlanetAlcatraz-ZH\orig_ru\files"
-OUT_DIR  = r"d:\Gemini\PlanetAlcatraz-ZH\l10n\extracted"
+ORIG_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'orig_ru', 'files')
+OUT_DIR  = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'l10n', 'extracted')
 os.makedirs(OUT_DIR, exist_ok=True)
 
 

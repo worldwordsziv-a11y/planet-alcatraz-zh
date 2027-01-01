@@ -9,7 +9,7 @@ import json
 import os
 import sys
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BATCH_DIR = os.path.join(ROOT, "l10n", "batches_core")
 
 with open(os.path.join(ROOT, "l10n", "glossary_anchors.json"), encoding="utf-8") as f:

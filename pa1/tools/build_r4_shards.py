@@ -7,7 +7,7 @@ import json
 import os
 import sys
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUILT = os.path.join(ROOT, "work", "built_files")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import pa_csv

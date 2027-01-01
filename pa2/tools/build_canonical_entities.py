@@ -9,7 +9,7 @@ import os
 import re
 from pathlib import Path
 
-ROOT = Path(r"d:\Gemini\PlanetAlcatraz2-ZH")
+ROOT = Path(__file__).resolve().parents[1]
 BATCH_DIR = ROOT / "l10n" / "batches_core"
 ZH_DIR = ROOT / "l10n" / "zh_core"
 OUT_PATH = ROOT / "l10n" / "canonical_entities.json"

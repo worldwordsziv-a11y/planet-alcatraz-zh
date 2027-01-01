@@ -14,10 +14,10 @@ import re
 import sys
 from collections import Counter, defaultdict
 
-sys.path.insert(0, r"d:\Gemini\PlanetAlcatraz-ZH\tools")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pa_csv
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG_DIR = os.path.join(ROOT, "orig_ru", "files")
 BUILT_DIR = os.path.join(ROOT, "work", "built_files")
 

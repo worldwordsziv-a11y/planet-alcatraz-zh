@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build and audit the Russian asset mirror. Requires Pillow, FFprobe and FFmpeg."""
+import sp2_paths
 
 import ast
 from collections import Counter
@@ -26,7 +27,7 @@ import pak_tool
 
 
 ROOT = Path(__file__).resolve().parents[1]
-GAME = Path(r"D:\steam\steamapps\common\PlanetAlcatraz2")
+GAME = sp2_paths.GAME_DIR
 WORK = ROOT / "work"
 BASE = ("data.pak", "tables.pak", "dialogs.pak", "scripts.pak", "gui.pak")
 OVERLAY = "media01.bm"

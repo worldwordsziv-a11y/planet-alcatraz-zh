@@ -96,7 +96,7 @@ def format_pa_csv_field(val: str, delim: str = ",", force_quote: bool = False, u
 
 
 if __name__ == "__main__":
-    root = r"d:\Gemini\PlanetAlcatraz-ZH\orig_ru\files"
+    root = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'orig_ru', 'files')
     total = 0
     multiline_rows = 0
     bad_dialogues = 0

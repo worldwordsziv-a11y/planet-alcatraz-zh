@@ -3,14 +3,15 @@
 Temporary live A/B smoke test for SP2.exe with work/d3d9.dll + work/smoke_media99.bm.
 Always cleans up all temporary files from the read-only game directory in a finally block.
 """
+import sp2_paths
 import os
 import shutil
 import subprocess
 import sys
 import time
 
-GAME_DIR = r"d:\steam\steamapps\common\PlanetAlcatraz2"
-ROOT = r"d:\Gemini\PlanetAlcatraz2-ZH"
+GAME_DIR = str(sp2_paths.GAME_DIR)
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TMP_FILES = [
     os.path.join(GAME_DIR, "d3d9.dll"),
     os.path.join(GAME_DIR, "media99.bm"),

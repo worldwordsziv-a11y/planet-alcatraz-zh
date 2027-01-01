@@ -1,6 +1,6 @@
 import os, csv, io
 
-root = r'd:\Gemini\PlanetAlcatraz-ZH\orig_ru\files'
+root = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'orig_ru', 'files')
 csvs = sorted(fn for fn in os.listdir(root) if fn.lower().endswith('.csv'))
 print(f'Total extracted RU CSVs: {len(csvs)}')
 

@@ -10,7 +10,7 @@ import subprocess
 import sys
 import time
 
-LOG_DIR = r"d:\Gemini\PlanetAlcatraz2-ZH\work\codex_logs"
+LOG_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'work', 'codex_logs')
 os.makedirs(LOG_DIR, exist_ok=True)
 
 QUOTA_KEYWORDS = [
@@ -43,7 +43,7 @@ def main():
     ap.add_argument("--model", required=True, choices=["gpt-6.2-sol", "gpt-6.3-astra"])
     ap.add_argument("--effort", required=True, choices=["low", "medium", "high"])
     ap.add_argument("--sandbox", default="workspace-write", choices=["read-only", "workspace-write", "danger-full-access"])
-    ap.add_argument("--cwd", default=r"d:\Gemini\PlanetAlcatraz2-ZH")
+    ap.add_argument("--cwd", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     ap.add_argument("--add-dir", action="append", default=[])
     ap.add_argument("--prompt-file", required=True)
     ap.add_argument("--timeout", type=int, default=600)

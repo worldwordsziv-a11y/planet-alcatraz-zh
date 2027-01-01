@@ -8,7 +8,7 @@ import json
 import os
 import sys
 
-ROOT = r"d:\Gemini\PlanetAlcatraz-ZH"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUILT = os.path.join(ROOT, "work", "built_files")
 OUT_DIR = os.path.join(ROOT, "work", "r5_codex")
 os.makedirs(OUT_DIR, exist_ok=True)
