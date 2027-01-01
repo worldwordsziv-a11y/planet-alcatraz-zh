@@ -1,0 +1,402 @@
+[
+  {
+    "id": "core-f204d6f5541c6bc41207de6d",
+    "zh": "服装商人"
+  },
+  {
+    "id": "core-6219ad2e24ee6037476241ed",
+    "zh": "情趣服装商人"
+  },
+  {
+    "id": "core-ded5fbf2ee9e576e357dede7",
+    "zh": "药剂师"
+  },
+  {
+    "id": "core-98aee2cfc102d6e3610e0b03",
+    "zh": "列兵勒热夫斯基"
+  },
+  {
+    "id": "core-ac05b44cccccc0bc87eb5174",
+    "zh": "玛尔塔"
+  },
+  {
+    "id": "core-6ac435895fd67157a93bfc99",
+    "zh": "麦克墨菲"
+  },
+  {
+    "id": "core-c59f53bf6fc1f5182de9e12a",
+    "zh": "帕夫利克"
+  },
+  {
+    "id": "core-14236c72b955dcaa627ef97c",
+    "zh": "佐尔格"
+  },
+  {
+    "id": "core-806fff91dae1849a5c427b37",
+    "zh": "米茨涅"
+  },
+  {
+    "id": "core-366dd6e7c4e4f14c836bdab3",
+    "zh": "米尔扎"
+  },
+  {
+    "id": "core-baffa8ad5c2d72d6833ce855",
+    "zh": "穆奇"
+  },
+  {
+    "id": "core-66c974fb4222f5766fbb15ff",
+    "zh": "诱变剂"
+  },
+  {
+    "id": "core-6f5b2d995ac3ea5c72368afb",
+    "zh": "姆武姆巴"
+  },
+  {
+    "id": "core-c408f33e75a06a7ea49b09d6",
+    "zh": "纳科西卡先生"
+  },
+  {
+    "id": "core-d14d46c6acbded0cb3750cdf",
+    "zh": "涅巴卢耶夫"
+  },
+  {
+    "id": "core-0b610e3b5ba88a3d0757e96b",
+    "zh": "恩贡迪"
+  },
+  {
+    "id": "core-be5149797632d29b46ea8e86",
+    "zh": "尼亚姆巴"
+  },
+  {
+    "id": "core-9f899321cd2b95c3f826d7b6",
+    "zh": "奥姆帕"
+  },
+  {
+    "id": "core-ab12c09e1e5d0d6d86abd00d",
+    "zh": "奥多"
+  },
+  {
+    "id": "core-26d946f7430f84502777cb77",
+    "zh": "奥托"
+  },
+  {
+    "id": "core-bccb7d1db2e48571f8d3a101",
+    "zh": "可疑的家伙"
+  },
+  {
+    "id": "core-8598680c08f32b9f913df599",
+    "zh": "朴信"
+  },
+  {
+    "id": "core-c2a180861a30092876bc0102",
+    "zh": "帕姆巴"
+  },
+  {
+    "id": "core-4125d38380ecbaa134303e69",
+    "zh": "坦克驾驶员"
+  },
+  {
+    "id": "core-dc974ab9356fed373a4d472b",
+    "zh": "科普良老爹"
+  },
+  {
+    "id": "core-00539ff5181d0c86f38a74e2",
+    "zh": "帕普卢"
+  },
+  {
+    "id": "core-071ac0d35a91696be51024cc",
+    "zh": "帕特里克"
+  },
+  {
+    "id": "core-43a5f3a0b10b21994a597060",
+    "zh": "鹏鹏"
+  },
+  {
+    "id": "core-7d8caaa6d21aab1bb39ef34e",
+    "zh": "鲁比·罗德"
+  },
+  {
+    "id": "core-e70600ae9c3dfe458f56bc2e",
+    "zh": "库扬巴"
+  },
+  {
+    "id": "core-0eee6fe0868ff8bcfa5600fe",
+    "zh": "彼得罗夫斯基"
+  },
+  {
+    "id": "core-9c3ffb8bfbb5e4fd2d36e60d",
+    "zh": "皮埃尔"
+  },
+  {
+    "id": "core-d4727146a29f80cbf87b020d",
+    "zh": "铁钎"
+  },
+  {
+    "id": "core-694472e1b780b5b5ccd243c8",
+    "zh": "普柳什金"
+  },
+  {
+    "id": "core-1b004adc70f87fe7c9a259c7",
+    "zh": "中士特列普洛夫"
+  },
+  {
+    "id": "core-67914fcb2550d7ffad7ccd6f",
+    "zh": "波尔波"
+  },
+  {
+    "id": "core-5e898369b708247bd426751e",
+    "zh": "禁闭室守卫"
+  },
+  {
+    "id": "core-01e8630085e4461c53f35747",
+    "zh": "隆布罗佐维奇教授"
+  },
+  {
+    "id": "core-07101c7ed0f4f551b542f04b",
+    "zh": "普罗霍尔"
+  },
+  {
+    "id": "core-b7519b2abb53408c17b7a1b7",
+    "zh": "普·巴卡"
+  },
+  {
+    "id": "core-2570d8f5b2c13fbf0d1231d9",
+    "zh": "马丁"
+  },
+  {
+    "id": "core-1cafd180bff53b3c0e0052f1",
+    "zh": "路德"
+  },
+  {
+    "id": "core-8e07e8d87179dcbe70bf54d8",
+    "zh": "金"
+  },
+  {
+    "id": "core-6d8dead4a955cea80114bf81",
+    "zh": "雇佣兵"
+  },
+  {
+    "id": "core-330d68d963d8d8562d230258",
+    "zh": "勒内·伽利玛"
+  },
+  {
+    "id": "core-3f5a7813196f8161c134ed5f",
+    "zh": "里奇"
+  },
+  {
+    "id": "core-151c0bd140e24837094b7474",
+    "zh": "罗伯特修士"
+  },
+  {
+    "id": "core-65fda5ad27924ce8cb042a7c",
+    "zh": "罗马·香兰素"
+  },
+  {
+    "id": "core-205a22ac09d17d3ad11958aa",
+    "zh": "罗密欧"
+  },
+  {
+    "id": "core-74c6fcccccaffedd0ea7bf10",
+    "zh": "罗恩"
+  },
+  {
+    "id": "core-782bb28962f05c948937941e",
+    "zh": "罗纳德"
+  },
+  {
+    "id": "core-5acefe6ad4f84d433a18c473",
+    "zh": "鲁道夫·巴姆勒"
+  },
+  {
+    "id": "core-d6d1ea594ad6bd19934df46b",
+    "zh": "鲁道夫·肯尼希"
+  },
+  {
+    "id": "core-49488f387207dbe6d43f9800",
+    "zh": "卷筒"
+  },
+  {
+    "id": "core-6950dbda4536489733a214a0",
+    "zh": "铁锈"
+  },
+  {
+    "id": "core-a6bd30ea4d1ead2493674aef",
+    "zh": "博迪克"
+  },
+  {
+    "id": "core-6375d3ee30f140ea9ff31e91",
+    "zh": "保险柜"
+  },
+  {
+    "id": "core-eb2b345830a9e225d882a917",
+    "zh": "赛义德"
+  },
+  {
+    "id": "core-73dc3277b6cc0af64a0de232",
+    "zh": "中士捷尔皮洛夫"
+  },
+  {
+    "id": "core-1f7b80e159b681e4a2187fdf",
+    "zh": "桑迪"
+  },
+  {
+    "id": "core-583c03469b67eb55d01619bc",
+    "zh": "刮刀"
+  },
+  {
+    "id": "core-2e23d4a77fe555a8f5fe5a6a",
+    "zh": "徐赫"
+  },
+  {
+    "id": "core-e1153434904464a35003d938",
+    "zh": "塞古"
+  },
+  {
+    "id": "core-ca40f25f70502cdfb885f64d",
+    "zh": "尚宗"
+  },
+  {
+    "id": "core-1a3438edbdff0f25ad4b1465",
+    "zh": "什马翁"
+  },
+  {
+    "id": "core-82ec967c577926c734a72e21",
+    "zh": "溜子"
+  },
+  {
+    "id": "core-4d52c093cd15a38872b298f3",
+    "zh": "施特劳赫博士"
+  },
+  {
+    "id": "core-373a7cad90e1136ee58c815e",
+    "zh": "星峰"
+  },
+  {
+    "id": "core-4fc5545c00a6d1c977da91a5",
+    "zh": "西武欣"
+  },
+  {
+    "id": "core-bf6b0bb7357c380fb91bb2cd",
+    "zh": "斯利姆"
+  },
+  {
+    "id": "core-a433b28ed401a7371c89464f",
+    "zh": "列兵斯米尔诺夫"
+  },
+  {
+    "id": "core-1be79b0e2edbb8f4baaca3bf",
+    "zh": "布拉特"
+  },
+  {
+    "id": "core-e13e1055f5e1406b73563dac",
+    "zh": "铁匠铺守卫"
+  },
+  {
+    "id": "core-88f0013ede66cce7c3a22f3c",
+    "zh": "索尼娅"
+  },
+  {
+    "id": "core-fffa611eebcac679bcc2c8c6",
+    "zh": "斯捷潘·刘"
+  },
+  {
+    "id": "core-febd39ca3a8f6bfabd0ff527",
+    "zh": "列兵斯托哈诺夫"
+  },
+  {
+    "id": "core-841548266e78d2c21f999f13",
+    "zh": "苏莱"
+  },
+  {
+    "id": "core-80e9d11ed12127fe996d30a1",
+    "zh": "阴沉"
+  },
+  {
+    "id": "core-2db2412dd13b0d8ae82e677c",
+    "zh": "向洛"
+  },
+  {
+    "id": "core-5d4245d1498873d9ee4a49a6",
+    "zh": "泰森"
+  },
+  {
+    "id": "core-6a080e246947a2730fedcecd",
+    "zh": "泰洛"
+  },
+  {
+    "id": "core-6f57d392c2c1e2432f793666",
+    "zh": "泰勒"
+  },
+  {
+    "id": "core-b2d7e671084de1a5c900a2b6",
+    "zh": "泰勒斯"
+  },
+  {
+    "id": "core-30aebe2c39c534c3d52065f1",
+    "zh": "察茨克斯"
+  },
+  {
+    "id": "core-3f2293c95497355966e93a61",
+    "zh": "特姆勒·韦尔克"
+  },
+  {
+    "id": "core-32b10f4a40343bd7a2db36a5",
+    "zh": "托比亚斯"
+  },
+  {
+    "id": "core-1e0db34b3d5fa13163095a20",
+    "zh": "托梁"
+  },
+  {
+    "id": "core-4b2e98572c6d08f466e6efe8",
+    "zh": "托马斯·黑克勒"
+  },
+  {
+    "id": "core-f7a1ae3f17b2e7349de2bb85",
+    "zh": "特里丰内奇"
+  },
+  {
+    "id": "core-23ad306f3914c7585e580048",
+    "zh": "袁梅"
+  },
+  {
+    "id": "core-ea915da59054223fae1b8e0b",
+    "zh": "乌巴罗"
+  },
+  {
+    "id": "core-104f5f8837ce7b91159e246d",
+    "zh": "尤金"
+  },
+  {
+    "id": "core-d312d206f260e26b589e74fe",
+    "zh": "巫毒祭司灰烬"
+  },
+  {
+    "id": "core-c4bbcdfab39a0c92b5cf7c99",
+    "zh": "乌帕"
+  },
+  {
+    "id": "core-f9b183cb834195ff72c0e5a4",
+    "zh": "火苗师傅"
+  },
+  {
+    "id": "core-fd432edc73d029843df26baa",
+    "zh": "赛师傅"
+  },
+  {
+    "id": "core-aca181d21eb67948ebc9c3d9",
+    "zh": "苍蝇师傅"
+  },
+  {
+    "id": "core-68695ebb8b7f83076d03d72a",
+    "zh": "克劳斯师傅"
+  },
+  {
+    "id": "core-31b4b0f8a3a0d66c71d8f06a",
+    "zh": "格鲁伯师傅"
+  },
+  {
+    "id": "core-fd435ef23d210bd0e8b0f67c",
+    "zh": "万国"
+  }
+]

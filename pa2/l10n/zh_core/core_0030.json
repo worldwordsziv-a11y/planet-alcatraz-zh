@@ -1,0 +1,398 @@
+[
+  {
+    "id": "core-456b735f22e4659174b13644",
+    "zh": "冰封山区，怪物来袭"
+  },
+  {
+    "id": "core-505bc997a5ebefccabd087eb",
+    "zh": "冰封山区，袭击村落"
+  },
+  {
+    "id": "core-72e441c5ce145458a8074484",
+    "zh": "冰封山区，保卫村落"
+  },
+  {
+    "id": "core-ce9444a65de7704dc83304ab",
+    "zh": "冰封山区，与恶棍交火"
+  },
+  {
+    "id": "core-68ecdb75145d1e61f9ba240b",
+    "zh": "冰封山区，猎杀变异怪"
+  },
+  {
+    "id": "core-13aa6844ce7a3e7c896852ab",
+    "zh": "冰封山区，袭击商队"
+  },
+  {
+    "id": "core-5459bb0cc1b53b12c7e465e3",
+    "zh": "冰封山区，保护商队"
+  },
+  {
+    "id": "core-1267c91b777b7e87c7671aea",
+    "zh": "梦之街，北侧"
+  },
+  {
+    "id": "core-ca8f1377102937de4f8078e0",
+    "zh": "梦之街，南侧"
+  },
+  {
+    "id": "core-248849997fea6fa6573278a6",
+    "zh": "草原，猎杀怪物"
+  },
+  {
+    "id": "core-e260d5c23a65462f73de44fb",
+    "zh": "草原，猎杀变异怪"
+  },
+  {
+    "id": "core-ae6d725ab82a698cefd9e791",
+    "zh": "草原，清剿"
+  },
+  {
+    "id": "core-e1c5af2be94efb6b9a707acc",
+    "zh": "草原，怪物来袭"
+  },
+  {
+    "id": "core-381cc207a1155cc9474da5ed",
+    "zh": "草原，袭击村落"
+  },
+  {
+    "id": "core-6b5ca5c3e06763153bb0071e",
+    "zh": "草原，保卫村落"
+  },
+  {
+    "id": "core-9612b17f1644ec701cdd42ff",
+    "zh": "草原，与恶棍交火"
+  },
+  {
+    "id": "core-5db4280a6a42b6020aaa5ad5",
+    "zh": "草原，袭击商队"
+  },
+  {
+    "id": "core-31ca1131ea8740268f35a11c",
+    "zh": "草原，保护商队"
+  },
+  {
+    "id": "core-57f768f86c0f32d7b336db74",
+    "zh": "沼泽祭坛"
+  },
+  {
+    "id": "core-eccd11e0600af43c47f82e90",
+    "zh": "AI测试王国"
+  },
+  {
+    "id": "core-84092fc02ad9f2e9d1672a54",
+    "zh": "火车停靠点"
+  },
+  {
+    "id": "core-e02664b43362e7566c49c254",
+    "zh": "白人区，码头"
+  },
+  {
+    "id": "core-a886bd9ddda75829d40bc639",
+    "zh": "白人区，中心"
+  },
+  {
+    "id": "core-9a9f11f0d425ac7a26dc1e8f",
+    "zh": "黄人区，中心"
+  },
+  {
+    "id": "core-3fbc25de8d403963845e39e0",
+    "zh": "锦途村"
+  },
+  {
+    "id": "core-7d094eff3f8ca1541584eba8",
+    "zh": "黄人区，码头"
+  },
+  {
+    "id": "core-ab631a1673ec1c57254df8c3",
+    "zh": "黄人区，北侧"
+  },
+  {
+    "id": "core-66fceb9813dff2b8de0febbc",
+    "zh": "蝙蝠"
+  },
+  {
+    "id": "core-5a326e9fe41b74b8f5dc85e3",
+    "zh": "幼年战鼠"
+  },
+  {
+    "id": "core-30ca09f852984bb2a9dea85c",
+    "zh": "战鼠"
+  },
+  {
+    "id": "core-4f605f1e09956101f957e741",
+    "zh": "老练战鼠"
+  },
+  {
+    "id": "core-bf3661966fc32d9d0252d1bc",
+    "zh": "深渊梦魇"
+  },
+  {
+    "id": "core-1ee15131af80d363851b96b5",
+    "zh": "不正经的蜜蜂"
+  },
+  {
+    "id": "core-37fedbe8c2f743a7e7d7be54",
+    "zh": "弗图尔库"
+  },
+  {
+    "id": "core-62a5bb157566197f06e6a5ee",
+    "zh": "家犬"
+  },
+  {
+    "id": "core-41bb4c17595660c57cee79ad",
+    "zh": "幼年猩猩怪"
+  },
+  {
+    "id": "core-a3c997f043bf42ada2df2b20",
+    "zh": "老练猩猩怪"
+  },
+  {
+    "id": "core-f26ceedb8debe254ab5a4dfc",
+    "zh": "白毛猩猩怪"
+  },
+  {
+    "id": "core-4cfd8583d4406327e1584fd6",
+    "zh": "大力猩猩怪"
+  },
+  {
+    "id": "core-cdfd123862715787d9514863",
+    "zh": "持棍幼年猩猩怪"
+  },
+  {
+    "id": "core-7712b30946dad575e7c750e1",
+    "zh": "持棍老练猩猩怪"
+  },
+  {
+    "id": "core-a73685441ed3f2ea6ba474c3",
+    "zh": "持棍白毛猩猩怪"
+  },
+  {
+    "id": "core-6ea489f5ea8093f302d0c11c",
+    "zh": "持棍大力猩猩怪"
+  },
+  {
+    "id": "core-9b1f63d109aaee5b73e64ca7",
+    "zh": "椒盐卷饼怪"
+  },
+  {
+    "id": "core-e75aa1c6068895291a639970",
+    "zh": "母椒盐卷饼怪"
+  },
+  {
+    "id": "core-31a8505af677c822f1d83e2a",
+    "zh": "小母鸡"
+  },
+  {
+    "id": "core-e0e7325b932653ab0e7c4d4c",
+    "zh": "幼年鬣狗"
+  },
+  {
+    "id": "core-32d80dfb8cdfeadeeeccc3d5",
+    "zh": "鬣狗"
+  },
+  {
+    "id": "core-45ee7e11629e57b8cd7a4d67",
+    "zh": "老练鬣狗"
+  },
+  {
+    "id": "core-8c9347995c1a0321a03d9071",
+    "zh": "酸液跳鼠"
+  },
+  {
+    "id": "core-afb816938b7d705489d47c17",
+    "zh": "白化跳鼠"
+  },
+  {
+    "id": "core-4e2e69d79841c8c5120b6d1d",
+    "zh": "黄色蜥蜴"
+  },
+  {
+    "id": "core-6f1410449bd5b66c912219e5",
+    "zh": "绿色蜥蜴"
+  },
+  {
+    "id": "core-24210e3f89a2eb020ddc57d3",
+    "zh": "红色蜥蜴"
+  },
+  {
+    "id": "core-13f8e92ed0c3bdc569110962",
+    "zh": "螳螂"
+  },
+  {
+    "id": "core-4a7e351b63fa905dc6fc6eec",
+    "zh": "棕色螳螂"
+  },
+  {
+    "id": "core-2319809011618d112ea8c1de",
+    "zh": "绿色螳螂"
+  },
+  {
+    "id": "core-9bc9aad341eceeeee117d065",
+    "zh": "蛛形怪"
+  },
+  {
+    "id": "core-67da0d5ddfa176f877ea40eb",
+    "zh": "幼年棘蜥"
+  },
+  {
+    "id": "core-3f649f64346fb1c9c1d3c184",
+    "zh": "棘蜥"
+  },
+  {
+    "id": "core-a8dda74cdc61686abb75df6c",
+    "zh": "年迈棘蜥"
+  },
+  {
+    "id": "core-fd4c57b4fbaeaf20c8d2f4e3",
+    "zh": "昼行爬兽"
+  },
+  {
+    "id": "core-a05064c3cf0f7bbb7a221464",
+    "zh": "暮行爬兽"
+  },
+  {
+    "id": "core-da1e2770248627b853a3d5fd",
+    "zh": "夜行爬兽"
+  },
+  {
+    "id": "core-c96be1196940084e4162f1a5",
+    "zh": "巨型跳蚤"
+  },
+  {
+    "id": "core-4a734a8859e8480007bd25f6",
+    "zh": "鸵鸟"
+  },
+  {
+    "id": "core-9bb0e8063b1d0447c09c8f6b",
+    "zh": "战斗鸵鸟"
+  },
+  {
+    "id": "core-7f074acc000f1975d7a76956",
+    "zh": "杀人鸵鸟"
+  },
+  {
+    "id": "core-5076859cab8300762c59c3dc",
+    "zh": "绿色狒狒"
+  },
+  {
+    "id": "core-3ce6fda4eb8e07e2557daf45",
+    "zh": "灰色狒狒"
+  },
+  {
+    "id": "core-a9f73f5dd5228a50ae2b7cce",
+    "zh": "黑色狒狒"
+  },
+  {
+    "id": "core-01fa03b4f56a14bbc55d630b",
+    "zh": "持刀绿色狒狒"
+  },
+  {
+    "id": "core-26f182d0dd230c8fc34f88f2",
+    "zh": "持刀灰色狒狒"
+  },
+  {
+    "id": "core-aafc2ea3ebb572a7e3cc9084",
+    "zh": "持刀黑色狒狒"
+  },
+  {
+    "id": "core-e1e5d60030951d16e90edb04",
+    "zh": "猪牛犊"
+  },
+  {
+    "id": "core-6369d6c97356f9db892b1cda",
+    "zh": "母猪牛"
+  },
+  {
+    "id": "core-5eff9bddbbf8207eabd15af5",
+    "zh": "公猪牛"
+  },
+  {
+    "id": "core-e12522497f7f1c5c1af1a341",
+    "zh": "蓝眼妞"
+  },
+  {
+    "id": "core-dc9290ef12f3a5b4d286ba80",
+    "zh": "小鲱鱼"
+  },
+  {
+    "id": "core-9c91b23fa9af44529c2d3b20",
+    "zh": "倒挂金钟"
+  },
+  {
+    "id": "core-964b0c4ed73281a990e7319f",
+    "zh": "棕色豪猪"
+  },
+  {
+    "id": "core-622f04c9a804d70cea4a932e",
+    "zh": "灰色豪猪"
+  },
+  {
+    "id": "core-03bfb26694596cdb90c23003",
+    "zh": "黑色豪猪"
+  },
+  {
+    "id": "core-fae1c4b28473bdd71224b748",
+    "zh": "地狱刺猬"
+  },
+  {
+    "id": "core-d80894d74a755852ac0aa37f",
+    "zh": "幼年老鼠"
+  },
+  {
+    "id": "core-7f756645e06a4b9ee683562f",
+    "zh": "老练老鼠"
+  },
+  {
+    "id": "core-9fd6ccf66532963793dbbcf3",
+    "zh": "幼年鼠狼兽"
+  },
+  {
+    "id": "core-8fe7a4c1e3a2e227f14c08bf",
+    "zh": "鼠狼兽"
+  },
+  {
+    "id": "core-7beb3739acdff6434796fe05",
+    "zh": "老练鼠狼兽"
+  },
+  {
+    "id": "core-56dd9e7f269810eae4db44a2",
+    "zh": "小蛞蝓"
+  },
+  {
+    "id": "core-00db8dcc5d3313b2051b2b9e",
+    "zh": "蛞蝓"
+  },
+  {
+    "id": "core-f690ba901bacc03ab5fa51ea",
+    "zh": "巨型蛞蝓"
+  },
+  {
+    "id": "core-ca1e94aa1411e5f0be2a80e1",
+    "zh": "幼年避日蛛"
+  },
+  {
+    "id": "core-6982e1e015a12258efc77756",
+    "zh": "灰色避日蛛"
+  },
+  {
+    "id": "core-5de9e439d0b07e0573f92d67",
+    "zh": "黑色避日蛛"
+  },
+  {
+    "id": "core-2443783c73352261dfa6e053",
+    "zh": "地狱蜘蛛"
+  },
+  {
+    "id": "core-280bb199f498764894eab318",
+    "zh": "小蜘蛛"
+  },
+  {
+    "id": "core-72ff4bef00a0c6084b3c563b",
+    "zh": "鸵鸟标本"
+  },
+  {
+    "id": "core-d65f16165db7f3df0619c027",
+    "zh": "喷火坦克"
+  }
+]

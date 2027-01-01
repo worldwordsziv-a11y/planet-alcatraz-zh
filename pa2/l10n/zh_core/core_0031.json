@@ -1,0 +1,402 @@
+[
+  {
+    "id": "core-9edb945df918b22d4f82a037",
+    "zh": "棕色蟑螂"
+  },
+  {
+    "id": "core-daf5dfcd5edc8845d638bec6",
+    "zh": "绿色蟑螂"
+  },
+  {
+    "id": "core-bd2b489fe06c91a69214baa2",
+    "zh": "紫色蟑螂"
+  },
+  {
+    "id": "core-f7198727fca714dc7c6a4654",
+    "zh": "触手"
+  },
+  {
+    "id": "core-140294746518634de00a8747",
+    "zh": "绿色蟾蜥"
+  },
+  {
+    "id": "core-41012118fa62ecf0c0ea3f7b",
+    "zh": "棕色蟾蜥"
+  },
+  {
+    "id": "core-3e96ca639761cdde10e05771",
+    "zh": "沼泽蟾蜥"
+  },
+  {
+    "id": "core-148b98fb9aa44dc57efeb713",
+    "zh": "地狱蟾蜍"
+  },
+  {
+    "id": "core-8b986c960be9b75f92891849",
+    "zh": "幼年巨蜥"
+  },
+  {
+    "id": "core-36bdd16b160be3b802c650a9",
+    "zh": "巨蜥"
+  },
+  {
+    "id": "core-bd98b18107accd048f74f5d4",
+    "zh": "老练巨蜥"
+  },
+  {
+    "id": "core-59c715c388d34744a41468d5",
+    "zh": "地狱巨蜥"
+  },
+  {
+    "id": "core-1240176f7bb2524b28a73abf",
+    "zh": "红色野猪"
+  },
+  {
+    "id": "core-c55c07578d933506836b3971",
+    "zh": "白鬃野猪"
+  },
+  {
+    "id": "core-fda8b6e540b5b9e86f5db802",
+    "zh": "幼年野狗"
+  },
+  {
+    "id": "core-5a3b6d27424fae6a4920b329",
+    "zh": "野狗"
+  },
+  {
+    "id": "core-9ad2bcaf7e5930a7c6326870",
+    "zh": "老练野狗"
+  },
+  {
+    "id": "core-27dd2744a242c172aa82815c",
+    "zh": "棕色兽蜥"
+  },
+  {
+    "id": "core-ad60f8327eba63492ddfcda3",
+    "zh": "兽蜥"
+  },
+  {
+    "id": "core-69f4f8796cb0ee122bd8590a",
+    "zh": "绿色兽蜥"
+  },
+  {
+    "id": "core-882dbb8c37177a2d52a59630",
+    "zh": "河马斯拉"
+  },
+  {
+    "id": "core-53aa087610543b5d7570be73",
+    "zh": "酸溜菇1"
+  },
+  {
+    "id": "core-4585e602585464937a2fcdd9",
+    "zh": "酸溜菇2"
+  },
+  {
+    "id": "core-036d89ebbeb07ce17ade2069",
+    "zh": "酸溜菇3"
+  },
+  {
+    "id": "core-486600484d08696009963808",
+    "zh": "机床"
+  },
+  {
+    "id": "core-5f543ab56b84cc780d2ef3a6",
+    "zh": "公告栏"
+  },
+  {
+    "id": "core-b996ece749f924778f752422",
+    "zh": "呕吐菇1"
+  },
+  {
+    "id": "core-a8b9fce9fc467fc2094c1f66",
+    "zh": "呕吐菇2"
+  },
+  {
+    "id": "core-6985e18c23023c6ed7e8e8cb",
+    "zh": "呕吐菇3"
+  },
+  {
+    "id": "core-3ec63e671f3c4b1a53316c3e",
+    "zh": "呕吐菇4"
+  },
+  {
+    "id": "core-d9b32496fb77e9a6f1d29a3f",
+    "zh": "rafi14用呕吐菇"
+  },
+  {
+    "id": "core-eac833cfe9c77bd45fafe268",
+    "zh": "淤青菇1"
+  },
+  {
+    "id": "core-2aa8fb97be5862d2a480bfe2",
+    "zh": "淤青菇2"
+  },
+  {
+    "id": "core-933c580dd5aa046d848aa15a",
+    "zh": "淤青菇3"
+  },
+  {
+    "id": "core-3a4987f0f16a797736414d51",
+    "zh": "淤青菇4"
+  },
+  {
+    "id": "core-0d71f374283079a6dd9daacc",
+    "zh": "正在坠落的黑方块"
+  },
+  {
+    "id": "core-e3895ced9ced8d15b5697b7d",
+    "zh": "床头柜"
+  },
+  {
+    "id": "core-7d60fd5c66b75bec6d9d149d",
+    "zh": "胡佛的床头柜"
+  },
+  {
+    "id": "core-4935a800a7c8ac905bf5c78d",
+    "zh": "大炮"
+  },
+  {
+    "id": "core-373f04d677cbdabadef11e71",
+    "zh": "胡萝卜1"
+  },
+  {
+    "id": "core-20ebb65929ffb82840f90a81",
+    "zh": "胡萝卜2"
+  },
+  {
+    "id": "core-641b4ab71d766fca3070cdc9",
+    "zh": "胡萝卜3"
+  },
+  {
+    "id": "core-48c864e82ddb2c5fafd852d8",
+    "zh": "胡萝卜4"
+  },
+  {
+    "id": "core-ea9862f36322261b444ffff4",
+    "zh": "箱子"
+  },
+  {
+    "id": "core-446a2bec171990fee2a84c75",
+    "zh": "关着的门"
+  },
+  {
+    "id": "core-bb6afb6f51308bf1761f632f",
+    "zh": "中式帆船"
+  },
+  {
+    "id": "core-c06603ed03d1cd28a8b1143b",
+    "zh": "门"
+  },
+  {
+    "id": "core-8fadca9ac28d6ffdc7cf4235",
+    "zh": "“彻底完蛋”稻草人"
+  },
+  {
+    "id": "core-74fed5f58efa3fc85c4be783",
+    "zh": "大麻1"
+  },
+  {
+    "id": "core-7b66cc87f974c0b94e8458ee",
+    "zh": "大麻2"
+  },
+  {
+    "id": "core-f74c84e1d6e7df80bc997c02",
+    "zh": "大麻3"
+  },
+  {
+    "id": "core-24f1a19efa33a688712a31f3",
+    "zh": "大麻4"
+  },
+  {
+    "id": "core-18be583a743442c640ecc77c",
+    "zh": "煤气厂"
+  },
+  {
+    "id": "core-745d38f98cd9f4ddf20f392d",
+    "zh": "金马桶"
+  },
+  {
+    "id": "core-1aa20d0e7f9404e50f50d17d",
+    "zh": "通风扇"
+  },
+  {
+    "id": "core-bb998bfb9bc73ed63c627e5d",
+    "zh": "坏掉的通风扇"
+  },
+  {
+    "id": "core-302120288dd804fc0c93f047",
+    "zh": "铣床"
+  },
+  {
+    "id": "core-974b78c3fb53927086975a53",
+    "zh": "压力机"
+  },
+  {
+    "id": "core-f603b875b649ba4d88a73e1e",
+    "zh": "轧机"
+  },
+  {
+    "id": "core-c5cf1c0e3679067c2a0ce7aa",
+    "zh": "冲床"
+  },
+  {
+    "id": "core-507583d01a005de3f4b5b164",
+    "zh": "钻床"
+  },
+  {
+    "id": "core-5a46d9683fb3d248c50c31d3",
+    "zh": "车床"
+  },
+  {
+    "id": "core-5e27d7fedb76541772d3eb18",
+    "zh": "来自太空的包裹"
+  },
+  {
+    "id": "core-0e947da0642838634e743764",
+    "zh": "矿井入口"
+  },
+  {
+    "id": "core-10d6f226a8d9039dd6bf9b85",
+    "zh": "矿坑梯子"
+  },
+  {
+    "id": "core-977d16ae95a3cd33640612fa",
+    "zh": "平台"
+  },
+  {
+    "id": "core-90cb29570c490d66f117f95e",
+    "zh": "暗门"
+  },
+  {
+    "id": "core-08f4652c736a2379ef33a08f",
+    "zh": "宇宙飞船"
+  },
+  {
+    "id": "core-989704a5f3e386799f4c0280",
+    "zh": "碎石机转轮"
+  },
+  {
+    "id": "core-fceababed3ce759a3f253599",
+    "zh": "碎石机传送带"
+  },
+  {
+    "id": "core-c827dd429604b8d72bbca45f",
+    "zh": "风车"
+  },
+  {
+    "id": "core-688cdbc96e17ca1ff03d17a8",
+    "zh": "土豆1"
+  },
+  {
+    "id": "core-e40a0c528d34eb28f404d7a1",
+    "zh": "土豆2"
+  },
+  {
+    "id": "core-2c705d339220450193045e5d",
+    "zh": "土豆3"
+  },
+  {
+    "id": "core-360c4731268e26bfdb575731",
+    "zh": "土豆4"
+  },
+  {
+    "id": "core-deac3156a06f9c8a063d8909",
+    "zh": "土豆5"
+  },
+  {
+    "id": "core-26e56ccb7d1ea15e04fae8a1",
+    "zh": "土豆6"
+  },
+  {
+    "id": "core-bc070bcb65d0be78ce341663",
+    "zh": "土豆7"
+  },
+  {
+    "id": "core-af726eae2e340df060b2d321",
+    "zh": "土豆8"
+  },
+  {
+    "id": "core-164c7880d9a48daac12145a3",
+    "zh": "土豆9"
+  },
+  {
+    "id": "core-6c99ab7d0a01bac35e765bb9",
+    "zh": "土豆10"
+  },
+  {
+    "id": "core-50a31fa03d2d55419a5e8906",
+    "zh": "钱包"
+  },
+  {
+    "id": "core-6af9e8659709d47007be0dd3",
+    "zh": "行军背包"
+  },
+  {
+    "id": "core-538e9203c10b86ca9baf8c43",
+    "zh": "大衣柜"
+  },
+  {
+    "id": "core-41f6ab10351d92f820029094",
+    "zh": "宇宙飞船（旧型号）"
+  },
+  {
+    "id": "core-69a18c6829d81de441a78a88",
+    "zh": "斑点呕吐菇1"
+  },
+  {
+    "id": "core-61e18b5d7a9f0453d21a292a",
+    "zh": "斑点呕吐菇2"
+  },
+  {
+    "id": "core-15abcf11f1847af0a99f48ba",
+    "zh": "斑点呕吐菇3"
+  },
+  {
+    "id": "core-4e92f0d7ec1aa2b286338b39",
+    "zh": "斑点呕吐菇4"
+  },
+  {
+    "id": "core-003a553eabf29dbb6ea98fef",
+    "zh": "楼梯"
+  },
+  {
+    "id": "core-16a50707ccde3420739670fe",
+    "zh": "直梯"
+  },
+  {
+    "id": "core-678665b3084f49756826d1ca",
+    "zh": "直梯2"
+  },
+  {
+    "id": "core-deeffafdf89fb126308c2e72",
+    "zh": "潜艇"
+  },
+  {
+    "id": "core-3f8d9d066a62fa3e8358e1e1",
+    "zh": "洞口"
+  },
+  {
+    "id": "core-949e5e6697a168a120db332d",
+    "zh": "王牌毒菇1"
+  },
+  {
+    "id": "core-0c5f014767551805f47c1d92",
+    "zh": "王牌毒菇2"
+  },
+  {
+    "id": "core-fee1df0dee2e92c6be9230c3",
+    "zh": "王牌毒菇3"
+  },
+  {
+    "id": "core-bca4448b7aa319f6e49d2c84",
+    "zh": "蓝毒菇1"
+  },
+  {
+    "id": "core-50d87a3ab444c372e5236625",
+    "zh": "蓝毒菇2"
+  },
+  {
+    "id": "core-a7a3bb3a4206dc5b95258658",
+    "zh": "蓝毒菇3"
+  }
+]

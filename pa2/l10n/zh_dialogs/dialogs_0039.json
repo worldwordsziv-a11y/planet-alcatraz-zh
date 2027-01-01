@@ -1,0 +1,442 @@
+[
+  {
+    "id": "dialogs-3a9a3008deaee09cc095c2a6",
+    "zh": "火钩子和白菜帮子不想招惹我，提出花钱把这事私了。封口费该敲他们多少好呢……"
+  },
+  {
+    "id": "dialogs-c13b3aaf743799ee15adddf3",
+    "zh": "啧啧啧！！！ <discontent>"
+  },
+  {
+    "id": "dialogs-270d9f26e77516549ab02710",
+    "zh": "{凶相毕露}啊——！！！去死吧，狗杂种！！！ <discontent>"
+  },
+  {
+    "id": "dialogs-937ce8d0b54927968bdd9c9e",
+    "zh": "我们最多给五千！ <discontent>"
+  },
+  {
+    "id": "dialogs-20b8287fd74bacf8d27375fa",
+    "zh": "行了，赶紧走吧，别惹我们不痛快！不然，不痛快的恐怕就是你自己了！！！ <discontent>"
+  },
+  {
+    "id": "dialogs-5ed351e4e4be689800669663",
+    "zh": "大叔，你怎么还没滚蛋啊？！ <discontent>"
+  },
+  {
+    "id": "dialogs-a0523912e0788127cdfa9ffb",
+    "zh": "{你面前是个瘦高个儿，看不出多大年纪。下巴宽厚，脑袋剃得精光。他身后探出个同样瘦巴巴的矮子，一双小眼睛滴溜溜乱转，鼻梁叫人打塌了}滚蛋吧，大叔！ <attention>"
+  },
+  {
+    "id": "dialogs-8b89634d1204aae53e2e5cb7",
+    "zh": "他们掏了整整两万！"
+  },
+  {
+    "id": "dialogs-ff723d5462e10f98badf30f7",
+    "zh": "{狂笑}那你可找错人了！茅坑就在旁边，能扛多少拿多少！ <reverie>"
+  },
+  {
+    "id": "dialogs-aaf9cc495508bf390251c720",
+    "zh": "你他妈也太狂了，公猪牛！！！趁还活着，赶紧滚！ <discontent>"
+  },
+  {
+    "id": "dialogs-fc876192efb6ca25b52b341d",
+    "zh": "{看了同伙一眼}这小狗崽子死定了！ <discontent>"
+  },
+  {
+    "id": "dialogs-75b7f9a1099ee346edfea6c0",
+    "zh": "好嘞！这就给你！！！{满兜乱摸}刚才还有呢，这会儿没了！白菜帮子，是不是你拿了？！ <reverie>"
+  },
+  {
+    "id": "dialogs-82e86eb24e8c250261d1838e",
+    "zh": "可别跟上回似的，这回使劲儿滚，给我滚个彻底！ <discontent>"
+  },
+  {
+    "id": "dialogs-cd072314172822574626edf6",
+    "zh": "火钩子和白菜帮子这俩蠢货原来是十足的亡命徒，根本不肯跟我谈，还狂得没边。决定予以处死！"
+  },
+  {
+    "id": "dialogs-3ff829a81ba283b84defecdf",
+    "zh": "一句话，我们出五千！ <attention>"
+  },
+  {
+    "id": "dialogs-4cf7a0852b36126195d316ca",
+    "zh": "这价钱还算靠谱，我同意！ <attention>"
+  },
+  {
+    "id": "dialogs-320d437afa6b49c0a3fbef15",
+    "zh": "还想要一万五？给你一铁锹屎！ <discontent>"
+  },
+  {
+    "id": "dialogs-f81dca401c94ec0308771f46",
+    "zh": "花两万五买我“闭嘴”，这俩蠢货！"
+  },
+  {
+    "id": "dialogs-18ff70042ba5b58424a172ae",
+    "zh": "{嘻嘻笑着，也掏起兜来}没有！！！小子，你可真够倒霉的！两万五没捞着！！！真他妈背啊！{语气恢复平静}没事，好歹还捡了条命！ <reverie>"
+  },
+  {
+    "id": "dialogs-aaa2b936f2ad01a0b7a18c38",
+    "zh": "多少？！！ <discontent>"
+  },
+  {
+    "id": "dialogs-404f45e97806c74e69e9c807",
+    "zh": "{掏出钱递过来}拿上钱，赶紧滚蛋！ <discontent>"
+  },
+  {
+    "id": "dialogs-a815ec9c15a6acaa1948d5e9",
+    "zh": "二十沓什么玩意儿？大粪吗？！ <reverie>"
+  },
+  {
+    "id": "dialogs-9bd61bc6c48901ab1e9dec7e",
+    "zh": "怎么又是你？！！咱们不都已经谈妥了吗！ <discontent>"
+  },
+  {
+    "id": "dialogs-a4e4eab88ae3ef8fc02e0ac6",
+    "zh": "从这俩冤大头身上狠狠敲了一笔！"
+  },
+  {
+    "id": "dialogs-7a3ac7fc454f51679f765f36",
+    "zh": "{愤愤不平}我操！！！ <attention>"
+  },
+  {
+    "id": "dialogs-5ae45caca50a912980c7cdd4",
+    "zh": "{摆足派头}雇我的是尤金，撬棍的贴身守卫。我早就摸清你们的行踪了，现在想脱身？门儿都没有！不过……只要你们肯出点钱，我就一个字也不跟他说。反正你们那个狙击手嘛，{狡黠地眨眨眼}在港口就已经叫人干掉了！ <distrust>"
+  },
+  {
+    "id": "dialogs-aa5b53e9c6c74d0ce5d71433",
+    "zh": "一万五！ <attention>"
+  },
+  {
+    "id": "dialogs-7364969c018ccea9f6b9e86d",
+    "zh": "这就走！{开溜}"
+  },
+  {
+    "id": "dialogs-0748f0af717027a46608a9d4",
+    "zh": "港口出事那会儿，有人看见你们俩在场！我有人证。 <distrust>"
+  },
+  {
+    "id": "dialogs-b65549519d1fc087a255f30d",
+    "zh": "这就要出人命了！！！ <discontent>"
+  },
+  {
+    "id": "dialogs-b4ef2c414cc94d6554946e9c",
+    "zh": "{当面发难}我怀疑你们密谋暗杀德高望重的撬棍！ <attention>"
+  },
+  {
+    "id": "dialogs-3d6a6669c45c5c8c3c739d2d",
+    "zh": "{不再跟他们搭话}"
+  },
+  {
+    "id": "dialogs-5f1a411eca4e22fd9b93acbb",
+    "zh": "真认错人了。我可干不出这种事！一边儿去！ <distrust>"
+  },
+  {
+    "id": "dialogs-41d458bf40c11540b086b3a2",
+    "zh": "{勃然大怒}你算个屁的爷们儿，你就是条母狗！！！ <discontent>"
+  },
+  {
+    "id": "dialogs-e0606e56f75fc3a04973592e",
+    "zh": "不想吃一肚子枪子儿就赶紧滚！ <discontent>"
+  },
+  {
+    "id": "dialogs-2dc55d3be92bfd672fb30026",
+    "zh": "这话可是你们说的，给我拿命来还！！！{扑向这帮杂种}"
+  },
+  {
+    "id": "dialogs-3331fdd0439525213698f7db",
+    "zh": "两万，咱们就像太空轨道上的屎蛋子，各飘各的。 <attention>"
+  },
+  {
+    "id": "dialogs-0fce497a1f9d4a31524fc87d",
+    "zh": "{动手清除这两个杀手}"
+  },
+  {
+    "id": "dialogs-658392ffefb1102e5327ec34",
+    "zh": "白菜帮子！趁这王八蛋还没把咱们卖给当地人，干掉他！！！ <discontent>"
+  },
+  {
+    "id": "dialogs-5a960fc88ec18bcf3ceef698",
+    "zh": "{捅了捅同伙的腰眼}快呀快呀，溜呀溜！！！咱们赶时间，同志！{转向你}任务失败，我们要开溜了！！！劝你也赶紧溜，能多活几年。 <attention>"
+  },
+  {
+    "id": "dialogs-1c18ccc9db02c8dbebe35ddc",
+    "zh": "你蹲茅坑的时候，让屁把天灵盖给崩飞了？ <distrust>"
+  },
+  {
+    "id": "dialogs-0c3c7a71c02d442932c1367d",
+    "zh": "{对同伙说}瞧这小子，嗨成什么样了！！！ <attention>"
+  },
+  {
+    "id": "dialogs-5be531de1d055e2855aba5be",
+    "zh": "我也不认识你！ <attention>"
+  },
+  {
+    "id": "dialogs-aae445a37ebdc637fd134413",
+    "zh": "五千！这点钱对你们来说算个屁。 <attention>"
+  },
+  {
+    "id": "dialogs-5364cbfa36c70e54d5c298f5",
+    "zh": "什么问题？！ <attention>"
+  },
+  {
+    "id": "dialogs-4dc41c88eadc77469653b073",
+    "zh": "{点点头，把钞票揣进兜里}"
+  },
+  {
+    "id": "dialogs-9d22935856414dbd8de71c3f",
+    "zh": "拿上钱，滚蛋！{把钱递过来} <attention>"
+  },
+  {
+    "id": "dialogs-1eb91a593009d515a90e4dbd",
+    "zh": "就凭你骂我母狗这句！！！ <distrust>"
+  },
+  {
+    "id": "dialogs-c9e0278282c7e096d0b04a9d",
+    "zh": "我又不认识你，咱俩能有什么事好谈！ <attention>"
+  },
+  {
+    "id": "dialogs-5f8d1bfb0a09c05f2ed2a622",
+    "zh": "我们在这儿还有事，别在眼前晃悠！ <discontent>"
+  },
+  {
+    "id": "dialogs-62516afc36208f641c6b53a1",
+    "zh": "{把钱收好} <reverie>"
+  },
+  {
+    "id": "dialogs-2e79a18aa23aadf5785cea75",
+    "zh": "可我对你们这俩爱躲着人亲热的家伙熟得很！我正想跟你们聊聊这事。 <attention>"
+  },
+  {
+    "id": "dialogs-6f9750df80ea09270786838f",
+    "zh": "两位好汉，你们盯上撬棍干吗？！谁出钱买他的命？ <attention>"
+  },
+  {
+    "id": "dialogs-c5c4ce39eb6c309b632ea11f",
+    "zh": "虽说你小子满嘴放屁，可就冲着不能让你搅黄了咱们的买卖…… <attention>"
+  },
+  {
+    "id": "dialogs-ff13a3e9bc6fd666945049b5",
+    "zh": "容我冒昧打扰二位一下，悄悄话留着待会儿再说吧。我找你们有正事！ <reverie>"
+  },
+  {
+    "id": "dialogs-437852db97e8d4a98524aa74",
+    "zh": "别再窜来窜去了，给我消失！ <discontent>"
+  },
+  {
+    "id": "dialogs-783a8917c2174b165cd5b852",
+    "zh": "谈妥了，五千。"
+  },
+  {
+    "id": "dialogs-b3d037de75d248ef4489de9f",
+    "zh": "趁我还忍得住，给我滚快点儿！！！ <discontent>"
+  },
+  {
+    "id": "dialogs-9a060099b1a55835abcae70c",
+    "zh": "我还会回来的！{离开}"
+  },
+  {
+    "id": "dialogs-81ac1719bf95884e84f99c83",
+    "zh": "一万！！！ <attention>"
+  },
+  {
+    "id": "dialogs-4d1af7d69dd5879d835df9d5",
+    "zh": "{试着敲诈他们}港口那场血案，已经有人在找你们了，连你们长什么样都摸清了！你们窝在哪儿，我大可以去跟该知道的人说一声。也可以不说。说和不说，我都只收一点辛苦费。不过我决定先来跟你们聊聊，没准你们比那帮管事的头儿还大方呢？！{狡黠地眨眨眼} <distrust>"
+  },
+  {
+    "id": "dialogs-32a7818bb9c760f90df4534c",
+    "zh": "老兄，你认错人了吧！ <discontent>"
+  },
+  {
+    "id": "dialogs-42deeed4a963567105cfe2b9",
+    "zh": "你们叫什么我不知道。可我知道，港口那桩命案就是你们干的！ <attention>"
+  },
+  {
+    "id": "dialogs-c32571519ece2935fd397afe",
+    "zh": "那你说说，咱们是谁？来啊，有什么大实话就往外蹦啊！！！ <discontent>"
+  },
+  {
+    "id": "dialogs-c42f3904356dd599c67930a9",
+    "zh": "{神秘兮兮地}听说过图勒协会吗？咱们就是那儿来的！齐格尔卡梅拉德亲自…… <distrust>"
+  },
+  {
+    "id": "dialogs-84af99bc188417d8a0c00f19",
+    "zh": "唉，可惜了面包圈……那小子使起微声狙击步枪来，可真有两下子…… <disappointment>"
+  },
+  {
+    "id": "dialogs-536f9554f82e2d4b918ff520",
+    "zh": "哎，白菜帮子！这小子在唬咱们呢！！！ <discontent>"
+  },
+  {
+    "id": "dialogs-47e2d044afa8b9bc7f382c66",
+    "zh": "可我还有几个问题没弄清楚！ <attention>"
+  },
+  {
+    "id": "dialogs-3107bd3e5da8690f3723ff94",
+    "zh": "{瓮声瓮气地}腿脚麻利点儿，别回头！ <discontent>"
+  },
+  {
+    "id": "dialogs-d01320a83e63d63b6a327485",
+    "zh": "谈妥了，一万枚硬币。"
+  },
+  {
+    "id": "dialogs-6eee4c7851257f1071166d32",
+    "zh": "这还是可怜你呢！ <discontent>"
+  },
+  {
+    "id": "dialogs-1710fa5e4b71644ee73d897a",
+    "zh": "怎么才这么点儿？ <attention>"
+  },
+  {
+    "id": "dialogs-64bf06974ee3b855961ee3d3",
+    "zh": "两万五，少一个子儿都不行！ <attention>"
+  },
+  {
+    "id": "dialogs-09baa54446f869890b2e8498",
+    "zh": "你他妈真是烦透了！ <attention>"
+  },
+  {
+    "id": "dialogs-b5917622a1748e55d7930426",
+    "zh": "火钩子和白菜帮子这俩蹩脚杀手愿意出五千封我的口。好像少了点儿……"
+  },
+  {
+    "id": "dialogs-48aef17d50a2c50c6f279152",
+    "zh": "找到那两个好汉了，就是在老千那老头家里设了个监视点、企图暗杀撬棍的那俩。眼下正躲在货栈。他们一个叫火钩子，一个叫白菜帮子，态度相当嚣张。"
+  },
+  {
+    "id": "dialogs-fc0a65b6de07858d7fcfc54c",
+    "zh": "瘾君子，你上哪儿割来这么带劲儿的大麻啊？！ <attention>"
+  },
+  {
+    "id": "dialogs-6ab380035553f98ef2bc9f10",
+    "zh": "回头再跟你们聊！{结束交谈}"
+  },
+  {
+    "id": "dialogs-1b608a9dced07fda9cb4d980",
+    "zh": "没看见吗？道上有头有脸的人物想单独待会儿！ <attention>"
+  },
+  {
+    "id": "dialogs-7d143f0c1453627e0abade75",
+    "zh": "谈妥了，一万五千枚硬币。"
+  },
+  {
+    "id": "dialogs-16a601cf3781af6a34111ae9",
+    "zh": "我的魅力让火钩子和白菜帮子清醒了不少。他俩没敢耍横，掏了五千枚硬币，一溜烟就跑了。回头我就跟尤金说谁也没找到，谁还嫌兜里多五千呢！"
+  },
+  {
+    "id": "dialogs-1eca04f53bdfdec6c1ee4d54",
+    "zh": "就你这张脸，也配捞这么多油水！ <discontent>"
+  },
+  {
+    "id": "dialogs-e1ed15e45632a8d10bfde0b9",
+    "zh": "你拿我当什么人了？！爷们儿一句话，就值这么几个破钱？！！ <attention>"
+  },
+  {
+    "id": "dialogs-f057d9d7822b0a753c328906",
+    "zh": "{装出一脸惊讶}你脑子出毛病了？ <distrust>"
+  },
+  {
+    "id": "dialogs-9b05d9d74f19667674442e94",
+    "zh": "{结束交谈}"
+  },
+  {
+    "id": "dialogs-fe4821fbab09fe94cbe71831",
+    "zh": "谈妥了，花四千枚硬币就能见香喷喷的鞋垫一面。"
+  },
+  {
+    "id": "dialogs-55c2757669bc786109cf582d",
+    "zh": "还差一千，先生！"
+  },
+  {
+    "id": "dialogs-d609b4deea90e3569af3a61c",
+    "zh": "{沉着脸}白人先生，你这样做有碍这里的安全！满大人张新国不喜欢你这种人，尤其不喜欢你在监狱附近晃悠。"
+  },
+  {
+    "id": "dialogs-878301e029af086be8996a13",
+    "zh": "{点点头}"
+  },
+  {
+    "id": "dialogs-01db564e9c70aa92f6036d19",
+    "zh": "{一声不吭}"
+  },
+  {
+    "id": "dialogs-9ede899692168ca5dc0b002a",
+    "zh": "谈妥了，花两千枚硬币就能见香喷喷的鞋垫一面。"
+  },
+  {
+    "id": "dialogs-8ad70492540163538d998fb3",
+    "zh": "谈妥了，花三千枚硬币就能见香喷喷的鞋垫一面。"
+  },
+  {
+    "id": "dialogs-02414702c622230c75bc6062",
+    "zh": "{讨价还价}两千，让我跟囚犯说几句话。"
+  },
+  {
+    "id": "dialogs-47d18bf1d1e27d3463ca1b6a",
+    "zh": "{凑到他耳边，沙哑地低语}要么放我进去见人，要么我就让你多长一张笑嘴，长在脖子上。"
+  },
+  {
+    "id": "dialogs-e5daa3f378b1ead5acdc18f3",
+    "zh": "{讨价还价}四千，让我进去跟囚犯聊聊。"
+  },
+  {
+    "id": "dialogs-d2c57e94c2c35f2eb9c84d3f",
+    "zh": "白人，我听不懂你在说什么。{威胁地}退后，这里不许进！"
+  },
+  {
+    "id": "dialogs-7181ef7a2f78a5cbbe361f18",
+    "zh": "这点钱太少了，得再加点儿。<reverie>"
+  },
+  {
+    "id": "dialogs-079f7eb741fc57c6065fd379",
+    "zh": "{你面前站着个毫不起眼的黄皮肤守卫}站住，白人。没受邀请，任何白人都不得进入满大人张新国的监狱。"
+  },
+  {
+    "id": "dialogs-3196cc4d0eadbaf516e70c27",
+    "zh": "{试着讨价还价}一千，让我跟囚犯谈谈。"
+  },
+  {
+    "id": "dialogs-29f9ccd729ac9fe28a1d29b3",
+    "zh": "{压低声音}白人先生，你能出多少？"
+  },
+  {
+    "id": "dialogs-d1085a1437e9e6f9979b3b8d",
+    "zh": "成交。带我进去吧。我就聊五分钟，到时候你再把我带出来。{偷偷把钱塞给守卫}"
+  },
+  {
+    "id": "dialogs-de06e1d86ff1e8b639f6ec62",
+    "zh": "你拿我寻开心呢！得再加钱。"
+  },
+  {
+    "id": "dialogs-7f3477cbaf45a388baceada3",
+    "zh": "{仔细查看文件}嗯，都没错。稍等。"
+  },
+  {
+    "id": "dialogs-147246ce57c016559d0c4b69",
+    "zh": "就这么点钱，我可不愿意拿命去冒险！"
+  },
+  {
+    "id": "dialogs-7174c0e1b3ff02774f7649c8",
+    "zh": "{结束交谈}"
+  },
+  {
+    "id": "dialogs-3e8b24050aafab595dc06e70",
+    "zh": "{向何翔出示释放鞋垫的命令}"
+  },
+  {
+    "id": "dialogs-13ebec23b5d1e93a333a115b",
+    "zh": "我把香喷喷的鞋垫从满大人的牢里接出来了。"
+  },
+  {
+    "id": "dialogs-07124d427e0b19fa9b644205",
+    "zh": "{讨价还价}三千，让我跟那犯人唠两句。"
+  },
+  {
+    "id": "dialogs-4457bcff8c5e513cfb1a6a4b",
+    "zh": "谈妥了，花一千枚硬币就能见香喷喷的鞋垫一面。"
+  },
+  {
+    "id": "dialogs-77831d868d3fd14496258951",
+    "zh": "{试着行贿}哎，你就从没做过发财梦？一点儿这方面的志向都没有？{眨眨眼}"
+  }
+]

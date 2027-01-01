@@ -1,0 +1,402 @@
+[
+  {
+    "id": "core-52c241aef33c81ee226ef6ce",
+    "zh": "棕榈树4"
+  },
+  {
+    "id": "core-c92c339c3f812ed9a7397329",
+    "zh": "棕榈树5"
+  },
+  {
+    "id": "core-6632abd67ae87d005b22ead9",
+    "zh": "棕榈树6"
+  },
+  {
+    "id": "core-3788e4ba2369bc196c95ea75",
+    "zh": "棕榈树7"
+  },
+  {
+    "id": "core-4fb0aadefc80fe8685ce2bd6",
+    "zh": "棕榈树8"
+  },
+  {
+    "id": "core-6e981f0b485fc0dd08c62f53",
+    "zh": "粪桶"
+  },
+  {
+    "id": "core-a38706e8380b2bc5444994e3",
+    "zh": "粉红草"
+  },
+  {
+    "id": "core-b948ce5b38a14d9765ce8e15",
+    "zh": "木棍"
+  },
+  {
+    "id": "core-47f33f12cc16f05ba0fcc2b2",
+    "zh": "寄生匍匐草"
+  },
+  {
+    "id": "core-9d528c3268d81d0805a041a5",
+    "zh": "薄板"
+  },
+  {
+    "id": "core-3804701f505365a6ba4b9bb1",
+    "zh": "小碟子"
+  },
+  {
+    "id": "core-2e32f85c3be608e2235c06d9",
+    "zh": "气瓶"
+  },
+  {
+    "id": "core-177850b769a5ef5d5c5caa84",
+    "zh": "箱子"
+  },
+  {
+    "id": "core-59d5515b5905475795a0199c",
+    "zh": "灌木"
+  },
+  {
+    "id": "core-d1e8e7bdee5b113c779faf56",
+    "zh": "衣物"
+  },
+  {
+    "id": "core-de2fdd80b31d9e9fa7101d79",
+    "zh": "构架"
+  },
+  {
+    "id": "core-ea58b10b456fc05a0a3afc70",
+    "zh": "枯树"
+  },
+  {
+    "id": "core-754c8b266e49611762373514",
+    "zh": "空投舱"
+  },
+  {
+    "id": "core-20fbaac41ab51165b2119df9",
+    "zh": "路灯"
+  },
+  {
+    "id": "core-d37cfef72d5b2536ab8f6a5e",
+    "zh": "金属桶"
+  },
+  {
+    "id": "core-f928d4916a5ee883180ed0b3",
+    "zh": "洗手台"
+  },
+  {
+    "id": "core-fb62484c830a36b3d9a4ecd3",
+    "zh": "草垛"
+  },
+  {
+    "id": "core-9509a92b14ed77e1dc158bed",
+    "zh": "响铃草"
+  },
+  {
+    "id": "core-70df96aae8c2dd1580efe26a",
+    "zh": "刺刷草"
+  },
+  {
+    "id": "core-be93e2408c35d45e1d10215f",
+    "zh": "麻袋01"
+  },
+  {
+    "id": "core-292d697dfb95b11b1194d491",
+    "zh": "麻袋02"
+  },
+  {
+    "id": "core-db821d128645494aec1a42de",
+    "zh": "麻袋03"
+  },
+  {
+    "id": "core-4bdab8e2e1ea27483381b660",
+    "zh": "麻袋04"
+  },
+  {
+    "id": "core-fc06900ccd4ec46d25998f24",
+    "zh": "私酒蒸馏器"
+  },
+  {
+    "id": "core-65d7fa6a4b9d6df3ec933593",
+    "zh": "沙阿"
+  },
+  {
+    "id": "core-28b86e4f3d3298693b9215f6",
+    "zh": "玻璃"
+  },
+  {
+    "id": "core-922c0a762354822e8a920305",
+    "zh": "人类遗骸"
+  },
+  {
+    "id": "core-7fa81b4ef600298dcb5ed404",
+    "zh": "保龄球瓶1"
+  },
+  {
+    "id": "core-3233b2416e98f6b71902f692",
+    "zh": "保龄球瓶2"
+  },
+  {
+    "id": "core-fa1e8441281429f8a234b3bd",
+    "zh": "保龄球瓶3"
+  },
+  {
+    "id": "core-ddcd85014ae20c8ff103e227",
+    "zh": "保龄球瓶4"
+  },
+  {
+    "id": "core-a7cd18a03182ae455d3efa07",
+    "zh": "邋遢婆1"
+  },
+  {
+    "id": "core-11472b7fa400fd06ce589a7d",
+    "zh": "邋遢婆2"
+  },
+  {
+    "id": "core-ff55cb710993ffd502f57502",
+    "zh": "邋遢婆3"
+  },
+  {
+    "id": "core-9e2c1e87441e3b42e1e9afe1",
+    "zh": "南方冷杉"
+  },
+  {
+    "id": "core-cdb9c79bbcfd2de487482556",
+    "zh": "石笋"
+  },
+  {
+    "id": "core-f88c57ec0f7ed0392fd2ec3d",
+    "zh": "臭臭草"
+  },
+  {
+    "id": "core-bcce7b60b6acf3a7745d70ec",
+    "zh": "石块01"
+  },
+  {
+    "id": "core-63f3d4e16149d2e4ca85a722",
+    "zh": "石块02"
+  },
+  {
+    "id": "core-5bdfedd628f5d7aabbf2d615",
+    "zh": "石块03"
+  },
+  {
+    "id": "core-3d22ce661453c42471e68805",
+    "zh": "石块04"
+  },
+  {
+    "id": "core-5b730a0735aa53f3541dfc7c",
+    "zh": "石块05"
+  },
+  {
+    "id": "core-20cad7d4edcc683a62e448f0",
+    "zh": "石块06"
+  },
+  {
+    "id": "core-189ec4fedf3aa73d078344b2",
+    "zh": "石块07"
+  },
+  {
+    "id": "core-7651be661a76c652f7437a82",
+    "zh": "石块11"
+  },
+  {
+    "id": "core-0ca11e4ec06f68a230627e4a",
+    "zh": "石块12"
+  },
+  {
+    "id": "core-f204a6815d34e7014abd0425",
+    "zh": "石块13"
+  },
+  {
+    "id": "core-dfa6e5270479d307ed7073c5",
+    "zh": "石块14"
+  },
+  {
+    "id": "core-2a01df176db7a14765f29365",
+    "zh": "随机石块1"
+  },
+  {
+    "id": "core-a16e602c5202cb90d3dcd460",
+    "zh": "随机石块2"
+  },
+  {
+    "id": "core-441051c25e40b74a3ceb14fa",
+    "zh": "随机石块3"
+  },
+  {
+    "id": "core-3fb938d8538c4e623c505e45",
+    "zh": "随机石块4"
+  },
+  {
+    "id": "core-01f40069d14751378394ca77",
+    "zh": "随机石块5"
+  },
+  {
+    "id": "core-bf3e3d210763e5681b54bfdd",
+    "zh": "随机石块6"
+  },
+  {
+    "id": "core-5a4104eac260e3ada35a9e0b",
+    "zh": "随机石块7"
+  },
+  {
+    "id": "core-652cca0fc98132d03d6c46b4",
+    "zh": "随机石块11"
+  },
+  {
+    "id": "core-c3b7f18d3f9516cba46a461b",
+    "zh": "随机石块12"
+  },
+  {
+    "id": "core-e96975735e6bddf6ef149944",
+    "zh": "随机石块13"
+  },
+  {
+    "id": "core-8bf22c314834913ec5a3096e",
+    "zh": "随机石块14"
+  },
+  {
+    "id": "core-6d2abd0e352a5b445f0d69f9",
+    "zh": "炉子"
+  },
+  {
+    "id": "core-bb56d001a778a7706b720a51",
+    "zh": "草捆1"
+  },
+  {
+    "id": "core-7f7d22f38194795c3bf56ca8",
+    "zh": "草捆2"
+  },
+  {
+    "id": "core-fe5ecfcb6826059db7871982",
+    "zh": "草捆3"
+  },
+  {
+    "id": "core-35545d827f70ca6e4eae17d5",
+    "zh": "草捆4"
+  },
+  {
+    "id": "core-3c4be820c97f487ebfd9c66b",
+    "zh": "草捆5"
+  },
+  {
+    "id": "core-2f98d5b374c81f21f33ae7fb",
+    "zh": "草捆6"
+  },
+  {
+    "id": "core-e0d2875aeb5bbc1c4aae50af",
+    "zh": "大桶"
+  },
+  {
+    "id": "core-3f2ff6c808bb7be35053cf8c",
+    "zh": "木头1"
+  },
+  {
+    "id": "core-09e729c2113c9f5245583d4e",
+    "zh": "木头2"
+  },
+  {
+    "id": "core-5772f1cd9908208f32353c92",
+    "zh": "木头3"
+  },
+  {
+    "id": "core-86296bfff9ae52585be4fb66",
+    "zh": "木头4"
+  },
+  {
+    "id": "core-0515ea341a858fc7d1e1023b",
+    "zh": "僵直草"
+  },
+  {
+    "id": "core-058ef151d76bb059adb0fa0f",
+    "zh": "织布机"
+  },
+  {
+    "id": "core-83dd779e0df99213436644c4",
+    "zh": "烟草"
+  },
+  {
+    "id": "core-596c9f9d7cfd502ba58573ad",
+    "zh": "工具"
+  },
+  {
+    "id": "core-db6b7ad1b6876acb42cf942b",
+    "zh": "树状仙人掌"
+  },
+  {
+    "id": "core-5cd2303c2aa3060cc99420ff",
+    "zh": "倒下的树"
+  },
+  {
+    "id": "core-90a7a67a565243e23d9f79fe",
+    "zh": "树蕨"
+  },
+  {
+    "id": "core-660a782e91b26e634b7ee343",
+    "zh": "树状蘑菇1"
+  },
+  {
+    "id": "core-8d32a618366fb1aaf2b65fc2",
+    "zh": "树状蘑菇2"
+  },
+  {
+    "id": "core-e1ee5ae3202595a762eed1ea",
+    "zh": "树状蘑菇3"
+  },
+  {
+    "id": "core-c1778c48ad2317a3e965e053",
+    "zh": "装着传动装置的桶"
+  },
+  {
+    "id": "core-b11a8c2b7896ff52d3cb457e",
+    "zh": "水藻"
+  },
+  {
+    "id": "core-a19e23262893927d574ce84c",
+    "zh": "水井"
+  },
+  {
+    "id": "core-1e32355538abe2dc781d9e8c",
+    "zh": "疯浆果"
+  },
+  {
+    "id": "core-1e3135925436b160fa5be00e",
+    "zh": "野生苔藓1"
+  },
+  {
+    "id": "core-aadbe5779d2af1fea2ee1a6f",
+    "zh": "野生苔藓2"
+  },
+  {
+    "id": "core-c0939ff05d3b47d378796e63",
+    "zh": "野生苔藓3"
+  },
+  {
+    "id": "core-a41e89fd6ec09e12c2d105e3",
+    "zh": "风折木1"
+  },
+  {
+    "id": "core-886e4c9bb562dd3291942017",
+    "zh": "风折木2"
+  },
+  {
+    "id": "core-dc19d18b6b74e3fb0144cc69",
+    "zh": "风折木3"
+  },
+  {
+    "id": "core-c9d2c425bba21afe7219a319",
+    "zh": "带刺铁丝"
+  },
+  {
+    "id": "core-eb92578a030eb77a2ba02dd8",
+    "zh": "搓澡菇"
+  },
+  {
+    "id": "core-de2ca1e6c41dc211dd75f0cb",
+    "zh": "雕像"
+  },
+  {
+    "id": "core-b91e21dd780fcf256e62091e",
+    "zh": "小黄嘴"
+  }
+]

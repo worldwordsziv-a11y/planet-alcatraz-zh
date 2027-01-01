@@ -1,0 +1,442 @@
+[
+  {
+    "id": "dialogs-db1f3a705ef02ed161f0c177",
+    "zh": "<TERROR>    愤恨 "
+  },
+  {
+    "id": "dialogs-05d7a795dc7276615271d6a2",
+    "zh": "<SMILE4>    微笑 4 <reverie>"
+  },
+  {
+    "id": "dialogs-d123b770fdf76ecd50550a0c",
+    "zh": "<SURPRISE2>    惊讶 2 <discontent>"
+  },
+  {
+    "id": "dialogs-a74b0431eba5cc2eda4a13a1",
+    "zh": "<PERPLEXITY>    不解"
+  },
+  {
+    "id": "dialogs-6d6cb8d5336a2e6ee2e7296b",
+    "zh": "<DISTRUST>    怀疑 "
+  },
+  {
+    "id": "dialogs-904706df0bf42ab5b563f037",
+    "zh": "<DISGUST1>    厌恶 1 <disgust2>"
+  },
+  {
+    "id": "dialogs-88c00fbd804c4f62ced39670",
+    "zh": "<DISAPPOINTMENT>    懊恼 <attention>"
+  },
+  {
+    "id": "dialogs-8d1e3b92f299fce8856e2b79",
+    "zh": "<SMILE1>    微笑 1 "
+  },
+  {
+    "id": "dialogs-a50bb21c79851b8d5952926c",
+    "zh": "<REVERIE>    沉思 "
+  },
+  {
+    "id": "dialogs-80d2a2e23afc1d4da9b9c46f",
+    "zh": "<PAIN1>    疼痛 1 "
+  },
+  {
+    "id": "dialogs-82c81f08e5f9507e0bca3f4f",
+    "zh": "<DISGUST1>    厌恶 1 "
+  },
+  {
+    "id": "dialogs-064b66c41ac397aab48f1ca9",
+    "zh": "<DISCONTENT>    不满"
+  },
+  {
+    "id": "dialogs-0ad7e8881f8a66ef52885e43",
+    "zh": "<SMILE5>    微笑 5 "
+  },
+  {
+    "id": "dialogs-cf5cd8d6f27446145b8e104b",
+    "zh": "要我做什么？"
+  },
+  {
+    "id": "dialogs-a5d85eb20f9c645a505d4057",
+    "zh": "再来 1<discontent>"
+  },
+  {
+    "id": "dialogs-159a94b000e26b9013f5063a",
+    "zh": "<SMILE2>    微笑 2 "
+  },
+  {
+    "id": "dialogs-49de558f0e7fe524cf00281b",
+    "zh": "<SADNESS>    悲伤<distrust>"
+  },
+  {
+    "id": "dialogs-2017392adca30c56fc60411f",
+    "zh": "什么？<disappointment>"
+  },
+  {
+    "id": "dialogs-1728f2227d749224d851df13",
+    "zh": "<CRYING>    哭丧着脸 "
+  },
+  {
+    "id": "dialogs-a9b906f723795bf5501c2108",
+    "zh": "<SMILE6>    微笑 6 <attention>"
+  },
+  {
+    "id": "dialogs-5b20451a3d45eee7b67dedb3",
+    "zh": "<SADNESS>    悲伤<reverie>"
+  },
+  {
+    "id": "dialogs-b6f3ee359c3992239e1a87c5",
+    "zh": "<PAIN2>    疼痛 2 "
+  },
+  {
+    "id": "dialogs-e5af24929654cf455f64511a",
+    "zh": "<attention> 专注 <attention>"
+  },
+  {
+    "id": "dialogs-1d749d3b7cb0054cd04f2f43",
+    "zh": "<RAGE1>    狂怒 1 <reverie>"
+  },
+  {
+    "id": "dialogs-de0a236f1f1cd3dc4ceed98f",
+    "zh": "<PAIN2>    疼痛 2 <attention>"
+  },
+  {
+    "id": "dialogs-799f75eb166ee1873a2e0fbb",
+    "zh": "<confusion>    窘迫<reverie>"
+  },
+  {
+    "id": "dialogs-6ae29e492a580c86188cd607",
+    "zh": "<SURPRISE1>    惊讶 1 <attention>"
+  },
+  {
+    "id": "dialogs-2f49426f01eb2abde1ce7631",
+    "zh": "<RAGE1>    狂怒 1 <distrust>"
+  },
+  {
+    "id": "dialogs-954794fce9023fb05ed7ba3c",
+    "zh": "再来 2<attention>"
+  },
+  {
+    "id": "dialogs-0878790a7c390c94649a8a3c",
+    "zh": "<attention> 专注<discontent>"
+  },
+  {
+    "id": "dialogs-2d44057a01110a5d47cab3d2",
+    "zh": "<SURPRISE1>    惊讶 1 <reverie>"
+  },
+  {
+    "id": "dialogs-b29006c323ad0b4937c952da",
+    "zh": "什么？"
+  },
+  {
+    "id": "dialogs-eca9a814bf0ed569826bbaf6",
+    "zh": "<FEAR>    惊恐 <attention>"
+  },
+  {
+    "id": "dialogs-b53546ca19e4eb0c9b5865cb",
+    "zh": "<confusion>    窘迫"
+  },
+  {
+    "id": "dialogs-4aa924c934fd45a0cfb400be",
+    "zh": "<RAGE2>    狂怒 2 "
+  },
+  {
+    "id": "dialogs-61aa5f196a5e3dc596ce8384",
+    "zh": "<FEAR>    惊恐 "
+  },
+  {
+    "id": "dialogs-ed8f6b1d467667a76d8587c5",
+    "zh": "{退出}<attention>"
+  },
+  {
+    "id": "dialogs-c0b79bc7fb956af7614f3777",
+    "zh": "<GRIEF>    悲伤 "
+  },
+  {
+    "id": "dialogs-bc1d1a4ba32b1f94a97947fc",
+    "zh": "{回到开头}"
+  },
+  {
+    "id": "dialogs-a167decc44ec6149dc07da45",
+    "zh": "<DISGUST2>    厌恶 2 <reverie>"
+  },
+  {
+    "id": "dialogs-3bbab6469c5e0bc6511993da",
+    "zh": "<SMILE6>    微笑 6 <discontent>"
+  },
+  {
+    "id": "dialogs-dc2817b17e0155359182ee3c",
+    "zh": "<JOY>    享受 "
+  },
+  {
+    "id": "dialogs-3538d9b9c6ffa8e0b247587d",
+    "zh": "<CURIOSITY>    好奇<distrust>"
+  },
+  {
+    "id": "dialogs-9cfdff9591c235529acf179e",
+    "zh": "<SMILE3>    微笑 3 <attention>"
+  },
+  {
+    "id": "dialogs-45c592e13c81c8dec91fc74b",
+    "zh": "<CURIOSITY>    好奇"
+  },
+  {
+    "id": "dialogs-0de0195ffe0a6459e912979f",
+    "zh": "<SUSPENSE>    愣住 "
+  },
+  {
+    "id": "dialogs-a7686e7fde475c0b4400cb9b",
+    "zh": "<SMILE3>    微笑 3 "
+  },
+  {
+    "id": "dialogs-7ef58b3c52c2f69a63ea8c19",
+    "zh": "再来 3"
+  },
+  {
+    "id": "dialogs-e0e1fc87c70e02f96f9e9475",
+    "zh": "<LAUGHTER>    大笑 "
+  },
+  {
+    "id": "dialogs-929222a1e1b6ee75f1fbf38a",
+    "zh": "<DISGUST2>    厌恶 2 <surprise2>"
+  },
+  {
+    "id": "dialogs-5004748dd54ddf01037af968",
+    "zh": "<DIFFIDENCE>    胆怯 "
+  },
+  {
+    "id": "dialogs-e6f1aa9dbe95b4b9aa2fba2a",
+    "zh": "<SUSPENSE>    愣住 <disgust2>"
+  },
+  {
+    "id": "dialogs-9345a23f20994b7950301add",
+    "zh": "<CONTEMPT>    鄙视 "
+  },
+  {
+    "id": "dialogs-f8a284f9cbc470bffa73c5e9",
+    "zh": "<SMILE4>    微笑 4 "
+  },
+  {
+    "id": "dialogs-7b1eb8bf7facf83e95780bd5",
+    "zh": "<SURPRISE2>    惊讶 2 <disappointment>"
+  },
+  {
+    "id": "dialogs-0100ef9247e3c9bba64b1743",
+    "zh": "<RAGE2>    狂怒 2 <attention>"
+  },
+  {
+    "id": "dialogs-05633de9670200d7d0c8a53b",
+    "zh": "<DISAPPOINTMENT>    懊恼 "
+  },
+  {
+    "id": "dialogs-d36270ee21d516d7faf5c5d0",
+    "zh": "<CONTEMPT>    鄙视 <distrust>"
+  },
+  {
+    "id": "dialogs-0713674bcba1c2010cb5a587",
+    "zh": "我很高兴！可是我要的猎物，还差很多。剩下的，你弄到了吗？"
+  },
+  {
+    "id": "dialogs-61a3af4cf812d1ffc7ffb116",
+    "zh": "白人，沃米特要的材料，你已经在收集了？<reverie>"
+  },
+  {
+    "id": "dialogs-54dabab673633a9569570ea3",
+    "zh": "商人沃米特给我讲了讲一种叫“爬兽”的动物。爬兽是夜间捕食的猛兽，偶尔白天也会出来活动。黑人认为，天上几个月亮的阴晴圆缺会影响爬兽的行为。按沃米特的说法，爬兽跟中国人很像，阴险又滑头。爬兽背上长着一副极其坚硬的几丁质甲壳。就冲着这副甲壳，黑人哪怕冒着极大的风险也想猎到爬兽。爬兽通常栖息在山区或林地。"
+  },
+  {
+    "id": "dialogs-cee30b42d08cb8e4269c6f86",
+    "zh": "{还是别跟他聊下去了}"
+  },
+  {
+    "id": "dialogs-af21171b2c637ed4729f5b73",
+    "zh": "{微微鞠躬}你还想问点什么？"
+  },
+  {
+    "id": "dialogs-2dace1dedd67c26e82446465",
+    "zh": "我手艺很好！我做的家什都好，桌子、椅子、门、漂亮的木头娘们儿，你要什么都行！可做好东西，要有好材料！你给沃米特送材料，就有钱赚！<attention>"
+  },
+  {
+    "id": "dialogs-ab1c8829d36cc544d2a62824",
+    "zh": "正忙着呢！{退出}<reverie>"
+  },
+  {
+    "id": "dialogs-fe8b5c51d3f84cfd17caa566",
+    "zh": "一个叫沃米特的商人给我讲了讲一种叫“螳螂”的动物。他说螳螂是极其危险的畜生。勇敢的黑人战士一碰上螳螂，头一件事永远是想法子逃跑。可惜有时候跑不掉，这时候战士就得去灵界报到了。不过这倒没多可怕。可怕的是，黑人就算到了灵界，螳螂也能追着他不放，而且一追就是永生永世。整个星球上，能干掉螳螂的勇士只有那么几个。螳螂甲壳很值钱，是种上好的材料，又结实又漂亮，还能驱赶恶灵。螳螂在丛林里最常见，沼泽里也有，不过少些。"
+  },
+  {
+    "id": "dialogs-e09011d6398019f00e5df1e3",
+    "zh": "等等，急什么！我先找别人聊聊，没准人家出价更高呢！{退出}"
+  },
+  {
+    "id": "dialogs-1cf9fae447825a876af68fda",
+    "zh": "蒙巴萨有个叫沃米特的手艺人，想收购一批材料做些精巧的手工艺品。他要十块幼年鬣狗鳞甲插板、五副昼行爬兽甲壳、三副暮行爬兽甲壳和一副褐色螳螂甲壳。"
+  },
+  {
+    "id": "dialogs-5dce89b2e853e4816965e99d",
+    "zh": "你说的那种背着壳的“爬兽”，到底是个什么东西？"
+  },
+  {
+    "id": "dialogs-0f778c7d13ca245221abaec5",
+    "zh": "你这单活儿得让我给好几种畜生开膛破肚。给我讲讲，它们都有什么习性，上哪儿找？"
+  },
+  {
+    "id": "dialogs-588a144084c014e950d5d741",
+    "zh": "你要是带来爬兽甲壳、螳螂甲壳，或者鬣狗鳞甲插板，我就很高兴！<reverie>"
+  },
+  {
+    "id": "dialogs-d46869e04ee467e20cb515e6",
+    "zh": "我太高兴了！我要的东西，你带来一半了！你身上还有什么有用的东西？"
+  },
+  {
+    "id": "dialogs-2defb97dc9c7508f8201c556",
+    "zh": "我不打小动物。我更喜欢打人！{退出}"
+  },
+  {
+    "id": "dialogs-dfae817a532661a2ff77795c",
+    "zh": "我去列个问题清单！{退出}"
+  },
+  {
+    "id": "dialogs-88db1674eb2f3c11ea8a115a",
+    "zh": "好多可怕的野兽，我都知道一点。你想认识哪一种？"
+  },
+  {
+    "id": "dialogs-d13467c1d7ba98272f7ff8e9",
+    "zh": "{递过钱}你还有什么有用的东西？"
+  },
+  {
+    "id": "dialogs-e38a8d64eeb7fcc75aa68ed4",
+    "zh": "懂你的意思了，回头打到什么野味就给你拖来！{结束交谈}"
+  },
+  {
+    "id": "dialogs-0fe8cf25db0b93b0eb293c5d",
+    "zh": "好，我讲给你听！鬣狗吃腐肉。鬣狗平时胆子小，可是鬣狗吃不饱的时候——鬣狗从来就吃不饱——它就变得很凶，是很危险的猛兽。黑人常常躲起来，看鬣狗怎么过日子！后来黑人明白了，黑兄弟也要一直饿着肚子，这样才会变得很凶！人们猎杀鬣狗，图的是它身上那层鳞甲。鳞甲是一块块硬板拼成的，比铁还硬。鬣狗鳞甲插板，能做很好的护甲。你想杀鬣狗，就要去沙漠，或者去草原！"
+  },
+  {
+    "id": "dialogs-f7577158ea5491d8d8c2d45d",
+    "zh": "你也太看得起我了。让我喘口气！很快就能凑齐。{退出}"
+  },
+  {
+    "id": "dialogs-d39f3e40f2015d3ccaeb67bb",
+    "zh": "{交出幼年鬣狗鳞甲插板}"
+  },
+  {
+    "id": "dialogs-6272556a086776f6721dfb67",
+    "zh": "{交出褐色螳螂甲壳}"
+  },
+  {
+    "id": "dialogs-02ea6b1b054d825a7e36532f",
+    "zh": "爬兽是夜里捕食的猛兽，不过白天我也见过爬兽。爬兽要不要出去打猎，总要先问问天上那几个月亮。爬兽很像中国人，阴险，滑头得很。爬兽背上，有很硬的几丁质甲壳，所以黑人都想猎到它！可是猎杀爬兽，很危险，很危险。爬兽住的地方，有山，或者有森林。"
+  },
+  {
+    "id": "dialogs-d460f6891be5d1744a615cc7",
+    "zh": "等等，急什么！我先找别人聊聊，没准人家出价更高呢！{退出}<laughter>"
+  },
+  {
+    "id": "dialogs-061207a6d8efb886c24a5070",
+    "zh": "{交出暮行爬兽甲壳}"
+  },
+  {
+    "id": "dialogs-578d6148600fa8419871ba85",
+    "zh": "干活麻利，说的就是我！{退出}"
+  },
+  {
+    "id": "dialogs-eee9834c7883bd6e20c3ac6d",
+    "zh": "看来我还真得好好了解一下本地的动物了！给我讲讲你让我猎的那几种小动物吧！<reverie>"
+  },
+  {
+    "id": "dialogs-8ada5e4984e9139a4fae7777",
+    "zh": "{交出昼行爬兽甲壳}"
+  },
+  {
+    "id": "dialogs-944a2de7e823eacaa210ce8d",
+    "zh": "来，收下老子打来的猎物吧，傻鸟！"
+  },
+  {
+    "id": "dialogs-a5245a518d8c53fc26ad930e",
+    "zh": "商人沃米特给我讲了讲一种叫“鬣狗”的动物。鬣狗以腐肉为食。它们平时胆小，可一旦没东西吃，就会变得极具攻击性，成了凶残而危险的猛兽。偏偏它们还经常没东西吃。黑人观察了鬣狗的习性，悟出一个道理，黑兄弟也得一直饿着肚子，这样才会变得格外凶猛。人们猎杀鬣狗，图的是它们身上那层鳞甲。鳞甲由一块块极其坚硬的甲片组成，硬度胜过钢铁。鬣狗鳞甲插板可以用来制作相当不错的护甲。鬣狗在草原和沙漠里最常见。"
+  },
+  {
+    "id": "dialogs-e56bdb5fdcce99a5d33bdd7c",
+    "zh": "螳螂是个什么畜生？危险在哪儿？难道一见面就合起两只前爪替你祷告，把你的罪全赎了，直接送你上天堂？！"
+  },
+  {
+    "id": "dialogs-75dc5b3e29960a06f049098e",
+    "zh": "{卖掉所有螳螂甲壳}"
+  },
+  {
+    "id": "dialogs-45068ba9427a7b86fec7b8ab",
+    "zh": "有钱赚的话，那有什么不行的？"
+  },
+  {
+    "id": "dialogs-3aed7392e863780849f76bfb",
+    "zh": "关于这些地狱里爬出来的畜生，我没别的问题了。多谢指教！"
+  },
+  {
+    "id": "dialogs-e1094f9da94a2de05aaf96d8",
+    "zh": "螳螂这种畜生，危险得不得了。勇敢的黑人战士，碰上螳螂，头一件事总要想办法逃跑。可惜，有时候跑不掉。那样的话，战士就去灵界了。可这还不怎么可怕！可怕的是，黑人到了灵界，螳螂还要追着他跑，一直追，永远追下去！整个星球上，能杀死螳螂的勇士，少得很！螳螂甲壳很值钱。这是很好的材料，又结实，又漂亮，还能吓跑恶灵。你要杀螳螂，可以去丛林，还可以去沼泽。"
+  },
+  {
+    "id": "dialogs-a32593e4dbb06acc77b220d8",
+    "zh": "我想听听你管它们叫“鬣狗”的那些家伙是怎么回事。"
+  },
+  {
+    "id": "dialogs-914bdc1dd3b458c34869dd77",
+    "zh": "{兴高采烈}快，你把东西全拿过来！<reverie>"
+  },
+  {
+    "id": "dialogs-724d7a3bcce4b69dd50e86ba",
+    "zh": "你要是能快一点，我会很高兴！"
+  },
+  {
+    "id": "dialogs-998f4f33a7b8d0a47b195fbd",
+    "zh": "我很高兴！要这些东西：\\n幼年鬣狗鳞甲插板，十块，\\n昼行爬兽甲壳，五副，\\n暮行爬兽甲壳，三副，\\n还要一副褐色螳螂甲壳！\\n白人要是不骗沃米特，以后打到什么猎物，随时都能送来给沃米特！"
+  },
+  {
+    "id": "dialogs-8a4b9454c676bcc2078ee076",
+    "zh": "{卖掉所有鬣狗鳞甲插板}"
+  },
+  {
+    "id": "dialogs-3655dcaf7df671a06dfebce8",
+    "zh": "行吧，就算我答应你了，帮你弄点动物身上那些乱七八糟的玩意儿。说吧，都要什么！"
+  },
+  {
+    "id": "dialogs-cf3116ef53182960dde687d0",
+    "zh": "{你面前站着个喜气洋洋的中年黑人}哟，白人！你看着很吓人，很威风！我向白人问好！"
+  },
+  {
+    "id": "dialogs-a6a8b5a088cd5c90dc3eabc4",
+    "zh": "我很满意！我请你找的宝贝，只差一样了。这样东西，你弄到了吗？<attention>"
+  },
+  {
+    "id": "dialogs-ee92c77b01d3a188876b0718",
+    "zh": "全记住了，我尽量给你弄来！"
+  },
+  {
+    "id": "dialogs-386b40c2c4fb2d32b25a6b46",
+    "zh": "哟，傻鸟！你杵这儿干吗呢？"
+  },
+  {
+    "id": "dialogs-91433cc8af7892f954275c40",
+    "zh": "白人喜欢上我了？{和气地笑了起来}"
+  },
+  {
+    "id": "dialogs-98acc54613545e44dc40aad6",
+    "zh": "劳驾，您把钱备好喽！我带着货来了！<reverie>"
+  },
+  {
+    "id": "dialogs-c05db5d8c4f9aff6ac7b6822",
+    "zh": "我帮沃米特弄到了几样稀罕的猎物，他答应以后高价收购我手里的爬兽甲壳、螳螂甲壳和鬣狗鳞甲插板。"
+  },
+  {
+    "id": "dialogs-c9629ec26c55d416bace97eb",
+    "zh": "{卖掉所有爬兽甲壳}"
+  },
+  {
+    "id": "dialogs-624f4f3e732672467a446768",
+    "zh": "你也太看得起我了，黑兄弟。让我喘口气！{退出}<reverie>"
+  },
+  {
+    "id": "dialogs-ff058c8b3efe8480d430b6a2",
+    "zh": "我要的东西，你全找齐了，我很高兴！！！这下该好好酬谢你了！{递过一小袋钱}以后你再带来爬兽甲壳、螳螂甲壳，或者鬣狗鳞甲插板，这些货我都给你好价钱！"
+  }
+]

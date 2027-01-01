@@ -1,0 +1,402 @@
+[
+  {
+    "id": "core-b4b6bcd8832768a15cc386bd",
+    "zh": "宝塔"
+  },
+  {
+    "id": "core-44125c949571ea34cac5a409",
+    "zh": "“金蟒”珠宝店"
+  },
+  {
+    "id": "core-020105d23a8303eaded1ad63",
+    "zh": "彪吉的家"
+  },
+  {
+    "id": "core-35c2c2ce18b0f650b783a3b0",
+    "zh": "药店"
+  },
+  {
+    "id": "core-2cbb114228f03430a54bbb5d",
+    "zh": "码头"
+  },
+  {
+    "id": "core-df72cf8e9bdcdad46ecb9670",
+    "zh": "老大的家"
+  },
+  {
+    "id": "core-d1bca7628da29ed102403fee",
+    "zh": "土木碉堡"
+  },
+  {
+    "id": "core-51f800dc6ec459c0a091e1de",
+    "zh": "木板"
+  },
+  {
+    "id": "core-660869f8d98f9450e8d823d1",
+    "zh": "秘密工厂"
+  },
+  {
+    "id": "core-7f9968e08b177168f8199e05",
+    "zh": "制陶作坊"
+  },
+  {
+    "id": "core-e077170040215d03b39c08fe",
+    "zh": "发电厂"
+  },
+  {
+    "id": "core-761843446272dcd1a0bfec7b",
+    "zh": "水泵"
+  },
+  {
+    "id": "core-61b629440a0620c5224d0738",
+    "zh": "泵站"
+  },
+  {
+    "id": "core-d5724658b58a6e7941614fbd",
+    "zh": "机车库"
+  },
+  {
+    "id": "core-6363ffcbd9b0cc67d850ae0c",
+    "zh": "铁轨"
+  },
+  {
+    "id": "core-287df53809f3def89dccd181",
+    "zh": "豪宅"
+  },
+  {
+    "id": "core-0860977636131bd0531c93dc",
+    "zh": "办公厅"
+  },
+  {
+    "id": "core-01a769f12e2ce53f9c8a884c",
+    "zh": "“饭馆”餐厅"
+  },
+  {
+    "id": "core-4d18f041342e0eae8cab752e",
+    "zh": "洛达纳普的家"
+  },
+  {
+    "id": "core-3e47c1de3483fc8cc4caf67b",
+    "zh": "拳击擂台"
+  },
+  {
+    "id": "core-facb1f371ad530effab97ae0",
+    "zh": "机器人"
+  },
+  {
+    "id": "core-0d7f548972f3d8d758a111fa",
+    "zh": "隧道"
+  },
+  {
+    "id": "core-dfe214a46c4ad36440c54755",
+    "zh": "中国火箭"
+  },
+  {
+    "id": "core-1434ae5b04bf71252c9de2a3",
+    "zh": "粗加工车间"
+  },
+  {
+    "id": "core-0dbc1611daa574b3223eea19",
+    "zh": "驼背的家"
+  },
+  {
+    "id": "core-94a90cb0577121ce4534b58d",
+    "zh": "垃圾收集器"
+  },
+  {
+    "id": "core-23133936163a62fbcf56c98b",
+    "zh": "火车车厢"
+  },
+  {
+    "id": "core-787cf1685eb10c0cbb911f5d",
+    "zh": "麻袋"
+  },
+  {
+    "id": "core-f3ad2524968d815fc21a7105",
+    "zh": "山民石屋"
+  },
+  {
+    "id": "core-962a3b8ea0a3434ef4661d3c",
+    "zh": "桑拿浴室"
+  },
+  {
+    "id": "core-46c363fc7d5770013fff78d3",
+    "zh": "磨坊"
+  },
+  {
+    "id": "core-8f9a7221d4fcc391bb9686e9",
+    "zh": "金属板"
+  },
+  {
+    "id": "core-995c6ec4a38a944144e4641b",
+    "zh": "废金属"
+  },
+  {
+    "id": "core-011e70ef0254b486125387cd",
+    "zh": "管子"
+  },
+  {
+    "id": "core-f66596a43ee683c4fe9f4676",
+    "zh": "下水道"
+  },
+  {
+    "id": "core-ef10a575d0f0f6f059c25920",
+    "zh": "酋长的家"
+  },
+  {
+    "id": "core-3513cfc27de8c1dcf99489bf",
+    "zh": "航天飞机"
+  },
+  {
+    "id": "core-4ca59fe218eaedd438c6dc85",
+    "zh": "奴隶营房区"
+  },
+  {
+    "id": "core-790276b61db61a38725b113d",
+    "zh": "奴隶营房"
+  },
+  {
+    "id": "core-047c4d6312366a24dac97671",
+    "zh": "萨妮"
+  },
+  {
+    "id": "core-9e4b546ae293457be33cce26",
+    "zh": "铁匠铺"
+  },
+  {
+    "id": "core-272a15cbf04ba3d348ffa4d5",
+    "zh": "碎石机"
+  },
+  {
+    "id": "core-4400afe4f3d44997968997cf",
+    "zh": "成品仓库"
+  },
+  {
+    "id": "core-b3b6ff7689286ccec664d1f6",
+    "zh": "食品仓库"
+  },
+  {
+    "id": "core-897cad849e17d0e5d9320df9",
+    "zh": "杂物仓库"
+  },
+  {
+    "id": "core-e020d61d86d6bfc8e1fc8c4c",
+    "zh": "武器库"
+  },
+  {
+    "id": "core-6411677b45a095ed334a9984",
+    "zh": "“海狸一号”潜艇"
+  },
+  {
+    "id": "core-4002344ceb0456967a230cb0",
+    "zh": "“海狸二号”潜艇"
+  },
+  {
+    "id": "core-5375a5fe274c2051e15454e4",
+    "zh": "“肝炎”纹身店"
+  },
+  {
+    "id": "core-eeefd5bbabcff07cdd9cbce3",
+    "zh": "纹身店"
+  },
+  {
+    "id": "core-80b2b172f75b4dcc18274180",
+    "zh": "客栈"
+  },
+  {
+    "id": "core-81336341b4c312769cbd30ca",
+    "zh": "“金公鸡”餐厅"
+  },
+  {
+    "id": "core-6a46e4f5d297d19ba2680a4e",
+    "zh": "大班的家"
+  },
+  {
+    "id": "core-cfb4266e43714e306aae2b7f",
+    "zh": "大班的棚屋"
+  },
+  {
+    "id": "core-e8db1845227781c2958ad231",
+    "zh": "大班家的围栏"
+  },
+  {
+    "id": "core-4ffc8ad2009c70156ba84bda",
+    "zh": "纺织厂"
+  },
+  {
+    "id": "core-b4c4baeffad13f6967dadf54",
+    "zh": "“环球”剧院"
+  },
+  {
+    "id": "core-3d9f2aedf8a2b2c001ee951b",
+    "zh": "枕木"
+  },
+  {
+    "id": "core-b550ae928d122e4e45087f73",
+    "zh": "茅坑"
+  },
+  {
+    "id": "core-8bff055aaf667a217c490c36",
+    "zh": "用刑的仙人掌"
+  },
+  {
+    "id": "core-eb97157316011aeb06955a7a",
+    "zh": "警戒塔"
+  },
+  {
+    "id": "core-94c9913e2fb1c6dc2ef7af39",
+    "zh": "塔楼"
+  },
+  {
+    "id": "core-060fe0bd0b332d2252e2b84d",
+    "zh": "巫毒祭司家的大门"
+  },
+  {
+    "id": "core-f8e89c646c4005f217eb109d",
+    "zh": "巫毒祭司的银行"
+  },
+  {
+    "id": "core-965fbf245cca75542279e2ab",
+    "zh": "巫毒祭司的家"
+  },
+  {
+    "id": "core-91536ec1c2ba3eb23f81f194",
+    "zh": "马车"
+  },
+  {
+    "id": "core-9aca574749e1ad8892fe4df9",
+    "zh": "萨满的家"
+  },
+  {
+    "id": "core-92453a24ca19fa9cb0e63ddd",
+    "zh": "瞭望塔"
+  },
+  {
+    "id": "core-0ba80b75955977e71c314491",
+    "zh": "工厂"
+  },
+  {
+    "id": "core-57653a5e61c360b5fd88abb1",
+    "zh": "武器店"
+  },
+  {
+    "id": "core-0b36059f063acd52ae20a20e",
+    "zh": "烟馆"
+  },
+  {
+    "id": "core-26be58088a02e690677478f0",
+    "zh": "车轮"
+  },
+  {
+    "id": "core-124f7ca18ec389214b329f3d",
+    "zh": "木桶"
+  },
+  {
+    "id": "core-38234b35df35967c5c244a9e",
+    "zh": "桶"
+  },
+  {
+    "id": "core-7df3177b6c8594ea085c7d0e",
+    "zh": "华人妓院"
+  },
+  {
+    "id": "core-971be7d28191d241c8d6aca2",
+    "zh": "中药铺"
+  },
+  {
+    "id": "core-ebe7682edd13307189437339",
+    "zh": "华人商店"
+  },
+  {
+    "id": "core-dccf22ed38c0b7fce0caac30",
+    "zh": "华人豪宅"
+  },
+  {
+    "id": "core-0225685d729cb194fb21a75e",
+    "zh": "棚屋"
+  },
+  {
+    "id": "core-68086418c05db789c5a67bc4",
+    "zh": "港口民居"
+  },
+  {
+    "id": "core-fc1c03f620f15a19afbd9fb7",
+    "zh": "华人民居"
+  },
+  {
+    "id": "core-e47468e6695b33bee81d2998",
+    "zh": "华人铁匠铺"
+  },
+  {
+    "id": "core-ec86217b90db4657a0079686",
+    "zh": "立柱"
+  },
+  {
+    "id": "core-72dd3872a6562993cf8bb6fd",
+    "zh": "地牢"
+  },
+  {
+    "id": "core-16ed698a23c8870597baebbd",
+    "zh": "制作人员"
+  },
+  {
+    "id": "core-a73d635d592818b11b4c6d92",
+    "zh": "原创剧情与游戏构思"
+  },
+  {
+    "id": "core-f3e34118651d6710f3842b04",
+    "zh": "德米特里·普奇科夫"
+  },
+  {
+    "id": "core-8cd620403e6c045e607ad972",
+    "zh": "弗谢沃洛德·伊万诺夫"
+  },
+  {
+    "id": "core-e47621c317f7f777471fe9ee",
+    "zh": "制作人"
+  },
+  {
+    "id": "core-07a2cbdb31e338e5c2bfeff4",
+    "zh": "尤里·米罗什尼科夫"
+  },
+  {
+    "id": "core-93123e158def1356c16830af",
+    "zh": "项目负责人"
+  },
+  {
+    "id": "core-bcac1ca6061fe3a8f721f1d3",
+    "zh": "达维德·菲利波夫"
+  },
+  {
+    "id": "core-f01bfa0e5f3e4c832da5ee7a",
+    "zh": "美术总监"
+  },
+  {
+    "id": "core-a091cfcd78091f11b8828e35",
+    "zh": "伊利亚·福凡诺夫"
+  },
+  {
+    "id": "core-d4786c7db85539f58a3ea804",
+    "zh": "主程序员"
+  },
+  {
+    "id": "core-48b896dfccfcb92bb06f65e1",
+    "zh": "彼得·维索京"
+  },
+  {
+    "id": "core-51f3fc4f00915fd786cd91df",
+    "zh": "主设计师"
+  },
+  {
+    "id": "core-c7ae7bab283befa844c48b0c",
+    "zh": "维塔利·科瓦列夫斯基"
+  },
+  {
+    "id": "core-a41d2c0f363e38d1d73359a6",
+    "zh": "主美术师"
+  },
+  {
+    "id": "core-15df8ea4d738a000538678ce",
+    "zh": "阿克若尔·阿卜杜林"
+  }
+]

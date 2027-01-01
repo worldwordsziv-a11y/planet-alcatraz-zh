@@ -1,0 +1,398 @@
+[
+  {
+    "id": "core-70f802bf99b9ea602f8d1238",
+    "zh": "大蝙蝠的翅膀"
+  },
+  {
+    "id": "core-f75126d5bf64636ca2d91cec",
+    "zh": "幼年战鼠皮"
+  },
+  {
+    "id": "core-55569cc97601c516e2c57a24",
+    "zh": "战鼠皮"
+  },
+  {
+    "id": "core-e7496c0da9edfd62b0b39772",
+    "zh": "老练战鼠皮"
+  },
+  {
+    "id": "core-5f0236d350da61e2f0b998a8",
+    "zh": "幼年鬣狗鳞甲插板"
+  },
+  {
+    "id": "core-e4de013568c5b4d1b29a8aec",
+    "zh": "黄色蜥蜴皮"
+  },
+  {
+    "id": "core-bc4134ccb91187e1aa4505a2",
+    "zh": "红色蜥蜴皮"
+  },
+  {
+    "id": "core-76960131059358458aef6277",
+    "zh": "绿色蜥蜴皮"
+  },
+  {
+    "id": "core-9f6f6753be6bb9612d9fe157",
+    "zh": "螳螂甲壳"
+  },
+  {
+    "id": "core-39d980993f161b19600d6ff1",
+    "zh": "褐色螳螂甲壳"
+  },
+  {
+    "id": "core-ad010bf5b4bfdb0acd89d64e",
+    "zh": "绿色螳螂甲壳"
+  },
+  {
+    "id": "core-6d0a7258a67753e0f0c7541e",
+    "zh": "幼年棘蜥的背冠"
+  },
+  {
+    "id": "core-4a6f5924b6bacdbea00f2c09",
+    "zh": "棘蜥的背冠"
+  },
+  {
+    "id": "core-04f86c114aed61332586e054",
+    "zh": "年迈棘蜥的背冠"
+  },
+  {
+    "id": "core-16cd6ea0000d8eea7d4b174a",
+    "zh": "昼行爬兽甲壳"
+  },
+  {
+    "id": "core-2baf6a6a7a3111953be2a6b0",
+    "zh": "暮行爬兽甲壳"
+  },
+  {
+    "id": "core-a5e0926c8a992fb8bdb2451b",
+    "zh": "夜行爬兽甲壳"
+  },
+  {
+    "id": "core-43e50c504a77916ad97b0646",
+    "zh": "鸵鸟腺体"
+  },
+  {
+    "id": "core-dfb6bf48c61ddebf5f98d81a",
+    "zh": "战斗鸵鸟腺体"
+  },
+  {
+    "id": "core-f5a7e2c22bf8eca77ae85085",
+    "zh": "杀人鸵鸟腺体"
+  },
+  {
+    "id": "core-1adafa6a0b8aa3ab5bc5a769",
+    "zh": "褐色豪猪的刺"
+  },
+  {
+    "id": "core-d4bebbf9acf7099a4fc0a4c9",
+    "zh": "灰色豪猪的刺"
+  },
+  {
+    "id": "core-f086dbb2b5b1fc954507b798",
+    "zh": "黑色豪猪的刺"
+  },
+  {
+    "id": "core-bfd2fe924836513bb93f30e4",
+    "zh": "小号老鼠尾巴"
+  },
+  {
+    "id": "core-9e847a157190f04230296791",
+    "zh": "老鼠尾巴"
+  },
+  {
+    "id": "core-a68d1b4dda06b399a9b31bc8",
+    "zh": "老练老鼠的尾巴"
+  },
+  {
+    "id": "core-a6f6336d9a3ca5bb861d3351",
+    "zh": "幼年鼠狼兽皮"
+  },
+  {
+    "id": "core-880dc76110eccff4f2eb6626",
+    "zh": "鼠狼兽皮"
+  },
+  {
+    "id": "core-814790e7a628c077c8f33e83",
+    "zh": "老练鼠狼兽皮"
+  },
+  {
+    "id": "core-9c947da3a46cf85b0af250a0",
+    "zh": "小号蛞蝓尾巴"
+  },
+  {
+    "id": "core-52f8f4f0f7cf74a002eb7753",
+    "zh": "蛞蝓尾巴"
+  },
+  {
+    "id": "core-a102c385c1dab7d3d5fafe67",
+    "zh": "大号蛞蝓尾巴"
+  },
+  {
+    "id": "core-218ec3bca84bb7b6c8b510ab",
+    "zh": "幼年避日蛛的螯肢"
+  },
+  {
+    "id": "core-26a238caa4112982c31f12ad",
+    "zh": "灰色避日蛛的螯肢"
+  },
+  {
+    "id": "core-ca7f63c3ce450c63bd041bfa",
+    "zh": "黑色避日蛛的螯肢"
+  },
+  {
+    "id": "core-1bc0be2870ec6a98cd27ffab",
+    "zh": "褐色蟑螂的翅膀"
+  },
+  {
+    "id": "core-5bf971356624d01bd838a909",
+    "zh": "绿色蟑螂的翅膀"
+  },
+  {
+    "id": "core-90653e5a21b882b4eb45ecea",
+    "zh": "紫色蟑螂的翅膀"
+  },
+  {
+    "id": "core-87095220873be7c07642f965",
+    "zh": "绿色蟾蜥的舌头"
+  },
+  {
+    "id": "core-d4d60eb64a8d7df297141c2c",
+    "zh": "褐色蟾蜥的舌头"
+  },
+  {
+    "id": "core-246e06b094bfc046db15a6bc",
+    "zh": "沼泽蟾蜥的舌头"
+  },
+  {
+    "id": "core-7511af1d5f9ca0af0797f984",
+    "zh": "幼年巨蜥皮"
+  },
+  {
+    "id": "core-70baffdedbdc63e20f5283d2",
+    "zh": "巨蜥皮"
+  },
+  {
+    "id": "core-ae46dd773cf527dca1adfe5b",
+    "zh": "老练巨蜥皮"
+  },
+  {
+    "id": "core-dd2a192a2b485ac24782643a",
+    "zh": "野猪獠牙"
+  },
+  {
+    "id": "core-11247cfdb1a66a9da5349dfa",
+    "zh": "红色野猪獠牙"
+  },
+  {
+    "id": "core-2b9f06746d2c206867043ec5",
+    "zh": "灰白毛野猪獠牙"
+  },
+  {
+    "id": "core-a621da9b489d56612188afba",
+    "zh": "幼年野狗皮"
+  },
+  {
+    "id": "core-c7d78c77a04bc1ae05ce5af5",
+    "zh": "野狗皮"
+  },
+  {
+    "id": "core-54fafc97346f1e460b770a56",
+    "zh": "老练野狗皮"
+  },
+  {
+    "id": "core-fe87020e398fe5769f110037",
+    "zh": "褐色兽蜥皮"
+  },
+  {
+    "id": "core-5cf6c8c28b5eca5424c892a6",
+    "zh": "兽蜥皮"
+  },
+  {
+    "id": "core-63635ce080f9b9c78dea33d0",
+    "zh": "绿色兽蜥皮"
+  },
+  {
+    "id": "core-49b683300a65b24a4d967878",
+    "zh": "便裤"
+  },
+  {
+    "id": "core-53d35b6a9c682c88841e2d12",
+    "zh": "古代殖民者侦察生活两用太空服的部件：大腿护甲。"
+  },
+  {
+    "id": "core-b23cccbf8b99855261b16ddf",
+    "zh": "古代殖民者侦察生活两用太空服的部件：装甲护胫。"
+  },
+  {
+    "id": "core-ed75b41fd84dccab3496774b",
+    "zh": "古代殖民者侦察生活两用太空服的部件：臀部总成。"
+  },
+  {
+    "id": "core-ab7e6aa00af3101940b2d5c9",
+    "zh": "缠头巾"
+  },
+  {
+    "id": "core-251dd2c60e487f7ada9c0ba9",
+    "zh": "“维达”头盔"
+  },
+  {
+    "id": "core-0fc17ea821ed83016ffc785f",
+    "zh": "全封闭式头盔，能为头部提供良好的防护。"
+  },
+  {
+    "id": "core-f2720ddf97f869cae4941d4d",
+    "zh": "钛制“维达”头盔"
+  },
+  {
+    "id": "core-64c0f2a83575b2f83341180d",
+    "zh": "全封闭式头盔，能为头部提供极佳的防护。"
+  },
+  {
+    "id": "core-f0aca545e89fd78efd9e6f41",
+    "zh": "毡靴"
+  },
+  {
+    "id": "core-30ce93f2308dedb2e285a792",
+    "zh": "能稍微御寒。"
+  },
+  {
+    "id": "core-330a1dee8808f6b59ac79b14",
+    "zh": "标有“瓦尔基里”位置的地牢地图"
+  },
+  {
+    "id": "core-58be38c6de1a9b37ce0034fa",
+    "zh": "“铁甲”"
+  },
+  {
+    "id": "core-61a62891359c76467b1618fd",
+    "zh": "兴奋剂。能让你承受比平时更多的伤害。药效持续时间有限。"
+  },
+  {
+    "id": "core-1f9966971d502024d095abf8",
+    "zh": "强效“铁甲”"
+  },
+  {
+    "id": "core-3f1cd0c7c09a0c755d9733dd",
+    "zh": "大剂量兴奋剂。能让你承受的伤害比平时多得多。药效持续时间有限。"
+  },
+  {
+    "id": "core-0c7a3f651e6ef621af8c5f78",
+    "zh": "瓶装“扫兴”"
+  },
+  {
+    "id": "core-6e33c7a9be2bade441d7fc8a",
+    "zh": "“扫兴”"
+  },
+  {
+    "id": "core-c6a9e2ae590cb5d5a40f4202",
+    "zh": "“狼人”"
+  },
+  {
+    "id": "core-93f59b1473cfd0d2a7541dc6",
+    "zh": "帝国制造的空降兵战斗刀。几乎每一刀都能造成暴击。"
+  },
+  {
+    "id": "core-350fcf113a1b4279ebff4cb8",
+    "zh": "短鞭"
+  },
+  {
+    "id": "core-cb44b0ed87d8005b2fd12bda",
+    "zh": "精巧时髦的小短鞭，很受雅利安女人欢迎。"
+  },
+  {
+    "id": "core-0b96c6ef17b7c33cec0adb8b",
+    "zh": "带“罩杯”和流苏的背心"
+  },
+  {
+    "id": "core-ca90d6ebad413bcdb6420b30",
+    "zh": "野生迷魂草叶"
+  },
+  {
+    "id": "core-8d3d2bc61f8c1d8d8843804d",
+    "zh": "羊毛玉米"
+  },
+  {
+    "id": "core-a342b83e4ecd8634b7a1ea26",
+    "zh": "工装短裤"
+  },
+  {
+    "id": "core-770baeb241e6e5630f8b1fcc",
+    "zh": "给那些挣的钱还不够买条整裤子的人穿的。"
+  },
+  {
+    "id": "core-780cab2750fd20e171174426",
+    "zh": "变黄药片"
+  },
+  {
+    "id": "core-5cf827e998da07f8aa00a0e7",
+    "zh": "一箱“野牛”伏特加"
+  },
+  {
+    "id": "core-df97c4ae023bf7b2b115845c",
+    "zh": "一箱本地产的高价伏特加。这颗星球上最硬的硬通货。"
+  },
+  {
+    "id": "core-5a8220abaae3ca7f6315a83c",
+    "zh": "院士的住处"
+  },
+  {
+    "id": "core-af243af85a7c4c47e997bfe8",
+    "zh": "新美术素材"
+  },
+  {
+    "id": "core-dd673ba21651ea4b25aeda14",
+    "zh": "中心区"
+  },
+  {
+    "id": "core-a47be56097824329914b19fa",
+    "zh": "船坞"
+  },
+  {
+    "id": "core-4373b7f2663ee05fbdbd56da",
+    "zh": "东区"
+  },
+  {
+    "id": "core-23ca73f926fa9c26992da9d2",
+    "zh": "北区"
+  },
+  {
+    "id": "core-182dd016d6171aa307ba06a5",
+    "zh": "工业区"
+  },
+  {
+    "id": "core-871bb52746a32eaf6cd01bff",
+    "zh": "西区"
+  },
+  {
+    "id": "core-74a9b28a1c053ef8a90acd3b",
+    "zh": "黑人区，舞池"
+  },
+  {
+    "id": "core-c29568c91817b2dfaf0fcfe1",
+    "zh": "黑人区，北侧"
+  },
+  {
+    "id": "core-ab7a6ec5fcda51e15cab3cf9",
+    "zh": "蒙巴萨村"
+  },
+  {
+    "id": "core-f58e42e2567ea6a5390dfde7",
+    "zh": "被烧毁的村庄"
+  },
+  {
+    "id": "core-6ca63b1c749166fb5083de59",
+    "zh": "煤矿"
+  },
+  {
+    "id": "core-4a067a8129230a05a0237363",
+    "zh": "着陆舱坠毁地点"
+  },
+  {
+    "id": "core-cfaaec4140d08ec21e495afd",
+    "zh": "失落之岛"
+  },
+  {
+    "id": "core-37ebdcc379e9defda35fbe7f",
+    "zh": "沙漠，猎杀怪物"
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "core-754fbfa48e9d12837ed1e89e",
+    "zh": "棚子"
+  },
+  {
+    "id": "core-712a92c5ea2b94e87a4a90cf",
+    "zh": "气瓶"
+  },
+  {
+    "id": "core-79e383b408a6f18cd15882aa",
+    "zh": "“硬派”银行"
+  },
+  {
+    "id": "core-df51f5408a483905c1242cdf",
+    "zh": "“暴君”酒吧"
+  },
+  {
+    "id": "core-5a8ac2f7e2b4a8f760641cd2",
+    "zh": "驳船"
+  },
+  {
+    "id": "core-e63eabcfbe7ab0a6b49665ad",
+    "zh": "工棚"
+  },
+  {
+    "id": "core-7032e710b566db68855c066e",
+    "zh": "工棚区"
+  },
+  {
+    "id": "core-b652249e86adbfb078be3fb8",
+    "zh": "澡堂"
+  },
+  {
+    "id": "core-f729c9a6397d0c2cc91592f5",
+    "zh": "“蒸汽机车”澡堂"
+  },
+  {
+    "id": "core-9cc0da6b2505af284a3350d6",
+    "zh": "啤酒馆"
+  },
+  {
+    "id": "core-a1abbf2407539f535c2b93c1",
+    "zh": "商店"
+  },
+  {
+    "id": "core-ff3a0199abc5d9908332c758",
+    "zh": "旅馆"
+  },
+  {
+    "id": "core-56cb97134742529a39764d00",
+    "zh": "拳击台"
+  },
+  {
+    "id": "core-400b8b9e9f9e28cd0e9db595",
+    "zh": "“据点”商店"
+  },
+  {
+    "id": "core-c1740ee858b4097804010966",
+    "zh": "黑人神庙"
+  },
+  {
+    "id": "core-5afa124d0835d3e1a9f2cc69",
+    "zh": "墙"
+  },
+  {
+    "id": "core-ae48d85813db3df354497e84",
+    "zh": "石块"
+  },
+  {
+    "id": "core-1e37131f8ff591481351ae0d",
+    "zh": "短靴"
+  },
+  {
+    "id": "core-5a7850b9d05b553fb9da805a",
+    "zh": "大门"
+  },
+  {
+    "id": "core-b98f7a0c95e52b1794b9bf6f",
+    "zh": "柱子"
+  },
+  {
+    "id": "core-dc24512de20ab1941136e720",
+    "zh": "港务长的家"
+  },
+  {
+    "id": "core-30165061367cd9266aeeb4e7",
+    "zh": "凉亭"
+  },
+  {
+    "id": "core-7bda94ed5e32b2ef4a83f552",
+    "zh": "围栏"
+  },
+  {
+    "id": "core-f6194afc6eff25ae47af0ced",
+    "zh": "厢房"
+  },
+  {
+    "id": "core-eeeda32518bd0a3b9192c0bb",
+    "zh": "箱子"
+  },
+  {
+    "id": "core-66825037109583f39fab7357",
+    "zh": "桥"
+  },
+  {
+    "id": "core-81155d4c34905721c27f0b9c",
+    "zh": "看守房"
+  },
+  {
+    "id": "core-f98730799b71c00c2dc54e3b",
+    "zh": "板砖"
+  },
+  {
+    "id": "core-77ed791ad385520f3076dc6c",
+    "zh": "精神病院"
+  },
+  {
+    "id": "core-fb6ddbb674f4c2c2cd96dea7",
+    "zh": "港口妓院"
+  },
+  {
+    "id": "core-f23f6049564da195a1292010",
+    "zh": "工地"
+  },
+  {
+    "id": "core-1ecc97e09a501cbaffa52110",
+    "zh": "笼子"
+  },
+  {
+    "id": "core-f53ac4b6f719fd5f99957df2",
+    "zh": "篝火"
+  },
+  {
+    "id": "core-d0ee1065c21602bb4cbb5157",
+    "zh": "“幸运屁眼”赌场"
+  },
+  {
+    "id": "core-35edd74ea8e75af4426969b5",
+    "zh": "岩壁"
+  },
+  {
+    "id": "core-c44feaf3d1a592aeb12db890",
+    "zh": "山洞"
+  },
+  {
+    "id": "core-1f92fdf9cf0a1d11a9caa816",
+    "zh": "山洞大门"
+  },
+  {
+    "id": "core-f7d207130996b6511509d43e",
+    "zh": "“村中心”妓院"
+  },
+  {
+    "id": "core-10fb5fba17030047052e2db9",
+    "zh": "圣孔德拉特教堂"
+  },
+  {
+    "id": "core-6aa75c2fa3039ed717a33681",
+    "zh": "马梅德的家"
+  },
+  {
+    "id": "core-fb75650c405ce38a1e611b77",
+    "zh": "体面的房子"
+  },
+  {
+    "id": "core-04930773f0c0e3b8fb083208",
+    "zh": "“69”俱乐部"
+  },
+  {
+    "id": "core-fd5367c757e57b78c6a9f890",
+    "zh": "圆柱"
+  },
+  {
+    "id": "core-c1533c5c14f2188ac8e0b65c",
+    "zh": "穆帕洛波波·尼帕拉尔的家"
+  },
+  {
+    "id": "core-eee1fc1c4cc8bed3a20afe5b",
+    "zh": "大车"
+  },
+  {
+    "id": "core-8677480a386b4bc61c64a3d2",
+    "zh": "集装箱"
+  },
+  {
+    "id": "core-12fdeb06535c9cf418f719f4",
+    "zh": "“水仙花”商店"
+  },
+  {
+    "id": "core-71437b200aca842f6a4e67c7",
+    "zh": "舞池"
+  },
+  {
+    "id": "core-bd06f9d0fadf6eb613336d97",
+    "zh": "瞭望塔"
+  },
+  {
+    "id": "core-d4d2e1ade8b93df32f8391f0",
+    "zh": "从轨道上投下的球体"
+  },
+  {
+    "id": "core-66ab5b2fe2505e7b380ab6ce",
+    "zh": "着陆舱"
+  },
+  {
+    "id": "core-e10db029dbfa3bbeea5699c5",
+    "zh": "残骸"
+  },
+  {
+    "id": "core-d810e6e9a45b72c3bf069856",
+    "zh": "“醉眼蒙眬”酒吧"
+  },
+  {
+    "id": "core-3e31e129b1c654d3e642d0cc",
+    "zh": "村长的家"
+  },
+  {
+    "id": "core-8b04dbf84c8839cb4bb45d2d",
+    "zh": "精加工车间"
+  },
+  {
+    "id": "core-3b2a6578dc4230686f3e7fa5",
+    "zh": "柴火"
+  },
+  {
+    "id": "core-4e65c82d1b9c57442136ac13",
+    "zh": "铸造车间"
+  },
+  {
+    "id": "core-7a918c3c1fdfc60c8e2af583",
+    "zh": "仓库"
+  },
+  {
+    "id": "core-cb459b2976c548dfaea5a8f7",
+    "zh": "燃料罐"
+  },
+  {
+    "id": "core-16904a3c5b225463f4acca2f",
+    "zh": "绞刑架"
+  },
+  {
+    "id": "core-7d57569483631d3ea3473c80",
+    "zh": "独轮车"
+  },
+  {
+    "id": "core-6d2f4f667eceace5f9cda1c4",
+    "zh": "发电机"
+  },
+  {
+    "id": "core-0f030afa32dc404eee6dc29d",
+    "zh": "坏疽的家"
+  },
+  {
+    "id": "core-269c2beb3a3c087436753a8e",
+    "zh": "“巴巴罗萨”商店"
+  },
+  {
+    "id": "core-b00f05b9a4d7dffa6407c7d4",
+    "zh": "坟墓"
+  },
+  {
+    "id": "core-38369dd361021fdc574dcbed",
+    "zh": "卫兵营房"
+  },
+  {
+    "id": "core-a9b4314279d602b5b3498d80",
+    "zh": "雅利安哨塔"
+  },
+  {
+    "id": "core-1d4f370837c142952ce5a015",
+    "zh": "手推车"
+  },
+  {
+    "id": "core-5507ae0283ae99b18526c80d",
+    "zh": "行政公署"
+  },
+  {
+    "id": "core-294ed9dc6e7067ae75bf62bc",
+    "zh": "食人族的房子"
+  },
+  {
+    "id": "core-075e82b5f554b346a9f21e50",
+    "zh": "圣孔德拉特医院"
+  },
+  {
+    "id": "core-b182c99b591c4798db658401",
+    "zh": "起重机"
+  },
+  {
+    "id": "core-c21f3f2ee09c612168ae4c14",
+    "zh": "房子"
+  },
+  {
+    "id": "core-0a293f92fe380b588b8277c6",
+    "zh": "烧毁的房子"
+  },
+  {
+    "id": "core-019c450db8acae461e55c58a",
+    "zh": "食人族的窝棚"
+  },
+  {
+    "id": "core-b01ab8794905baef2ffcf63b",
+    "zh": "茅屋"
+  },
+  {
+    "id": "core-6972577e9b011098d84faff3",
+    "zh": "黑人的茅屋"
+  },
+  {
+    "id": "core-2b8c40cc1349217afdfb29e2",
+    "zh": "砖石墙"
+  },
+  {
+    "id": "core-98768ad01607c28666c094d6",
+    "zh": "吉姆·鲍勃的酒馆"
+  },
+  {
+    "id": "core-58d122241feebe9fd978f404",
+    "zh": "营房和质检科"
+  },
+  {
+    "id": "core-9a468d24b7c00d72564dae5f",
+    "zh": "小卖部"
+  },
+  {
+    "id": "core-999e6f59e076c98bd1422fd9",
+    "zh": "路德宗教堂"
+  },
+  {
+    "id": "core-9699ac676cf96f228640da93",
+    "zh": "厨房"
+  },
+  {
+    "id": "core-5ec5c44638144563a8d0cc75",
+    "zh": "住宅"
+  },
+  {
+    "id": "core-e6fb8e49a578b29b81814132",
+    "zh": "营房"
+  },
+  {
+    "id": "core-745e442159b9b11c2a0c06a5",
+    "zh": "原木"
+  },
+  {
+    "id": "core-1cbb15dd0ad7899983bc9d1c",
+    "zh": "检查站"
+  },
+  {
+    "id": "core-9823ec46ec7023cdff017560",
+    "zh": "斯捷潘·刘的家"
+  },
+  {
+    "id": "core-562c6132d8d37a0d010e9fc4",
+    "zh": "刘家围栏"
+  },
+  {
+    "id": "core-96275ded20997cb625425d93",
+    "zh": "刘家大门"
+  },
+  {
+    "id": "core-64f68d8f1d3fc7a412a03ac1",
+    "zh": "满大人的府邸"
+  },
+  {
+    "id": "core-dee0cb55f3defce2b2bcb9d0",
+    "zh": "食堂"
+  },
+  {
+    "id": "core-4bebc343b531a48c05a371ab",
+    "zh": "金属桶"
+  },
+  {
+    "id": "core-5e2aa5b289885af3c86e6036",
+    "zh": "纪念碑"
+  },
+  {
+    "id": "core-9d67141d0cb18b3a8098d8c8",
+    "zh": "着陆穿梭机"
+  },
+  {
+    "id": "core-b9d2535245d02f02c6fdc30c",
+    "zh": "管事的家"
+  },
+  {
+    "id": "core-9b015d24379e9ef22416e0ca",
+    "zh": "管事的监狱"
+  },
+  {
+    "id": "core-31df6495e019c8538793fe7c",
+    "zh": "货栈"
+  },
+  {
+    "id": "core-d8b489435645c11de390125a",
+    "zh": "物资保管室"
+  },
+  {
+    "id": "core-a8328c80d77f761c6015bcbc",
+    "zh": "警卫室"
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "core-f079b75dd23c342a2a4ed8f6",
+    "zh": "厨子"
+  },
+  {
+    "id": "core-251d8a4e61fde991b186e0bb",
+    "zh": "尸体"
+  },
+  {
+    "id": "core-37ade942e7d83c0395c2e225",
+    "zh": "搬运工"
+  },
+  {
+    "id": "core-dee8bce43a68f3a3736675cc",
+    "zh": "山民"
+  },
+  {
+    "id": "core-d642e661a1b07acbcb2709bd",
+    "zh": "上路帮成员"
+  },
+  {
+    "id": "core-ec2785c5b8445cfe5613873b",
+    "zh": "兜帽人的手下"
+  },
+  {
+    "id": "core-3d5bc5090985e93725d9e5a2",
+    "zh": "食人族"
+  },
+  {
+    "id": "core-6dc06e24b11f60dfd400962c",
+    "zh": "李浩的手下"
+  },
+  {
+    "id": "core-058e4b2cc0a985073efc582c",
+    "zh": "精神分裂症患者"
+  },
+  {
+    "id": "core-42664cf966f3bff25168a4d9",
+    "zh": "疯子"
+  },
+  {
+    "id": "core-c91df3dd5fee50ea3f190f0f",
+    "zh": "姆班扎"
+  },
+  {
+    "id": "core-29fcd2e050137f7d677c3f86",
+    "zh": "姆丁扎"
+  },
+  {
+    "id": "core-aabcdd73b6dd18f8785fe594",
+    "zh": "音乐迷"
+  },
+  {
+    "id": "core-509dc8c1383e7e9a6aa6db63",
+    "zh": "姆贡扎"
+  },
+  {
+    "id": "core-fcc98f074189052be90ccdc7",
+    "zh": "游牧民"
+  },
+  {
+    "id": "core-704e623ec40d9f7fd88e7d1d",
+    "zh": "黑人"
+  },
+  {
+    "id": "core-580d0b3117c4344c4322c02d",
+    "zh": "管事的"
+  },
+  {
+    "id": "core-4101844d03f543f30c6b4143",
+    "zh": "托儿"
+  },
+  {
+    "id": "core-20d67952f7bc5395852aeb7f",
+    "zh": "乞丐"
+  },
+  {
+    "id": "core-41dd793b0321332456c41cdd",
+    "zh": "妓女"
+  },
+  {
+    "id": "core-edb3c59fc3f5c64b966ad2d0",
+    "zh": "外来劳工"
+  },
+  {
+    "id": "core-146c66200e08c7f30d12d7a1",
+    "zh": "关闭"
+  },
+  {
+    "id": "core-c96c45da3b20e281dc0e8579",
+    "zh": "继续"
+  },
+  {
+    "id": "core-00ef022f120c37142b3f55c6",
+    "zh": "重伤后自动捡起武器"
+  },
+  {
+    "id": "core-f2d3c559eed942c1aebd5c07",
+    "zh": "切换地图时自动存档"
+  },
+  {
+    "id": "core-c96e5cd1593244ec769194fd",
+    "zh": "敌人造成的伤害"
+  },
+  {
+    "id": "core-b020c8464d63d1a14c76892a",
+    "zh": "敌人生命值"
+  },
+  {
+    "id": "core-6ed47a066d403fc9aae6623e",
+    "zh": "受到友军伤害"
+  },
+  {
+    "id": "core-0c8e91db6cbde600d7f7a759",
+    "zh": "战斗中治疗"
+  },
+  {
+    "id": "core-92f0861bd73cbcdac46f9798",
+    "zh": "腿部重伤时跛行"
+  },
+  {
+    "id": "core-36ec883fc0fd42c40b2a347a",
+    "zh": "狙击手坚守原位"
+  },
+  {
+    "id": "core-27d184b17b1cfc9afe11e800",
+    "zh": "游戏 1"
+  },
+  {
+    "id": "core-f9ca60fa09dafcecbaa4fe1e",
+    "zh": "游戏 2"
+  },
+  {
+    "id": "core-590b8e213aece95d6590bc6c",
+    "zh": "设置"
+  },
+  {
+    "id": "core-ce90b320469a242db30a36b6",
+    "zh": "声音"
+  },
+  {
+    "id": "core-c8366afb0cef9678fdcf5035",
+    "zh": "视频"
+  },
+  {
+    "id": "core-76d703fa8216354b73c6ca27",
+    "zh": "整理物品，尽量节省空间"
+  },
+  {
+    "id": "core-9e0f19b92349a07a97fe7e99",
+    "zh": "高质量粒子效果"
+  },
+  {
+    "id": "core-27b311d0a97e6a1953915c00",
+    "zh": "暂停"
+  },
+  {
+    "id": "core-c6fe2988c25cd1303982d42c",
+    "zh": "战士的感知能力和洞察力。影响狙击和侦察能力。"
+  },
+  {
+    "id": "core-596acd0ba42496300f9d1f93",
+    "zh": "铁拳"
+  },
+  {
+    "id": "core-3979bc4379b16516579dc443",
+    "zh": "撬棍一出，谁也没辙"
+  },
+  {
+    "id": "core-938d8ffb12d7a88de1c854eb",
+    "zh": "书呆子"
+  },
+  {
+    "id": "core-03f76b0a0e4dc2d4e969d504",
+    "zh": "莫洛托夫"
+  },
+  {
+    "id": "core-b8c604373150e48b0da7aab4",
+    "zh": "忍者"
+  },
+  {
+    "id": "core-ef43c6d1a8306e68c2251159",
+    "zh": "外科医生"
+  },
+  {
+    "id": "core-c05a0c31f4958fafd9c34997",
+    "zh": "老鼠"
+  },
+  {
+    "id": "core-c8569501e5aa164f3ba727c4",
+    "zh": "没抓着就不算贼"
+  },
+  {
+    "id": "core-56bb25d901a62ccc56c6ca1c",
+    "zh": "土著"
+  },
+  {
+    "id": "core-aa8ccaff4b1512c817ea7348",
+    "zh": "猎人"
+  },
+  {
+    "id": "core-3415e14b9003114bd499d882",
+    "zh": "黑市贩子"
+  },
+  {
+    "id": "core-a7a1b43dc93db5018f157c51",
+    "zh": "隐形人"
+  },
+  {
+    "id": "core-6ae45b9b5a3ad7bdf27d8abe",
+    "zh": "利刃"
+  },
+  {
+    "id": "core-e81943a13e607d35f3a39032",
+    "zh": "鹰眼"
+  },
+  {
+    "id": "core-eb15b4535ba2de95fba2e967",
+    "zh": "独自上阵也是条好汉"
+  },
+  {
+    "id": "core-338a8a7da883debcff0ad79c",
+    "zh": "我为人人，人人为我"
+  },
+  {
+    "id": "core-7349f27b20eb610d62717623",
+    "zh": "铁甲舰"
+  },
+  {
+    "id": "core-23f24b782e9ce1abac345601",
+    "zh": "彻底完蛋"
+  },
+  {
+    "id": "core-3940ae0e63e5c0205e56e7fc",
+    "zh": "杀死比尔"
+  },
+  {
+    "id": "core-291424c297c6af5f85fc431c",
+    "zh": "火力风暴"
+  },
+  {
+    "id": "core-b73d273235183116656c3ea2",
+    "zh": "黑色标记"
+  },
+  {
+    "id": "core-d19943dcb867781ae74527dd",
+    "zh": "幸运票"
+  },
+  {
+    "id": "core-038c091564ff9607c94022a4",
+    "zh": "小猪克星"
+  },
+  {
+    "id": "core-e224d28ef769d267532e1e4b",
+    "zh": "愤怒的公牛"
+  },
+  {
+    "id": "core-e6cd3af377da345799ded91b",
+    "zh": "风紧！"
+  },
+  {
+    "id": "core-6a31d0e104cecd9c87f45a07",
+    "zh": "机枪手汉斯"
+  },
+  {
+    "id": "core-7fc89cffed216ac018aa00fd",
+    "zh": "终结者"
+  },
+  {
+    "id": "core-be2c2c9c5aa726e886fb1077",
+    "zh": "礼物"
+  },
+  {
+    "id": "core-4320a1efe1dcb1aeac9a1436",
+    "zh": "狙击手"
+  },
+  {
+    "id": "core-4e319b529c858f9eee97b8d9",
+    "zh": "瞄准短点射"
+  },
+  {
+    "id": "core-55b9651ddc1efc2820aca371",
+    "zh": "王牌"
+  },
+  {
+    "id": "core-4f7d0247996cbe945477d7c1",
+    "zh": "图兹克"
+  },
+  {
+    "id": "core-3a5c4d5ebc596c95d7af65ba",
+    "zh": "锥子"
+  },
+  {
+    "id": "core-615bd047cda4a9688e96a53b",
+    "zh": "屠夫"
+  },
+  {
+    "id": "core-05510bf57e8d82a79885524c",
+    "zh": "最好的朋友"
+  },
+  {
+    "id": "core-aa5ccdc6c4fb0eefdf97e488",
+    "zh": "深入敌后"
+  },
+  {
+    "id": "core-f4eafb7d1b26b3c9312db644",
+    "zh": "库利宾"
+  },
+  {
+    "id": "core-d5ee031238287934f8258cdf",
+    "zh": "黑客"
+  },
+  {
+    "id": "core-ee76bca72504f2b84ed8b849",
+    "zh": "老大哥"
+  },
+  {
+    "id": "core-fbf4cbae92e1fc97895d617a",
+    "zh": "指虎技能提高10点。"
+  },
+  {
+    "id": "core-770c5951f7ba4daf92e4f245",
+    "zh": "角色每升一级，额外获得3点技能点。"
+  },
+  {
+    "id": "core-7e75009eeab16a9bb65ce245",
+    "zh": "手榴弹投掷技能提高10点。"
+  },
+  {
+    "id": "core-d2c1f6d1e6d3403616369c85",
+    "zh": "飞刀投掷技能提高10点。"
+  },
+  {
+    "id": "core-e1c85dc615d2a4d495ef8cd7",
+    "zh": "医疗技能提高10点。"
+  },
+  {
+    "id": "core-29ebbbfcd2ebede9ffec205d",
+    "zh": "自动手枪射击技能提高10点。"
+  },
+  {
+    "id": "core-ca26b01586b8069283af327e",
+    "zh": "扒窃技能提高10点。"
+  },
+  {
+    "id": "core-5334fde00fe97bbd7a2f62ff",
+    "zh": "长矛技能提高10点。"
+  },
+  {
+    "id": "core-2d86da40af8085b7549199ff",
+    "zh": "步枪射击技能提高10点。"
+  },
+  {
+    "id": "core-bea422923366adcfb1ab42f2",
+    "zh": "交易技能提高10点。"
+  },
+  {
+    "id": "core-dc24a2b168b494d826d27d4b",
+    "zh": "潜行技能提高10点。"
+  },
+  {
+    "id": "core-d62aeeefff0edeecb8147331",
+    "zh": "撬棍和大锤技能提高10点。"
+  },
+  {
+    "id": "core-ba1b7fef3dda6b568384de78",
+    "zh": "侦测敌人技能提高10点。"
+  },
+  {
+    "id": "core-b3a2a6496cee5312f93a8df0",
+    "zh": "周围没别人时，射击精度提高10点。"
+  },
+  {
+    "id": "core-2f761902a6f89fc69db76eeb",
+    "zh": "自家兄弟在身边时，射击精度提高10点。"
+  },
+  {
+    "id": "core-44354d8bd30e0795f4e18cee",
+    "zh": "提高角色穿着重甲时的奔跑速度。"
+  },
+  {
+    "id": "core-322d3e8ae5d554c0335eed56",
+    "zh": "提高角色穿着“彻底完蛋”装甲服时的机动性。"
+  },
+  {
+    "id": "core-b6ed8fb964d859abb57b6c26",
+    "zh": "武士刀和中国剑技能提高10点。"
+  },
+  {
+    "id": "core-c47b765208d6990226ba288e",
+    "zh": "冲锋枪射击技能提高10点。"
+  },
+  {
+    "id": "core-64c38e44495de6790203c67c",
+    "zh": "造成暴击伤害的概率提高10%。"
+  },
+  {
+    "id": "core-18bc17df16406c17bbd45586",
+    "zh": "受到暴击伤害的概率降低30%。"
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "core-309b2872774ff6171d36f0ba",
+    "zh": "疥疮秃地"
+  },
+  {
+    "id": "core-db237034fd3a5b3f5ba1edb0",
+    "zh": "大拐子山脉"
+  },
+  {
+    "id": "core-8d515b031c614e93c59afbf5",
+    "zh": "南街区"
+  },
+  {
+    "id": "core-c5788f5e6a7e5ad9aa58f48b",
+    "zh": "大飞脚秃地"
+  },
+  {
+    "id": "core-531fcea12b8811d1655d0dce",
+    "zh": "冻窟窿高地"
+  },
+  {
+    "id": "core-c8d7803d8a192edc79bdbb0a",
+    "zh": "挪威斯坦独立翁甘国"
+  },
+  {
+    "id": "core-497c5cd2fba387c51e48d209",
+    "zh": "绝望之地"
+  },
+  {
+    "id": "core-41e81d9ea25e846487417049",
+    "zh": "冰封蛋子沟"
+  },
+  {
+    "id": "core-0e3b681cb3fddf99438ddbc4",
+    "zh": "石头延克"
+  },
+  {
+    "id": "core-b1446507d7a75b9a213b988a",
+    "zh": "院士"
+  },
+  {
+    "id": "core-5753ea968a1381593ff1c07c",
+    "zh": "秃指头"
+  },
+  {
+    "id": "core-6757b08bd1da3d507ff60775",
+    "zh": "艾哈迈德"
+  },
+  {
+    "id": "core-da12ced3fc7510f887ae109d",
+    "zh": "阿金巴"
+  },
+  {
+    "id": "core-e47dfc687cec8fa326320d4a",
+    "zh": "艾伦"
+  },
+  {
+    "id": "core-30e4b923bd14ced946375e01",
+    "zh": "阿尔伯特·贡纳"
+  },
+  {
+    "id": "core-069df2c430f713991c4c1ca9",
+    "zh": "阿丽萨"
+  },
+  {
+    "id": "core-6375172abb02c4c55f887980",
+    "zh": "阿利克"
+  },
+  {
+    "id": "core-02b48a0b13840be4a8e5f157",
+    "zh": "安德烈"
+  },
+  {
+    "id": "core-b4fa338ef89c85949b5aee51",
+    "zh": "魔女安娅"
+  },
+  {
+    "id": "core-2023827c4de45aad4b5ca724",
+    "zh": "安托万"
+  },
+  {
+    "id": "core-943d99c084fc448f84ecb945",
+    "zh": "阿普姆巴"
+  },
+  {
+    "id": "core-8fff063ae0a2499db0c3c782",
+    "zh": "阿里埃尔"
+  },
+  {
+    "id": "core-10d38c7a006ddfe16bc53e6c",
+    "zh": "戏子鲍里亚"
+  },
+  {
+    "id": "core-9902511aebc5558865a55723",
+    "zh": "商人"
+  },
+  {
+    "id": "core-7bbcbed1770dff424400d1c0",
+    "zh": "阿尔弗雷德·瓦瑟曼"
+  },
+  {
+    "id": "core-6cf3fa56362d6dec5d4fd877",
+    "zh": "列兵施迈瑟"
+  },
+  {
+    "id": "core-4a746db8a99a482c1c6e9684",
+    "zh": "施魏因施泰格医生"
+  },
+  {
+    "id": "core-f3f6dde9b1a8bcf1344412e7",
+    "zh": "食品商人"
+  },
+  {
+    "id": "core-93557ed9221a6f429ba0bc28",
+    "zh": "阿提拉"
+  },
+  {
+    "id": "core-7eb7bdfaf704aeffc2a8e29b",
+    "zh": "斯兰斯基"
+  },
+  {
+    "id": "core-b8e6a3f6786b48e77e37e274",
+    "zh": "沃伦"
+  },
+  {
+    "id": "core-7790d96fbd55bb900790d3a6",
+    "zh": "华盛顿"
+  },
+  {
+    "id": "core-c1f65b67e507d8e45157454d",
+    "zh": "竹子"
+  },
+  {
+    "id": "core-06a9abf55016fd1fd8451b70",
+    "zh": "萨尼亚"
+  },
+  {
+    "id": "core-7abc6314419d25c532a7d1a2",
+    "zh": "值班哨兵"
+  },
+  {
+    "id": "core-b0635e9bd8c33ca848301e64",
+    "zh": "巴特尔"
+  },
+  {
+    "id": "core-14f2e9efb8e174167678c8aa",
+    "zh": "澡堂伙计"
+  },
+  {
+    "id": "core-c0b8074dc6ba42faed8ca290",
+    "zh": "面包棍"
+  },
+  {
+    "id": "core-5a25f639579eb816cb9f399a",
+    "zh": "河狸"
+  },
+  {
+    "id": "core-35b207abcd27fe2b4801f865",
+    "zh": "韦尼阿明"
+  },
+  {
+    "id": "core-851a17be218254794862bc1c",
+    "zh": "本农中士"
+  },
+  {
+    "id": "core-c3e75764ab4b424312962823",
+    "zh": "伯特"
+  },
+  {
+    "id": "core-8b80f2691df3019ad9b8329f",
+    "zh": "毕昇"
+  },
+  {
+    "id": "core-e2589a0d63db46143c980ab4",
+    "zh": "黑子"
+  },
+  {
+    "id": "core-cfc2bbbdaadc95b69db28569",
+    "zh": "毒贩"
+  },
+  {
+    "id": "core-3dd6b521739250ede4b31416",
+    "zh": "野猪"
+  },
+  {
+    "id": "core-f951dfc45651494e5d69c820",
+    "zh": "种猪"
+  },
+  {
+    "id": "core-0ab91de6d7b415da41d19e21",
+    "zh": "波波"
+  },
+  {
+    "id": "core-a6de35cf5d3e76068cc8e1d1",
+    "zh": "肝硬化"
+  },
+  {
+    "id": "core-e2d28c59ddafa9acc561fba5",
+    "zh": "邦齐"
+  },
+  {
+    "id": "core-e3f09e65a4ce2a057dfee464",
+    "zh": "伯恩"
+  },
+  {
+    "id": "core-5dcf244eeafd93ad8d9378a3",
+    "zh": "狂小子"
+  },
+  {
+    "id": "core-577dcf556a579fd2f9667b18",
+    "zh": "博伊德"
+  },
+  {
+    "id": "core-847d5b6a8c66ecfe56e05d82",
+    "zh": "工头"
+  },
+  {
+    "id": "core-d5a84b5590a48ffb255b28f5",
+    "zh": "布鲁特·福斯"
+  },
+  {
+    "id": "core-00b50097342cb0c4f5f7be78",
+    "zh": "大勺"
+  },
+  {
+    "id": "core-08db2bea96df73603e0cc737",
+    "zh": "贝科夫中士"
+  },
+  {
+    "id": "core-971c7ddac90fb4570a495fd7",
+    "zh": "普列沃伊中士"
+  },
+  {
+    "id": "core-95e2dca2a5cc8c8f2f04c586",
+    "zh": "打手"
+  },
+  {
+    "id": "core-d2a3adb018b21ea35d44ec47",
+    "zh": "祖拉布姆博"
+  },
+  {
+    "id": "core-030ef8ac3ff7de6c90aa5606",
+    "zh": "商队伙计施密特"
+  },
+  {
+    "id": "core-4b5d405d192929d8766871b4",
+    "zh": "商队伙计切穆伦加"
+  },
+  {
+    "id": "core-9639f1221d1cf63e7b82c4fd",
+    "zh": "商队伙计苏萨宁"
+  },
+  {
+    "id": "core-3d2a02518117937ec3b7ce84",
+    "zh": "商队伙计塔塔里诺夫"
+  },
+  {
+    "id": "core-e7fdde928d83eb91c3d8d321",
+    "zh": "商队伙计朱格德尔德米德因"
+  },
+  {
+    "id": "core-7815c6481f604ed79a71cfe8",
+    "zh": "列兵卡洛斯"
+  },
+  {
+    "id": "core-6e9530f4dd1d3c43ac208b75",
+    "zh": "采尔科夫斯基"
+  },
+  {
+    "id": "core-83d457a58d6004a299f929b3",
+    "zh": "满大人"
+  },
+  {
+    "id": "core-acf1b14214548fa2351bdc9f",
+    "zh": "化学家"
+  },
+  {
+    "id": "core-16f93e9907efde4c5263c6b6",
+    "zh": "奇恰"
+  },
+  {
+    "id": "core-8cda4a4f0a682a25d57d1171",
+    "zh": "志昌"
+  },
+  {
+    "id": "core-3f275b8c0b5b5a71d0cf692f",
+    "zh": "克劳斯·舒尔茨"
+  },
+  {
+    "id": "core-e27c508f749db177e5367930",
+    "zh": "日丹诺夫上校"
+  },
+  {
+    "id": "core-00b5ad3d1f55a8f5be160971",
+    "zh": "煎蛋卷"
+  },
+  {
+    "id": "core-c99a500e470ca1aefc0565be",
+    "zh": "瘾君子"
+  },
+  {
+    "id": "core-f604f118ab288f188226a2c8",
+    "zh": "荷官"
+  },
+  {
+    "id": "core-a7c1f00563bb9b5451210fac",
+    "zh": "撬棍"
+  },
+  {
+    "id": "core-b7a794448ef0500c980c8e62",
+    "zh": "撬棍的守卫"
+  },
+  {
+    "id": "core-d3d449f90e43c5f0dd58bcb1",
+    "zh": "弗图鲁之声"
+  },
+  {
+    "id": "core-326b0c157797420d13090796",
+    "zh": "氰化物"
+  },
+  {
+    "id": "core-dcfb25bdbeb7f586e88f038f",
+    "zh": "蒲公英"
+  },
+  {
+    "id": "core-d001aac4ee92865149dfa0e2",
+    "zh": "未定义角色"
+  },
+  {
+    "id": "core-9944a899665bcaa423c89f2f",
+    "zh": "杰吉尔"
+  },
+  {
+    "id": "core-c6b8914fe4ebeda4c2f7a329",
+    "zh": "恶魔"
+  },
+  {
+    "id": "core-accd141d760d5d824cae7aa8",
+    "zh": "德尔苏"
+  },
+  {
+    "id": "core-2fac68e3c325be8628ebb287",
+    "zh": "迪特尔·施奈德"
+  },
+  {
+    "id": "core-7cd49760de210d5be5a626b7",
+    "zh": "金达"
+  },
+  {
+    "id": "core-655d1ba92d5aa11619b9d7fa",
+    "zh": "滑头"
+  },
+  {
+    "id": "core-6f79e72c44aee37c4d22f3a5",
+    "zh": "东塔"
+  },
+  {
+    "id": "core-2ca4d54fa1f5e2c662a71e50",
+    "zh": "臭画匠"
+  },
+  {
+    "id": "core-9ad3baf9cd293a526813d02c",
+    "zh": "运毒马仔"
+  },
+  {
+    "id": "core-4e92f03883a03be7dcfc70a0",
+    "zh": "杜波伊斯"
+  },
+  {
+    "id": "core-699c2392b1e45293b96ee747",
+    "zh": "小纸袋"
+  },
+  {
+    "id": "core-56c7b459968bd4dcf32a1523",
+    "zh": "金虎"
+  },
+  {
+    "id": "core-98b15dde5d3dabd4e357a2ec",
+    "zh": "巴尔卡舒姆巴"
+  },
+  {
+    "id": "core-f1781366b167a8331278b530",
+    "zh": "镶边"
+  },
+  {
+    "id": "core-2400a92cb1e46e0ab3a9e45f",
+    "zh": "爱德华"
+  },
+  {
+    "id": "core-05c21c5bc3809f065e8e1ae4",
+    "zh": "因纳赫"
+  },
+  {
+    "id": "core-64019f72a379f34cd25ca5f3",
+    "zh": "标杆"
+  },
+  {
+    "id": "core-0d0ca1a007252c99014a4b9b",
+    "zh": "帕夫努季"
+  }
+]

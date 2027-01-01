@@ -1,0 +1,15 @@
+# Planet Alcatraz 1 & 2 Simplified Chinese Localization Checksums (SHA-256)
+
+# Release Assets
+a3c868ae29e18848ff8818cf06258608cf0d51da7e683cfc75f61d4923d7a5e0  PlanetAlcatraz1-ZH-v1.1.4-Installer.exe
+bbc330bab86b972df22e395e4d9d7af8d24f32d17d52f3b051ccd76de5d981bc  PlanetAlcatraz1-ZH-v1.1.4-Manual.zip
+982ef4ff2d0de89a15f1dd56cf1b4085281f4af78d4ed2f16c87c15ceaeafe4f  PlanetAlcatraz2-ZH-v1.0.1-Installer.exe
+b6de0f3f44ba5f6f902d2b2b690d231853242f0f0d36b9599d9a26b396ec39aa  PlanetAlcatraz2-ZH-v1.0.1-Manual.zip
+
+# Unpacked Patch Files (PA1 v1.1.4)
+aa2e17ed2ffe0526bb4d4e34ab165f4cbca9cf51ad8f39cd8f0d011e1b78c337  pa1/d3d9.dll
+7321e41ff9633f9b0441772c61c002512607b4abe41174b4d2ac1da18644be89  pa1/media99.bm
+
+# Unpacked Patch Files (PA2 v1.0.1)
+6fe896512c38dd7c121f0d7d852ecee350ff0dbf7b9eb982b3c2386c7432050b  pa2/d3d9.dll
+8f2c7cb885cccdf2c1c7a493ee6cc827e25a903683f74eb357f36570eaab5e50  pa2/media99.bm

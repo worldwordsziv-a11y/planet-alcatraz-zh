@@ -1,0 +1,10 @@
+_release_assets/
+__pycache__/
+*.pyc
+*.pyo
+*.obj
+*.res
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

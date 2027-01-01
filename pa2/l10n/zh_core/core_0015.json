@@ -1,0 +1,402 @@
+[
+  {
+    "id": "core-33ef477281496727e462e4c1",
+    "zh": "扎哈罗夫·安东"
+  },
+  {
+    "id": "core-474494b009c5f987415a8f05",
+    "zh": "佐洛塔廖夫·罗曼"
+  },
+  {
+    "id": "core-e611aab1c036ec822d51f2f5",
+    "zh": "佐捷耶夫·安德烈"
+  },
+  {
+    "id": "core-34821b99d98da7268831a73a",
+    "zh": "伊格纳坚科·亚历山大"
+  },
+  {
+    "id": "core-049f2ca0a280b81a6f47e398",
+    "zh": "卡洛沙·尼古拉"
+  },
+  {
+    "id": "core-eb74afd0017282cf6a3f8e3e",
+    "zh": "基里洛夫·尤里"
+  },
+  {
+    "id": "core-6e86230008ab58d4abb7257c",
+    "zh": "基斯雷·亚历山大"
+  },
+  {
+    "id": "core-2ce0cba7413b3b32f839fa8f",
+    "zh": "科布连科夫·叶夫根尼"
+  },
+  {
+    "id": "core-e41c115c0018f687437a1c6f",
+    "zh": "科尔尼洛夫·丹尼斯"
+  },
+  {
+    "id": "core-b97c5fd64d8d45985169973c",
+    "zh": "科尔舒诺夫·阿列克谢"
+  },
+  {
+    "id": "core-3d0cc9bd244fca1bbf6681b6",
+    "zh": "科斯京·阿列克谢"
+  },
+  {
+    "id": "core-a8a25e8422874d41dfbf5535",
+    "zh": "科托夫·维克托"
+  },
+  {
+    "id": "core-87e6f4e03a7994a42807d14c",
+    "zh": "库兹涅佐夫·亚历山大"
+  },
+  {
+    "id": "core-f6bf9983bb7cd5a36d78a7c9",
+    "zh": "库利科夫·帕维尔"
+  },
+  {
+    "id": "core-ad7a4c094f8d0d81e5b9af16",
+    "zh": "卢基扬年科·阿纳托利"
+  },
+  {
+    "id": "core-98aea6366465853b594e1844",
+    "zh": "马卡罗夫·维亚切斯拉夫"
+  },
+  {
+    "id": "core-6f96281b96e45eb3466ed656",
+    "zh": "马拉耶夫·安德里安"
+  },
+  {
+    "id": "core-a6612aeaf2ec48847353f8d6",
+    "zh": "梅尔兹利亚科夫·罗曼"
+  },
+  {
+    "id": "core-a3631396c58ee56d277b4a03",
+    "zh": "米罗诺夫·阿列克谢"
+  },
+  {
+    "id": "core-b86401c9a03ae66c4f24019b",
+    "zh": "莫尔达舍夫·别里克"
+  },
+  {
+    "id": "core-e71ff12ca94b766ea0f160d3",
+    "zh": "莫斯卡列茨·亚历山大"
+  },
+  {
+    "id": "core-739c61493ad1c71c15185b22",
+    "zh": "纳扎罗夫·安德烈"
+  },
+  {
+    "id": "core-2113dff9fe29d4fdffcda58a",
+    "zh": "奥夫恰连科·伊戈尔"
+  },
+  {
+    "id": "core-a12bcf7c384ab6504d4f6c84",
+    "zh": "奥泽罗夫·阿列克谢"
+  },
+  {
+    "id": "core-0bf1ea12cca83806f52ae0ce",
+    "zh": "奥尔申·丹尼斯"
+  },
+  {
+    "id": "core-f77ff2ba1e803e2debd915cb",
+    "zh": "奥拉津别托夫·塔尔加特"
+  },
+  {
+    "id": "core-8b653a234d1c3a31b3ed6e54",
+    "zh": "佩利片科·谢尔盖"
+  },
+  {
+    "id": "core-ceb7caecfdbbee01c95da127",
+    "zh": "普里韦坚采夫·安东"
+  },
+  {
+    "id": "core-de97fe0ffbc66340f6bb06d6",
+    "zh": "罗季科夫·尤里"
+  },
+  {
+    "id": "core-a1e8551e9f90389d11b9c932",
+    "zh": "罗曼诺夫·亚历山大"
+  },
+  {
+    "id": "core-eea9bf1560068bb8d1948826",
+    "zh": "罗曼采夫·弗拉基米尔"
+  },
+  {
+    "id": "core-b5f5399ba4d7ad0c8237deb5",
+    "zh": "鲁巴年科·尤里"
+  },
+  {
+    "id": "core-04522151399406f2978abe43",
+    "zh": "萨布林·阿列克谢"
+  },
+  {
+    "id": "core-37955bd79af6077addd79aaf",
+    "zh": "谢尔盖耶夫·谢尔盖"
+  },
+  {
+    "id": "core-d4928fb777fbb3194c37c15f",
+    "zh": "斯捷科利希科夫·阿列克谢"
+  },
+  {
+    "id": "core-41001f37e7850a91ceb68d89",
+    "zh": "斯图普尼克·维亚切斯拉夫"
+  },
+  {
+    "id": "core-7aa8a71fc40d129f63dc0e4b",
+    "zh": "苏罗夫采夫·伊利亚"
+  },
+  {
+    "id": "core-478bf10f2787f7d46e04f954",
+    "zh": "塔兰·彼得"
+  },
+  {
+    "id": "core-1806a33f2b6962c2907fb9b9",
+    "zh": "捷秋尔金·菲利普"
+  },
+  {
+    "id": "core-c016e8c49614a7ca4b87a95d",
+    "zh": "特罗菲莫夫·康斯坦丁"
+  },
+  {
+    "id": "core-992232720360a3a7009cf770",
+    "zh": "茨韦特科夫·德米特里"
+  },
+  {
+    "id": "core-3cf39f77b29f34071e43c85a",
+    "zh": "采布索夫·奥列格"
+  },
+  {
+    "id": "core-665e07f5232c73f56484daac",
+    "zh": "齐特廖诺克·安东"
+  },
+  {
+    "id": "core-32902fe0f3ec9f1ab409711b",
+    "zh": "切尔诺夫·德米特里"
+  },
+  {
+    "id": "core-4f21cc0ea9b88352ffbb7bad",
+    "zh": "亚斯缅科·亚历山大"
+  },
+  {
+    "id": "core-066935d8893aa9f11013766e",
+    "zh": "游戏网站"
+  },
+  {
+    "id": "core-f7ec2d81da44d8e1b0d6648e",
+    "zh": "亚历山大·阿布拉莫夫"
+  },
+  {
+    "id": "core-81446deb73dcb721ac4e1d06",
+    "zh": "特别鸣谢："
+  },
+  {
+    "id": "core-ffc2a55d4c29a340b7464cda",
+    "zh": "谢尔盖·伊万诺夫"
+  },
+  {
+    "id": "core-26d019c7c254fe5bea7e709f",
+    "zh": "鲍里斯·巴特金"
+  },
+  {
+    "id": "core-dcccaffdd4033b8e33bd2ea5",
+    "zh": "安德烈·阿克肖诺夫"
+  },
+  {
+    "id": "core-4d47f9e3896cce02f4bd1bbf",
+    "zh": "奥列格·米罗诺夫"
+  },
+  {
+    "id": "core-e92417a5b499dd4d6b8fd221",
+    "zh": "伊戈尔·彼得罗夫"
+  },
+  {
+    "id": "core-bbdb83e6229af5a6e3ccc855",
+    "zh": "康拉德·冯·米歇尔松，又名米哈伊尔·涅斯捷罗夫"
+  },
+  {
+    "id": "core-9af0878bd7e3583c94ecacdd",
+    "zh": "姆拉科尔同志，又名丹尼斯·科尔尼洛夫。"
+  },
+  {
+    "id": "core-b45b0676b9dd60506bc0a813",
+    "zh": "特别感谢论坛的各位弟兄"
+  },
+  {
+    "id": "core-e5c0b8b6fc489a5d1a0156d1",
+    "zh": "“Tynu40k Goblina”（http://oper.ru/）的诸位多年来"
+  },
+  {
+    "id": "core-030debffebd2b9b6c766a878",
+    "zh": "一直支持并热切关注本项目。"
+  },
+  {
+    "id": "core-b2a23636b2ced38f2880f54e",
+    "zh": "1C公司"
+  },
+  {
+    "id": "core-387552d6815a0947bbe0388a",
+    "zh": "本作在全球所有地区的独家发行权"
+  },
+  {
+    "id": "core-fb5f43815420a2050feef099",
+    "zh": "均归1C公司所有，不受地域限制。"
+  },
+  {
+    "id": "core-9c639d0da9337b87aa1dc29b",
+    "zh": "© 2008 1C封闭式股份公司。保留所有权利。"
+  },
+  {
+    "id": "core-8518df5463bcb557dcd033c2",
+    "zh": "SkyFallen Entertainment公司"
+  },
+  {
+    "id": "core-7fe841f5c68d081b0be758f1",
+    "zh": "“彻底玩完”工作室"
+  },
+  {
+    "id": "core-a260c130e0021f94ec50cecf",
+    "zh": "采用 TheEngine 技术。"
+  },
+  {
+    "id": "core-a9a5644197f8d91803acacbf",
+    "zh": "采用 LIFESTUDIO:HEAD (R) 技术。"
+  },
+  {
+    "id": "core-9de7cf250b9b8ed4771ef8a1",
+    "zh": "采用 Miles Sound System 技术。"
+  },
+  {
+    "id": "core-703bdc3e1d75f2cb80103605",
+    "zh": "游戏官方网站"
+  },
+  {
+    "id": "core-1bf296e3c651f9302cbfbea1",
+    "zh": "孔德拉特的命根子"
+  },
+  {
+    "id": "core-299f29679857d9c01bef5b9c",
+    "zh": "烂牙之地"
+  },
+  {
+    "id": "core-b66f0f47313fd078a0d8ca5e",
+    "zh": "死鬼克劳斯之地"
+  },
+  {
+    "id": "core-82467370bbb9d829c90a12b6",
+    "zh": "暖流之地"
+  },
+  {
+    "id": "core-f41bdd094342e9a779d37616",
+    "zh": "恶柱密林"
+  },
+  {
+    "id": "core-8ec242dde50c8ebd2fac9772",
+    "zh": "背叛老林"
+  },
+  {
+    "id": "core-c6f58514bd979ed805c4213f",
+    "zh": "黄金雨谷"
+  },
+  {
+    "id": "core-0bedfb4b20b134fea1d6466e",
+    "zh": "格特鲁德的怀抱湾"
+  },
+  {
+    "id": "core-d6134725230f32b9c3c9a96d",
+    "zh": "魔鬼墙"
+  },
+  {
+    "id": "core-ff3714b8e7d4d8888c3c7143",
+    "zh": "浑水泽"
+  },
+  {
+    "id": "core-83d6726b2e24d96491d5b9bb",
+    "zh": "寒颤岭"
+  },
+  {
+    "id": "core-c3eb2f0bcd1514a4e24c494c",
+    "zh": "老贼逍遥地"
+  },
+  {
+    "id": "core-1f365daae21771d79af2212f",
+    "zh": "瘟疫秃丘"
+  },
+  {
+    "id": "core-7de2b717399eebd9b3d4f094",
+    "zh": "寒山地带"
+  },
+  {
+    "id": "core-f7a2c6f697b0907bda31448d",
+    "zh": "皇帝的秃顶"
+  },
+  {
+    "id": "core-9dfb72cbd9c9d69433adae95",
+    "zh": "毛鼻子草原"
+  },
+  {
+    "id": "core-fa9416310380df9388b44191",
+    "zh": "没戏秃地"
+  },
+  {
+    "id": "core-de99267bbd03a9c1c26f4df2",
+    "zh": "小口唾沫滩"
+  },
+  {
+    "id": "core-909369e2177cfc7f5f8806d6",
+    "zh": "瘸腿石头群"
+  },
+  {
+    "id": "core-4f4e93e4da2d09d9134921cb",
+    "zh": "过路松林"
+  },
+  {
+    "id": "core-cae18ab7fbeda582286f1cfe",
+    "zh": "硬邦邦山包"
+  },
+  {
+    "id": "core-765ece6dd2938e1c1f25d266",
+    "zh": "中央大石头群"
+  },
+  {
+    "id": "core-5cc0650f0012ed286bf11ca3",
+    "zh": "黑树林"
+  },
+  {
+    "id": "core-a048150d3dae983e453ca4a4",
+    "zh": "流窜犯沼泽"
+  },
+  {
+    "id": "core-b94632531d0293707017c391",
+    "zh": "大白石头坳"
+  },
+  {
+    "id": "core-216d6abfcc082536c2a83f1f",
+    "zh": "大口唾沫泥潭"
+  },
+  {
+    "id": "core-6cb0f0e694802953b1e7e0bc",
+    "zh": "浊流密林"
+  },
+  {
+    "id": "core-01ee5ea5978e04d080847005",
+    "zh": "烂树林"
+  },
+  {
+    "id": "core-ed0501030d2d1a22918684f2",
+    "zh": "菩提树下大街"
+  },
+  {
+    "id": "core-04a2ce19969c58ce63be359e",
+    "zh": "大弯弯秃地"
+  },
+  {
+    "id": "core-d8bf1288a2d1fa65e585bf19",
+    "zh": "克罗伊茨堡广场"
+  },
+  {
+    "id": "core-7f7a87bb640232a92ebfdb87",
+    "zh": "黑帮摆谱岭"
+  }
+]

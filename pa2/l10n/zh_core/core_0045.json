@@ -1,0 +1,402 @@
+[
+  {
+    "id": "core-fac31dd591274bae691fff46",
+    "zh": "丛生山毛榉"
+  },
+  {
+    "id": "core-5cab02bea15ecc8ce4caa23d",
+    "zh": "水牛蒡"
+  },
+  {
+    "id": "core-baa3608b5037365c3c1af57a",
+    "zh": "小灌木"
+  },
+  {
+    "id": "core-8c48a9e58f85b02262741161",
+    "zh": "仙人掌1"
+  },
+  {
+    "id": "core-d6510b602f7e237729586677",
+    "zh": "仙人掌2"
+  },
+  {
+    "id": "core-1cbc04ac08b133f3ca07643d",
+    "zh": "仙人掌3"
+  },
+  {
+    "id": "core-ecb448e746f15d1b6f6172a8",
+    "zh": "篝火堆1"
+  },
+  {
+    "id": "core-753c0a46b808087c4dd6bae1",
+    "zh": "篝火堆2"
+  },
+  {
+    "id": "core-4380293c22c3c36e3647f3ac",
+    "zh": "篝火堆3"
+  },
+  {
+    "id": "core-b7336e9e60ff518c78dece0f",
+    "zh": "篝火堆4"
+  },
+  {
+    "id": "core-663b8330f3bfc03a723c97e1",
+    "zh": "椅子"
+  },
+  {
+    "id": "core-b850fecf3759777040b44e32",
+    "zh": "栗树"
+  },
+  {
+    "id": "core-5531c87881d35c4c04f57e6a",
+    "zh": "缠着藤蔓的栗树"
+  },
+  {
+    "id": "core-f804c33224ccfc5a3275e62a",
+    "zh": "衣服1"
+  },
+  {
+    "id": "core-66cc261085942b0e11b7b383",
+    "zh": "衣服2"
+  },
+  {
+    "id": "core-6f3704d29a38aef02a04a017",
+    "zh": "衣服3"
+  },
+  {
+    "id": "core-35f684dc258ee47b7c9e95a4",
+    "zh": "衣服4"
+  },
+  {
+    "id": "core-9123cf642b3d9ac5bd728838",
+    "zh": "衣服5"
+  },
+  {
+    "id": "core-bee192a8f02aca244d8e3280",
+    "zh": "衣服6"
+  },
+  {
+    "id": "core-7d0eaa0bc90835f9d5a0acf8",
+    "zh": "煤"
+  },
+  {
+    "id": "core-46b8ac8f3149bc26fc8f3c51",
+    "zh": "公鸡1"
+  },
+  {
+    "id": "core-1f5c9aaf80f69b884a74bab9",
+    "zh": "公鸡2"
+  },
+  {
+    "id": "core-fe7d499520b65dd9ed81be74",
+    "zh": "公鸡3"
+  },
+  {
+    "id": "core-0009d1e4658e0f7cfb640be5",
+    "zh": "公鸡4"
+  },
+  {
+    "id": "core-cd2ed445234c4924ca12e9da",
+    "zh": "假币制造机"
+  },
+  {
+    "id": "core-26a785517d78222200aee3c3",
+    "zh": "防水帆布"
+  },
+  {
+    "id": "core-f014310cbcdc9cb0d99eae5e",
+    "zh": "珊瑚"
+  },
+  {
+    "id": "core-aaa7ac75d2bf01eb9bfd9dbc",
+    "zh": "爬爬草"
+  },
+  {
+    "id": "core-e16dd488655782bec824fe45",
+    "zh": "歪脖树"
+  },
+  {
+    "id": "core-15cefcf1cefeff08666e0006",
+    "zh": "水晶簇01"
+  },
+  {
+    "id": "core-81a09af806829bbe1d0142f3",
+    "zh": "水晶簇02"
+  },
+  {
+    "id": "core-1836424a4f629977308963e3",
+    "zh": "水晶簇03"
+  },
+  {
+    "id": "core-05077b152069ee36bf9b16cd",
+    "zh": "水晶簇04"
+  },
+  {
+    "id": "core-c756d6d20b0f9fed5669dd99",
+    "zh": "水晶簇05"
+  },
+  {
+    "id": "core-463c03dcc7ad0181015e81db",
+    "zh": "水晶簇06"
+  },
+  {
+    "id": "core-38ad3181fcd152b7b196ac0e",
+    "zh": "枯死的栗树"
+  },
+  {
+    "id": "core-f8ddf7055dc69f4312927def",
+    "zh": "枯草"
+  },
+  {
+    "id": "core-27b93433c05e79b009aa8743",
+    "zh": "舷窗玻璃"
+  },
+  {
+    "id": "core-27e5036ca5ea42891036b0aa",
+    "zh": "傻瓜"
+  },
+  {
+    "id": "core-c04e7edb531a05dbeb03c177",
+    "zh": "火把"
+  },
+  {
+    "id": "core-3f27356712c922485525a902",
+    "zh": "厨师的围裙"
+  },
+  {
+    "id": "core-6da7c09a882f62ed95cc75e0",
+    "zh": "水蕨"
+  },
+  {
+    "id": "core-71100674f7e2abe2fc9813d5",
+    "zh": "开花的仙人掌1"
+  },
+  {
+    "id": "core-d53f29c5efcf20edb2a61c73",
+    "zh": "开花的仙人掌2"
+  },
+  {
+    "id": "core-50e08a2566e84179325e8888",
+    "zh": "开花的仙人掌3"
+  },
+  {
+    "id": "core-5be6772d7a4164469650a1ff",
+    "zh": "小蘑菇"
+  },
+  {
+    "id": "core-17469be6dc5d898df04a4db2",
+    "zh": "巨型蕨"
+  },
+  {
+    "id": "core-bdb7463b3ebe2784216b1c40",
+    "zh": "金芽"
+  },
+  {
+    "id": "core-9f5fcef55516cd4a0d3c1c71",
+    "zh": "戈雷内奇"
+  },
+  {
+    "id": "core-e469a6e00c3c5dd0b9159992",
+    "zh": "坟头花"
+  },
+  {
+    "id": "core-d6fb7a3de639827f9c0f08da",
+    "zh": "青草"
+  },
+  {
+    "id": "core-8ae0c144f1e9b4d664175c97",
+    "zh": "地菠萝"
+  },
+  {
+    "id": "core-ac49a76ad8afcb6aa8df0203",
+    "zh": "木贼1"
+  },
+  {
+    "id": "core-7b8b203ef6e971419368d694",
+    "zh": "木贼2"
+  },
+  {
+    "id": "core-ea6a914a4ebdd3bc5c960d10",
+    "zh": "木贼3"
+  },
+  {
+    "id": "core-4bc20d3e0c4fd15611a4df9f",
+    "zh": "木贼4"
+  },
+  {
+    "id": "core-b5de25b605710bb75a62277f",
+    "zh": "木贼5"
+  },
+  {
+    "id": "core-13532a19187dd10c19789d41",
+    "zh": "木贼6"
+  },
+  {
+    "id": "core-73e60c1f0c2a60d2ea366938",
+    "zh": "木贼7"
+  },
+  {
+    "id": "core-252bd70d9f0231d42a1f510a",
+    "zh": "木贼8"
+  },
+  {
+    "id": "core-737301889cad0f3348f1f1d0",
+    "zh": "地堡"
+  },
+  {
+    "id": "core-1187010921b8a526c0b3a4b2",
+    "zh": "控制台"
+  },
+  {
+    "id": "core-b08601e446fff792a61bba5d",
+    "zh": "科斯佳1"
+  },
+  {
+    "id": "core-04a9e3dd5a2e514effb21603",
+    "zh": "科斯佳2"
+  },
+  {
+    "id": "core-f14751b57daab9e021abde67",
+    "zh": "科斯佳3"
+  },
+  {
+    "id": "core-76e80c0cb343cb7d4fda61db",
+    "zh": "科斯佳4"
+  },
+  {
+    "id": "core-776323b30addcd8e4d889a38",
+    "zh": "科斯佳5"
+  },
+  {
+    "id": "core-23ca5e1771f85c4e5681f6b0",
+    "zh": "科斯佳6"
+  },
+  {
+    "id": "core-7c532ee2e6f890b1fe47a7d4",
+    "zh": "一堆东西"
+  },
+  {
+    "id": "core-dba820bb50ee3433d9ce2d17",
+    "zh": "睡莲"
+  },
+  {
+    "id": "core-7e739a9e3303cfa63f443bd6",
+    "zh": "石松"
+  },
+  {
+    "id": "core-4979f628c3e9cbc2a7e3bb13",
+    "zh": "地面"
+  },
+  {
+    "id": "core-e192fd3152b5aa21ca1c055c",
+    "zh": "山岩19"
+  },
+  {
+    "id": "core-4f25282333bb79c9bed6c233",
+    "zh": "山岩20"
+  },
+  {
+    "id": "core-fde78f1acb3ecee5fe6f1a9f",
+    "zh": "山岩11"
+  },
+  {
+    "id": "core-91ed51753b0bd3c33532e330",
+    "zh": "山岩12"
+  },
+  {
+    "id": "core-512d9e5391988887b7a0bc8e",
+    "zh": "山岩13"
+  },
+  {
+    "id": "core-4f343aba0ea985d05d9f6d30",
+    "zh": "山岩14"
+  },
+  {
+    "id": "core-11e56088a99a6b769deb73b0",
+    "zh": "山岩15"
+  },
+  {
+    "id": "core-25c58ba2a83ad15e805e85e8",
+    "zh": "山岩16"
+  },
+  {
+    "id": "core-8ef3025978a4c6131477d7e8",
+    "zh": "山岩17"
+  },
+  {
+    "id": "core-4242ae205a10806d9820c625",
+    "zh": "山岩18"
+  },
+  {
+    "id": "core-eb06c41daf34d1bfa3116023",
+    "zh": "山地灌木"
+  },
+  {
+    "id": "core-a875e191af336f9ea01d9b10",
+    "zh": "随机山岩1"
+  },
+  {
+    "id": "core-8a4171cd84794399dd1ebcc1",
+    "zh": "随机山岩2"
+  },
+  {
+    "id": "core-219110d9f66aabfb00df0231",
+    "zh": "随机山岩3"
+  },
+  {
+    "id": "core-31b08bef5445317fbcdb9969",
+    "zh": "随机山岩4"
+  },
+  {
+    "id": "core-763f247e221356885039b727",
+    "zh": "随机山岩5"
+  },
+  {
+    "id": "core-a521e208757f9aa37f45fad2",
+    "zh": "随机山岩6"
+  },
+  {
+    "id": "core-68da209d1d5a215e776201ba",
+    "zh": "随机山岩7"
+  },
+  {
+    "id": "core-6b9799cf1bb1dfde9342e79f",
+    "zh": "随机山岩8"
+  },
+  {
+    "id": "core-4847ce0c9b6660afd3007605",
+    "zh": "随机山岩9"
+  },
+  {
+    "id": "core-3079fd349b3e3a7200112c4f",
+    "zh": "随机山岩10"
+  },
+  {
+    "id": "core-c1011f5d2a50d3f9fdd21e65",
+    "zh": "帽子菇"
+  },
+  {
+    "id": "core-28965ed8a14e08e64cd87003",
+    "zh": "贝壳"
+  },
+  {
+    "id": "core-cdd208a20e415f3be5ae7a6e",
+    "zh": "水桶"
+  },
+  {
+    "id": "core-3be3495935f718d59e3ae878",
+    "zh": "白脸儿"
+  },
+  {
+    "id": "core-25ea5125189e503a5ba4107d",
+    "zh": "棕榈树1"
+  },
+  {
+    "id": "core-a8a94a429ca39be5db6809cc",
+    "zh": "棕榈树2"
+  },
+  {
+    "id": "core-8d06ab9706e2a375d552c0d7",
+    "zh": "棕榈树3"
+  }
+]
